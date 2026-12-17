@@ -1,0 +1,46 @@
+"""Hash-keyed answer cache on top of the registry.
+
+Build order step 5. An answer is keyed by (query_text, cited chunk hashes) and
+may only be served while every cited hash is still current.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from .registry import CachedAnswer, Registry
+
+
+@dataclass(frozen=True)
+class CacheLookup:
+    hit: bool
+    answer: str | None
+    model: str | None
+    cost_usd: float
+
+
+class AnswerCache:
+    def __init__(self, registry: Registry) -> None:
+        self.registry = registry
+
+    def lookup(self, query_text: str, cited_hashes: dict[str, str]) -> CacheLookup:
+        """Return a valid cached answer, or a miss if absent/stale."""
+        cached: CachedAnswer | None = self.registry.get_cached_answer(query_text, cited_hashes)
+        if cached is None:
+            return CacheLookup(hit=False, answer=None, model=None, cost_usd=0.0)
+        return CacheLookup(
+            hit=True, answer=cached.answer, model=cached.model, cost_usd=0.0
+        )
+
+    def store(
+        self,
+        query_text: str,
+        cited_hashes: dict[str, str],
+        answer: str,
+        model: str,
+        cost_usd: float,
+    ) -> str:
+        """Store an answer keyed by query + cited hashes; returns cache key."""
+        return self.registry.store_answer(
+            query_text, cited_hashes, answer, model, cost_usd
+        )

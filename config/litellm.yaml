@@ -1,0 +1,9 @@
+# Model tier map and run budget. Adjust model IDs to whatever keys exist in .env.
+tiers:
+  # L1 local sidecar is cut from V1 (see PLAN.md); enable only as a stretch goal.
+  L1_sidecar: null
+  L2_workhorse: deepseek/deepseek-chat
+  L3_oracle: gpt-4o-mini  # replace with the frontier baseline model once chosen
+
+# Hard stop for any eval run, in USD. Mirrors COHERENT_RAG_MAX_SPEND_USD.
+max_spend_usd: 5.0

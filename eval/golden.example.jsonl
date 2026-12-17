@@ -1,0 +1,2 @@
+{"id": "q001", "question": "EXAMPLE: replace with a real question over your corpus", "answer": "EXAMPLE answer", "gold_chunk_ids": ["doc::c0000"], "unanswerable": false}
+{"id": "q002", "question": "EXAMPLE unanswerable: something the corpus does not state", "answer": null, "gold_chunk_ids": [], "unanswerable": true}

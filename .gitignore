@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# local state / generated artifacts
+*.sqlite
+*.sqlite-journal
+data/indexes/
+data/corpus/
+results/runs/
