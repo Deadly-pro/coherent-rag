@@ -47,6 +47,9 @@ The saved LLM responses (`results/runs/`) are gitignored, so on a fresh clone an
 (about $4.4 for everything here). Committed `results/*.json` hold the outputs. Third-party docs in `data/corpus_real/` are covered by
 [`data/third_party/NOTICE.md`](data/third_party/NOTICE.md).
 
+## License
+MIT for the code and write-ups (`LICENSE`). Corpus docs keep their upstream licenses.
+
 ## Layout
 ```text
 src/coherent_rag/   registry, ingest, retrieve, cache, router, pipeline, llm, metrics
