@@ -11,8 +11,8 @@ import re
 _STOP = {"that", "this", "with", "from", "have", "been", "which", "than", "more", "less",
          "each", "into", "also", "about", "after", "before", "their", "there", "when", "then",
          # v2 (audit 2026-12-18): pronouns/connectives that gold phrases carry but answers rephrase
-         "they", "them", "thus", "therefore", "these", "those", "what", "were", "does", "will",
-         "would", "should", "only", "such", "because", "being", "while", "where", "whose"}
+         # function words only; semantic ones ("only", "what", "will", "where") stay required
+         "they", "them", "thus", "therefore", "these", "those", "were", "such", "being", "whose"}
 
 
 def _stem(t: str) -> str:

@@ -8,8 +8,8 @@ Old-retriever runs are used throughout (the only arms that have all four models)
 ## Finding 1: the model "tie" is mostly a scoring and label artifact, not model quality
 - **Scorer false negatives.** Correct answers marked wrong because gold phrases contain function words or
   inflections the answer rephrases: "they are ignored" vs "...are ignored", "separate" vs "separates",
-  "sudo.conf file" vs "sudo.conf", "purposes" vs "purpose". Scorer v2 (stemming + pronoun/connective stopwords)
-  flips wrong->right and never right->wrong:
+  "sudo.conf file" vs "sudo.conf", "purposes" vs "purpose". Scorer v2 (stemming + function-word stopwords) is
+  strictly looser, so it can only flip wrong->right; the flips were then read by hand:
 
   | Arm | v1 acc | v2 acc | flipped up |
   |---|---|---|---|
@@ -18,11 +18,13 @@ Old-retriever runs are used throughout (the only arms that have all four models)
   | v4-pro | 82.8% | 84.8% | 3 |
   | Opus | 81.5% | 86.8% | **8** |
 
-  Opus gained most: its longer, more paraphrased answers were penalised hardest by the old scorer, so the
-  "Opus scores lowest" result in PR #2 was partly a scorer bias. **Caveat:** v2 rules were written after reading
+  Hand check: all 5 flash flips and 7 of 8 Opus flips are genuinely correct answers; Opus r161 is a false pass
+  (the answer says the function is *not* in the context but mentions its name). So Opus gained most, and the
+  "Opus scores lowest" result in PR #2 was partly a scorer bias against longer, paraphrased answers. A hard-negative
+  probe (answers scored against a different question on the same doc) shows v2 false-passes 3.2% vs 2.4% for v1. **Caveat:** v2 rules were written after reading
   these failures, so treat them as a fix for known bugs, not a clean held-out result; a judge or human check on
   the audited items is the remaining validation.
-- **Unanswerable labels are wrong for 6 of 21.** The writer judged answerability against one passage, but the
+- **Unanswerable labels are wrong for 4-6 of 21** (my judgement after seeing outputs; r020 and r064 are arguable). The writer judged answerability against one passage, but the
   answer exists elsewhere in the corpus (e.g. the GC leak-detection env var, `call_rcu` default thread count).
   Every arm "failed" these identically, which is why abstention was a flat 71.4%. On the 15 valid ones every arm abstains correctly.
 - **Bad gold on at least one item** (THREAD_LOCAL_ALLOC: gold is a descriptive phrase that does not answer the question).
@@ -52,8 +54,8 @@ Editing one chunk invalidates (mean questions per edit; `eval/audit_cache_keys.p
 - synthetic corpus (75 chunks, 108 questions): top-5 key 9.3 (8.6%) vs cited-only key 2.3 (2.2%);
 - real corpus (1037 chunks, 151 questions, edits to the 69 gold chunks): top-5 key 3.0 (2.0%).
 So the 9.6% figure came from a dense 75-chunk corpus; at 1000 chunks the same key design wastes ~2% per edit.
-Keying on cited chunks cuts it further but needs the lookup-before-generation caveat handled (needs a
-retrieval-stability check). Caveat: edited chunks here are gold chunks, which are retrieval-hot, so 2.0% is probably an upper bound.
+Keying on cited chunks would cut it further but is **not recommended**: a cited-only key misses a newly inserted
+superseding doc, which the retrieval-keyed design catches. At ~2% waste on a realistic corpus it is not worth building. Caveat: edited chunks here are gold chunks, which are retrieval-hot, so 2.0% is probably an upper bound.
 
 ## What this means for the claims
 - Supportable: write-invalidate gating removes stale answers (0% vs 95% naive, synthetic corpus); a cheap model
