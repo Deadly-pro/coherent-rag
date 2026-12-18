@@ -3,7 +3,22 @@
 Version-pinned, invalidation-correct tiered RAG — an offline evaluation harness for
 **cost-aware multi-tier RAG with deterministic answer-cache invalidation**.
 
-> Status: working V1 pipeline with a first measured evaluation (18 Dec 2026); see Results.
+> **Status (18 Dec 2026): evaluated prototype, not a product.** The measured conclusions are in
+> [docs/INTERVIEW_NOTES.md](docs/INTERVIEW_NOTES.md) and [docs/v12-results.md](docs/v12-results.md).
+> The "Results" section below is the superseded V1 run on a synthetic corpus and is kept for the record.
+
+## Current findings (real docs, 151 questions, single runs, temperature 0)
+
+- A cheap model (`deepseek-v4.1-flash`, 87%) is statistically tied with Claude Opus 5.5 (87%); no pair differs
+  significantly (smallest p=0.22, CIs about +-6 points). Escalating to Opus fixed 0 of the cheap model's errors.
+- The pre-registered goal (tiered within 2 points of the oracle at <=30% of its cost) was **not met**: tiered cost 39%.
+- Most errors are retrieval misses. Title headers on chunks lift recall@5 89.2% -> 92.3%; retrying with 12 chunks on an
+  abstention lifts accuracy 91.7% -> 93.8% (eval script only, not in the pipeline).
+- Cache: an exact-key cache gated on retrieved hashes served 0 wrong answers but only hits verbatim repeats. A plain semantic
+  cache served 1.5-8.9% wrong; gating it on an identical retrieved set removed those errors at the cost of most hits.
+- Scorer is a deterministic token check and is conservative (about 3 points low vs an LLM judge).
+- Third-party docs in `data/corpus_real/` are covered by `data/third_party/NOTICE.md`.
+- Reproducing: a fresh clone has no LLM cache, so model-calling scripts cost real money (see INTERVIEW_NOTES, Reproduce).
 
 ## What it does
 
