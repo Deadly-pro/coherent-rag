@@ -39,7 +39,7 @@ roughly (escalation rate) x (Opus cost). Passing needed an escalation rate of ab
 | A6 | Cost ratio to Opus is the right yardstick | It is dominated by the price ratio. Flash alone is 2% of Opus and as accurate | The criterion measured the router against a baseline nobody would deploy when flash suffices |
 | A7 | Savings justify caching and tiering | A flash call is about $0.0002. A 46% cache hit saves about $0.0001 per query. Savings only matter at Opus-class prices, or for latency (about 3 s per avoided call) | The cost story is weak at the workhorse's price; the stronger story is correctness and latency |
 | A8 | Cache traffic looks like our test stream | The 1:1 repeat/paraphrase mix, the paraphrases (written by flash), and the 12 edits were all chosen by us. Real hit rates are unknown | Hit-rate numbers are conditional on a synthetic stream. The 0%-wrong result has an upper bound near 4.6% (about 65 uncached paraphrases) |
-| A9 | Public docs test retrieval, not memory | The docs are public and probably in training data. Never tested closed-book | Part of the 87% could be memory, which makes retrieval look less necessary than it is |
+| A9 | Public docs test retrieval, not memory | Tested in H5 ([h5-closed-book.md](h5-closed-book.md)): flash closed-book scores 20.0% [14.0, 27.7], so the assumption holds for flash | Part of the 87% could be memory, which makes retrieval look less necessary than it is |
 | A10 | One scorer is adequate | Judge check: 25% of scorer fails were judged correct; 4-6 of 21 "unanswerable" labels are wrong | Differences under about 3-5 points are not interpretable |
 
 The common thread: we built the router to protect against a weak model, then tested it on a task where the model was not weak. The

@@ -1,0 +1,1009 @@
+{
+ "n": 130,
+ "closed_book_acc": 0.2,
+ "wilson95": [
+  0.14,
+  0.277
+ ],
+ "unknown_rate": 0.0462,
+ "answered_acc": 0.2097,
+ "spent_cumulative": 3.0359861499999976,
+ "passes": [
+  {
+   "id": "r022",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`FIND_LEAK` \u2014 defining the `FIND_LEAK` macro when building the collector enables leak detection by default (equivalent to calling `GC_set_find_leak(1)` at start"
+  },
+  {
+   "id": "r026",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "The **sweep phase** should not really be a distinct phase; it can be folded into allocation via lazy sweeping rather than performed as a separate pass."
+  },
+  {
+   "id": "r027",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Pages 245\u2013256."
+  },
+  {
+   "id": "r031",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "At most **one thread** at a time. A single lock serializes allocation-related activity, so only one thread can allocate or collect while holding it."
+  },
+  {
+   "id": "r047",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`BOOTX64.EFI` \u2014 the Limine UEFI executable is typically copied/renamed to `EFI/BOOT/BOOTX64.EFI` during hybrid ISO creation."
+  },
+  {
+   "id": "r057",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Ubuntu 18.04 LTS \u201cBionic Beaver\u201d Expanded Security Maintenance (ESM) ends in **April 2028**."
+  },
+  {
+   "id": "r062",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Starting with sudo 1.9.15, the sudoers plugin bases the timestamp path name on the user\u2019s **UID (numeric user ID)** instead of the user name."
+  },
+  {
+   "id": "r063",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "In a pseudo-terminal (pty) \u2014 sudo 1.9.14 enabled `use_pty` by default."
+  },
+  {
+   "id": "r068",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`TemporaryFileSystem=` (used in systemd unit files to mount temporary filesystems for a service; `PrivateTmp=` is the related directive for private `/tmp` and `"
+  },
+  {
+   "id": "r069",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`ProtectKernelTunables=`"
+  },
+  {
+   "id": "r070",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`RuntimeDirectoryPreserve=` \u2014 it controls whether the service's runtime directory (created via `RuntimeDirectory=`) is preserved when the unit is stopped or res"
+  },
+  {
+   "id": "r080",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`RefuseManualStop=yes` in the `[Unit]` section of `auditd.service`."
+  }
+ ],
+ "per_item": [
+  {
+   "id": "r001",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "The millisecond portion in `msg=audit(<seconds>.<milliseconds>:<serial>)` provides sub-second timestamp precision, allowing audit events to be ordered and corre"
+  },
+  {
+   "id": "r002",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r003",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "After the timestamp (and serial) in an audit record, fields are space-separated `name=value` pairs, e.g. `arch=c000003e syscall=2 success=yes exit=3`. Values ma"
+  },
+  {
+   "id": "r005",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r006",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r007",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r009",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r010",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r011",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r013",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r014",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "A tracing garbage collector fundamentally assumes that any object reachable from the root set through a chain of valid pointers is **live or potentially live**,"
+  },
+  {
+   "id": "r015",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r017",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r018",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r019",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "Because the heap can grow contiguously into adjacent virtual address space (e.g., via `brk` or reserved arena regions). If the rough bounds only covered current"
+  },
+  {
+   "id": "r021",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r022",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`FIND_LEAK` \u2014 defining the `FIND_LEAK` macro when building the collector enables leak detection by default (equivalent to calling `GC_set_find_leak(1)` at start"
+  },
+  {
+   "id": "r023",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r025",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r026",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "The **sweep phase** should not really be a distinct phase; it can be folded into allocation via lazy sweeping rather than performed as a separate pass."
+  },
+  {
+   "id": "r027",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Pages 245\u2013256."
+  },
+  {
+   "id": "r029",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "The garbage collector stops all other threads only when it needs a **stop-the-world pause** and all application threads have reached a **safepoint** (a point wh"
+  },
+  {
+   "id": "r030",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r031",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "At most **one thread** at a time. A single lock serializes allocation-related activity, so only one thread can allocate or collect while holding it."
+  },
+  {
+   "id": "r033",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r034",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r035",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "A resampling filter can also introduce **aliasing/images** from insufficient stopband attenuation, **ringing (pre-/post-echo)** from sharp cutoff/linear-phase f"
+  },
+  {
+   "id": "r037",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r038",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r039",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r041",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r042",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r043",
+   "kind": "single",
+   "unknown": true,
+   "ok": false,
+   "ans": "UNKNOWN"
+  },
+  {
+   "id": "r045",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r046",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "`EFI"
+  },
+  {
+   "id": "r047",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`BOOTX64.EFI` \u2014 the Limine UEFI executable is typically copied/renamed to `EFI/BOOT/BOOTX64.EFI` during hybrid ISO creation."
+  },
+  {
+   "id": "r049",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r050",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r051",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r053",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r054",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r055",
+   "kind": "single",
+   "unknown": true,
+   "ok": false,
+   "ans": "UNKNOWN"
+  },
+  {
+   "id": "r057",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Ubuntu 18.04 LTS \u201cBionic Beaver\u201d Expanded Security Maintenance (ESM) ends in **April 2028**."
+  },
+  {
+   "id": "r058",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r061",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r062",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Starting with sudo 1.9.15, the sudoers plugin bases the timestamp path name on the user\u2019s **UID (numeric user ID)** instead of the user name."
+  },
+  {
+   "id": "r063",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "In a pseudo-terminal (pty) \u2014 sudo 1.9.14 enabled `use_pty` by default."
+  },
+  {
+   "id": "r065",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r066",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r068",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`TemporaryFileSystem=` (used in systemd unit files to mount temporary filesystems for a service; `PrivateTmp=` is the related directive for private `/tmp` and `"
+  },
+  {
+   "id": "r069",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`ProtectKernelTunables=`"
+  },
+  {
+   "id": "r070",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`RuntimeDirectoryPreserve=` \u2014 it controls whether the service's runtime directory (created via `RuntimeDirectory=`) is preserved when the unit is stopped or res"
+  },
+  {
+   "id": "r072",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r073",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r075",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r076",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r077",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "An RCU grace-period state cookie (`unsigned long`), obtained from `get_state_synchronize_rcu()` or `start_poll_synchronize_rcu()`."
+  },
+  {
+   "id": "r079",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r080",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`RefuseManualStop=yes` in the `[Unit]` section of `auditd.service`."
+  },
+  {
+   "id": "r081",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r083",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r084",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r085",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r087",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r088",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Use:\n\n```\nhandle SIGBUS SIGSEGV ignore\n```\n\nThis tells GDB not to stop or print when either signal occurs, and to pass them to the program (equivalent to `nosto"
+  },
+  {
+   "id": "r089",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`ignore SIGBUS SIGSEGV`"
+  },
+  {
+   "id": "r091",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r092",
+   "kind": "single",
+   "unknown": true,
+   "ok": false,
+   "ans": "UNKNOWN"
+  },
+  {
+   "id": "r093",
+   "kind": "single",
+   "unknown": true,
+   "ok": false,
+   "ans": "UNKNOWN"
+  },
+  {
+   "id": "r095",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r096",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r097",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r099",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Counting leak detectors verify that every allocated object is eventually deallocated\u2014i.e., that allocation and deallocation counts balance and no allocated obje"
+  },
+  {
+   "id": "r100",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r101",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r103",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "`InternalDocs/garbage_collector.md`"
+  },
+  {
+   "id": "r104",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r105",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r107",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "For Boehm GC (bdwgc), build with:\n\n```\n./configure --enable-parallel-mark --enable-thread-local-alloc\n```\n\nwhich defines the compile-time macros `PARALLEL_MARK`"
+  },
+  {
+   "id": "r108",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "With `-DTHREAD_LOCAL_ALLOC`, the collector switches to thread-local free lists: the fast-path allocation is lock-free (each thread pops from its own local free "
+  },
+  {
+   "id": "r109",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r111",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "`src_simple()` \u2014 the simple API designed for resampling an entire sound file in one call, as opposed to `src_process()` for contiguous segments."
+  },
+  {
+   "id": "r112",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "Use the stateful (full) API rather than the one-shot `src_simple()`:\n\n- `src_new("
+  },
+  {
+   "id": "r113",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "Calling `src_simple()` separately on successive blocks does **not** preserve resampler state between calls. Each call creates a fresh `SRC_STATE`, processes onl"
+  },
+  {
+   "id": "r115",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r116",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r117",
+   "kind": "single",
+   "unknown": true,
+   "ok": false,
+   "ans": "UNKNOWN"
+  },
+  {
+   "id": "r119",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r120",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r121",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r123",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`/EFI/BOOT` on the FAT EFI system partition (the default removable-media fallback path, e.g. `EFI/BOOT/BOOTX64.EFI`)."
+  },
+  {
+   "id": "r124",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "The Limine configuration documentation, `CONFIG.md` (the `limine.conf` configuration file format documentation)."
+  },
+  {
+   "id": "r125",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r127",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r128",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r129",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r131",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r132",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r133",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r135",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "May 31, 2029."
+  },
+  {
+   "id": "r136",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r137",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r139",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "The typical error is:\n\n`sudo: /usr/bin/sudo must be owned by uid 0 and have the setuid bit set`\n\n(Depending on install path, it may show `/usr/local/bin/sudo`.)"
+  },
+  {
+   "id": "r141",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "It has been moved to the `sudo.conf` configuration file (typically `/etc/sudo.conf`)."
+  },
+  {
+   "id": "r142",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`Path askpass /usr/X11R6/bin/ssh-askpass`"
+  },
+  {
+   "id": "r143",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r145",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r146",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "The **iptables** backend."
+  },
+  {
+   "id": "r148",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": "`SuccessExitStatus=` specifies the exit statuses considered successful and thus associated with `SuccessAction=`."
+  },
+  {
+   "id": "r149",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "`JobRunningTimeoutSec=`"
+  },
+  {
+   "id": "r150",
+   "kind": "single",
+   "unknown": false,
+   "ok": true,
+   "ans": "StartLimitBurst="
+  },
+  {
+   "id": "r152",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r153",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r154",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r156",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r157",
+   "kind": "single",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r159",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r160",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r161",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r162",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r163",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r164",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r165",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r166",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r167",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": "libsamplerate does not \u201cregister\u201d"
+  },
+  {
+   "id": "r168",
+   "kind": "multi",
+   "unknown": true,
+   "ok": false,
+   "ans": "UNKNOWN"
+  },
+  {
+   "id": "r169",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r170",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": ""
+  },
+  {
+   "id": "r171",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": "OpenVPN 2.6 requires a minimum of **OpenSSL 1.1.1**. The new option controlling compression behavior is **`--allow-compression`** (with modes such as `asym`, `n"
+  },
+  {
+   "id": "r172",
+   "kind": "multi",
+   "unknown": false,
+   "ok": false,
+   "ans": "`--verb` controls OpenVPN\u2019s log verbosity/output. The `management-client-auth` directive enables `>CLIENT:` notifications on the management interface."
+  }
+ ]
+}
