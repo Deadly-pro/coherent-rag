@@ -9,7 +9,8 @@ model spends most of its tokens on hidden reasoning.
 ## Retrieval recall on this set (free; header retriever; all gold chunks in top k)
 | k | two-chunk (63) | three-chunk (34) | all (97) |
 |---|---|---|---|
-| 5 | see `results/h4_retrieval.json` | | |
+| 5 | 65.1% | 23.5% | 50.5% |
+| 8 | 82.5% | 44.1% | 69.1% |
 | 12 | 93.7% | 79.4% | 88.7% |
 | 20 | 96.8% | 85.3% | 92.8% |
 
