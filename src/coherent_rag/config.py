@@ -15,8 +15,8 @@ DEFAULT_DB_PATH = Path("data/registry.sqlite")
 
 @dataclass(frozen=True)
 class Settings:
-    workhorse_model: str = "deepseek/deepseek-chat"
-    oracle_model: str = "gpt-4o-mini"
+    workhorse_model: str = "deepseek-v4.1-flash"
+    oracle_model: str = "claude-opus-5-5"
     max_spend_usd: float = 5.0
     db_path: Path = DEFAULT_DB_PATH
 

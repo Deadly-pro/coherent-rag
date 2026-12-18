@@ -3,8 +3,7 @@
 Version-pinned, invalidation-correct tiered RAG — an offline evaluation harness for
 **cost-aware multi-tier RAG with deterministic answer-cache invalidation**.
 
-> Status: early scaffold (17 Dec 2026). No evaluation numbers yet; everything in
-> `results/` is pending.
+> Status: working V1 pipeline with a first measured evaluation (18 Dec 2026); see Results.
 
 ## What it does
 
@@ -38,21 +37,56 @@ See `PLAN.md` for scope and `docs/advisor-review-2026-12-17.md` for the design r
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-cp .env.example .env   # add provider keys; set COHERENT_RAG_MAX_SPEND_USD
+cp .env.example .env   # add OPENCODE_API_KEY; set COHERENT_RAG_MAX_SPEND_USD
 pytest
 ```
 
-## Results (pending)
+## Results
 
-| Metric | Baseline (frontier only) | Tiered | Tiered + invalidation cache |
+*Offline eval on a fixed synthetic corpus (28 docs, 75 chunks, 108 golden questions, 27 mutations).
+Workhorse `deepseek-v4.1-flash` ($0.12/$0.48 per 1M tokens), oracle `claude-opus-5-5` ($4/$20),
+both via the opencode gateway. Single run, temperature 0, no confidence intervals: with n=108 a
+one-question difference is 0.9 points, so treat gaps under ~3 points as noise.
+Raw outputs: `results/*.json`.*
+
+### Tiering (cost vs quality)
+
+| Metric | Oracle only | Tiered (workhorse + escalation) | Workhorse only |
 |---|---|---|---|
-| Grounded faithfulness | — | — | — |
-| Citation precision | — | — | — |
-| Abstention accuracy | — | — | — |
-| Cost per query (USD) | — | — | — |
-| Escalation rate | — | — | — |
-| Stale-answer rate after mutations | — | — | — |
-| p95 latency (s) | — | — | — |
+| Accuracy (108 q) | 97.2% | 97.2% | 97.2% |
+| Abstention accuracy (12 unanswerable) | 100% | 100% | - |
+| Citation precision / citation-level faithfulness | 97.1% / 96.8% | 99.3% / 98.9% | - |
+| Cost per query (USD) | 0.00786 | 0.00157 | 0.00016 |
+| Escalation rate / escalation precision | - | 15.7% / 17.6% | - |
+| p95 latency (s) | 2.4 | 5.8 | - |
+
+**Honest reading:** on this corpus the cheap model matches the frontier model, so routing saves
+money (5x vs oracle-only) but escalation itself does not improve accuracy: only 3 of 17
+escalations were needed, and most escalated queries were retrieval misses (3 questions whose gold
+chunk was not in the top 5) that the oracle cannot fix either. The questions and corpus were
+written together, so this likely overstates how easy retrieval is on real documents.
+
+### Cache invalidation (the differentiating result)
+
+Each of 27 edits is applied to the warmed cache independently; 21 affected answers were scored.
+
+| Metric | Value |
+|---|---|
+| Stale-answer rate, naive query-keyed cache (no invalidation) | 95.2% (20/21) |
+| Stale-answer rate, registry-gated cache | 0% (0/21) |
+| Regenerated answers correct after invalidation | 100% (21/21) |
+| Needless invalidation (unaffected questions that missed) | 9.6% |
+
+The gated cache keys on the hashes of the **retrieved context** (top 5), not the cited chunks,
+because the lookup happens before generation. That is safe but coarse: one chunk edit evicts about
+21 unrelated cached answers. Keying on cited chunks only, plus a retrieval-stability check, is the
+obvious next step.
+
+### Known limitations
+- Answer scoring is token containment (numbers / content words), not semantic equivalence; one
+  naive-cache "non-stale" case is a scorer artifact (an old answer happened to contain the new number).
+- Synthetic corpus and self-written questions; no real-document or adversarial test yet.
+- No cross-family LLM judge; faithfulness is the deterministic citation-level check only.
 
 ## Repo layout
 

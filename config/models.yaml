@@ -1,0 +1,7 @@
+# Model tiers. Calls go through the opencode gateway (see src/coherent_rag/llm.py MODELS for
+# endpoints and USD/1M-token prices). Key lives in .env as OPENCODE_API_KEY (never commit).
+tiers:
+  L1_sidecar: null          # cut from V1 (see PLAN.md)
+  L2_workhorse: deepseek-v4.1-flash   # $0.12 in / $0.48 out per 1M tokens
+  L3_oracle: claude-opus-5-5          # $4.00 in / $20.00 out per 1M tokens
+max_spend_usd: 3.0

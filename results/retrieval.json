@@ -1,0 +1,59 @@
+{
+  "n_questions": 96,
+  "n_chunks": 75,
+  "recall": {
+    "dense@1": 0.688,
+    "dense@3": 0.917,
+    "dense@5": 0.938,
+    "sparse@1": 0.833,
+    "sparse@3": 0.958,
+    "sparse@5": 0.979,
+    "hybrid@1": 0.76,
+    "hybrid@3": 0.948,
+    "hybrid@5": 0.969
+  },
+  "misses_hybrid_k5": [
+    {
+      "id": "q022",
+      "q": "How many robots per site does Fleet Server release 4.2 support?",
+      "gold": [
+        "products/marten-overview.md::c0000"
+      ],
+      "got": [
+        "api/fleet-api-v1.md::c0000",
+        "api/fleet-api-v2.md::c0000",
+        "ops/commissioning.md::c0001",
+        "ops/fleet-deploy.md::c0000",
+        "ops/fleet-deploy.md::c0002"
+      ]
+    },
+    {
+      "id": "q069",
+      "q": "How large was the Series A round?",
+      "gold": [
+        "handbook/company-facts.md::c0000"
+      ],
+      "got": [
+        "api/fleet-api-v1.md::c0000",
+        "ops/oncall.md::c0001",
+        "products/firmware-3x-notes.md::c0000",
+        "products/kestrel-vision.md::c0000",
+        "products/marten-overview.md::c0001"
+      ]
+    },
+    {
+      "id": "q071",
+      "q": "What is the minimum password length?",
+      "gold": [
+        "policies/security.md::c0000"
+      ],
+      "got": [
+        "api/fleet-api-v2.md::c0001",
+        "handbook/onboarding.md::c0000",
+        "policies/code-review.md::c0001",
+        "policies/security.md::c0001",
+        "products/kestrel-safety.md::c0002"
+      ]
+    }
+  ]
+}
