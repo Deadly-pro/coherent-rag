@@ -44,3 +44,10 @@ class AnswerCache:
         return self.registry.store_answer(
             query_text, cited_hashes, answer, model, cost_usd
         )
+
+
+def gate_ok(registry: Registry, stored_hashes: dict[str, str], current_hashes: dict[str, str]) -> bool:
+    """A cached answer may be served only if the retrieved context is identical now (same chunk ids AND hashes)
+    and every stored chunk is still current. Hash-validity alone is NOT enough: a newly inserted superseding chunk
+    leaves every old hash valid but changes the retrieved set (see docs/cache-experiment.md)."""
+    return stored_hashes == current_hashes and registry.are_valid(stored_hashes)

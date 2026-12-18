@@ -105,3 +105,7 @@ See [docs/v12-results.md](docs/v12-results.md). Flash, v4-pro, Opus and tiered a
 
 Retrieval follow-up: contextual chunk headers lift recall@5 89.2% -> 92.3% on the real docs; see
 [docs/retrieval-improvements.md](docs/retrieval-improvements.md).
+
+Cache experiment (paraphrases, edits, inserts): [docs/cache-experiment.md](docs/cache-experiment.md). Exact-key + hash gate
+is safe but hits only verbatim repeats; semantic caches serve wrong answers unless gated on identical retrieved context,
+which keeps ~19% of paraphrase hits.

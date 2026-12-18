@@ -1,0 +1,25 @@
+{
+ "n": 145,
+ "valid_unanswerable": 15,
+ "k5": {
+  "acc": 0.9172,
+  "answerable_acc": 0.9077,
+  "abstain_correct_on_unanswerable": "15/15"
+ },
+ "retry": {
+  "acc": 0.9379,
+  "answerable_acc": 0.9308,
+  "abstain_correct_on_unanswerable": "15/15"
+ },
+ "k12": {
+  "acc": 0.9448,
+  "answerable_acc": 0.9385,
+  "abstain_correct_on_unanswerable": "15/15"
+ },
+ "retry_vs_k5_fixed_broken": [
+  3,
+  0
+ ],
+ "retry_calls": 21,
+ "spent_cumulative": 2.9321333899999953
+}

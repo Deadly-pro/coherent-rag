@@ -1,0 +1,56 @@
+{
+ "scorer_pass_judge_yes": "39/40",
+ "scorer_fail_judge_yes": "10/40",
+ "precision_est": 0.975,
+ "false_negative_rate_est": 0.25,
+ "spent": 3.013,
+ "scorer_fail_but_judge_yes_examples": [
+  {
+   "id": "r170",
+   "gold": "The module/initrd path string versus its loaded full file bytes.",
+   "ans": "The preceding register, PCR 8, records each module/initrd's path string, in config order. Any trailing `#<hash>` suffix is stripped and the "
+  },
+  {
+   "id": "r172",
+   "gold": "The \"log\" command and the --management-client-auth directive.",
+   "ans": "LOG output is controlled by the \"log\" command. The \">CLIENT:\" notifications are enabled by starting OpenVPN with the --management-client-aut"
+  },
+  {
+   "id": "r111",
+   "gold": "src_simple() function",
+   "ans": "src_simple()"
+  },
+  {
+   "id": "r046",
+   "gold": "<ISO root directory>/EFI/BOOT",
+   "ans": "EFI/BOOT"
+  },
+  {
+   "id": "r166",
+   "gold": "A dual processor Pentium III/500 machine under Linux 2.2.12",
+   "ans": "dual processor Pentium III/500 machine"
+  },
+  {
+   "id": "r170",
+   "gold": "The module/initrd path string versus its loaded full file bytes.",
+   "ans": "PCR 8 receives each module/initrd's path string in order, while PCR 9 receives each module/initrd's full file bytes as loaded; the TCG event"
+  },
+  {
+   "id": "r172",
+   "gold": "The \"log\" command and the --management-client-auth directive.",
+   "ans": "LOG output is controlled by the \"log\" command. The \">CLIENT:\" notifications are enabled by starting OpenVPN with the --management-client-aut"
+  },
+  {
+   "id": "r143",
+   "gold": "sudoNotBefore, sudoNotAfter, and sudoOrder attributes",
+   "ans": "sudoNotBefore, sudoNotAfter, and sudoOrder"
+  }
+ ],
+ "scorer_pass_but_judge_no_examples": [
+  {
+   "id": "r161",
+   "gold": "-DPRINT_BLACK_LIST and GC_malloc_atomic",
+   "ans": "The build flag is -DPRINT_BLACK_LIST, which reports values that almost look like heap pointers. The context does not say which function is r"
+  }
+ ]
+}
