@@ -6,6 +6,7 @@ build-backend = "hatchling.build"
 name = "coherent-rag"
 version = "0.1.0"
 description = "Version-pinned, invalidation-correct tiered RAG with a hash-keyed answer cache."
+license = { text = "MIT" }
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
