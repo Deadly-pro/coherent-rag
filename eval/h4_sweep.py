@@ -68,12 +68,16 @@ def run(name, xs, k):
         got = f(x["question"], k); gs = set(x["gold_chunk_ids"]); h = len(gs & set(got))
         strict += h == len(gs); part += h / len(gs); chars += sum(len(by_id[c].text) for c in got) / len(got)
     n = len(xs); return {"strict": round(strict / n, 3), "partial": round(part / n, 3), "avg_chars_per_chunk": round(chars / n)}
-if "--test" in sys.argv:
-    name = sys.argv[sys.argv.index("--test") + 1]; xs = [x for x in g if x["split"] == "test"]
-    res = {"strategy": name, "n": len(xs), **{f"k{k}": {"base": run("base", xs, k), name: run(name, xs, k)} for k in (5, 8)}}
-    print(json.dumps(res, indent=1)); json.dump(res, open(ROOT / "results/h4_sweep_test.json", "w"), indent=1)
-else:
-    xs = [x for x in g if x["split"] == "dev"]; res = {"n": len(xs)}
-    for name in S:
-        res[name] = {f"k{k}": run(name, xs, k) for k in (5, 8)}; print(f"{name:20s}", res[name], flush=True)
-    json.dump(res, open(ROOT / "results/h4_sweep_dev.json", "w"), indent=1)
+def main():
+    if "--test" in sys.argv:
+        name = sys.argv[sys.argv.index("--test") + 1]; xs = [x for x in g if x["split"] == "test"]
+        res = {"strategy": name, "n": len(xs), **{f"k{k}": {"base": run("base", xs, k), name: run(name, xs, k)} for k in (5, 8)}}
+        print(json.dumps(res, indent=1)); json.dump(res, open(ROOT / "results/h4_sweep_test.json", "w"), indent=1)
+    else:
+        xs = [x for x in g if x["split"] == "dev"]; res = {"n": len(xs)}
+        for name in S:
+            res[name] = {f"k{k}": run(name, xs, k) for k in (5, 8)}; print(f"{name:20s}", res[name], flush=True)
+        json.dump(res, open(ROOT / "results/h4_sweep_dev.json", "w"), indent=1)
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,931 @@
+{
+ "spent_after_decomp": 3.9039420699999963,
+ "recall": {
+  "orig/base": {
+   "dev": {
+    "k5": 0.51,
+    "k8": 0.673
+   },
+   "test": {
+    "k5": 0.5,
+    "k8": 0.604
+   },
+   "all": {
+    "k5": 0.505,
+    "k8": 0.639
+   }
+  },
+  "orig/rule": {
+   "dev": {
+    "k5": 0.755,
+    "k8": 0.878
+   },
+   "test": {
+    "k5": 0.75,
+    "k8": 0.854
+   },
+   "all": {
+    "k5": 0.753,
+    "k8": 0.866
+   }
+  },
+  "orig/flash": {
+   "dev": {
+    "k5": 0.714,
+    "k8": 0.776
+   },
+   "test": {
+    "k5": 0.542,
+    "k8": 0.708
+   },
+   "all": {
+    "k5": 0.629,
+    "k8": 0.742
+   }
+  },
+  "nat/base": {
+   "dev": {
+    "k5": 0.531,
+    "k8": 0.673
+   },
+   "test": {
+    "k5": 0.5,
+    "k8": 0.625
+   },
+   "all": {
+    "k5": 0.515,
+    "k8": 0.649
+   }
+  },
+  "nat/rule": {
+   "dev": {
+    "k5": 0.714,
+    "k8": 0.878
+   },
+   "test": {
+    "k5": 0.708,
+    "k8": 0.812
+   },
+   "all": {
+    "k5": 0.711,
+    "k8": 0.845
+   }
+  },
+  "nat/flash": {
+   "dev": {
+    "k5": 0.673,
+    "k8": 0.776
+   },
+   "test": {
+    "k5": 0.542,
+    "k8": 0.688
+   },
+   "all": {
+    "k5": 0.608,
+    "k8": 0.732
+   }
+  }
+ },
+ "nat": {
+  "h001": "Which tool recommended via its man page for learning to write custom audit rules is executed by wrapper scripts with the \"--signal\" option?",
+  "h002": "In cryptsetup, which mode requires two keys, and what metadata offers the feature of storing the cipher?",
+  "h003": "In the garbage collector, which function is cited alongside typed allocation as a potential cause of incorrect use, and which macro defines the collector's chunk size?",
+  "h004": "In GC finalization, which function provides an alternative to breaking up objects to avoid dependencies, and which function should be called with argument 1 at program start to circumvent finalizer lock restrictions?",
+  "h005": "In the collector, what array in the page header is scanned when sweeping a nonempty small object page, and which file implements stopping threads for Linux?",
+  "h006": "When using the garbage collector as a leak detector what function is normally used for deallocating objects compared with what option can be passed when building the collector to redirect malloc?",
+  "h007": "What link text in the BDWGC documentation navigation table corresponds to the description of alternate interfaces to the garbage collector?",
+  "h008": "Which older machine was tested in garbage collector experiments, and which build flag adds support for thread-local allocation?",
+  "h009": "Which directory in the source code tarball contains example programs for src_process(), and what is the configured Program directory?",
+  "h010": "On what date was Limine-Snapper-Sync version 1.18.0 released, and which hash function supported in that version is faster than SHA256?",
+  "h011": "What type of boot menu entry, formed when an entry is immediately followed by a sub-entry, disables autoboot when named by path or index?",
+  "h012": "Which file expected on the server alongside `limine-bios.sys` has its BLAKE2B hash enrolled into the Limine EFI executable image for Secure Boot?",
+  "h013": "In OpenVPN updates, which configure option was removed to stop supporting client-/p2p-only binary builds, and what is the updated default adapter type created by tapctl.exe?",
+  "h014": "In OpenVPN what is the command introduced in version 2.1 or higher that handles \">NEED-STR\" notifications compared with the command that shows connected clients?",
+  "h015": "Which PCRE2 patches respectively restore STR_END during JIT backtracking through non-atomic variable-length lookbehinds and fix CVE-2022-1587?",
+  "h016": "Which configure option addresses sudo segmentation faults on Linux, and which path do some operating systems provide for the 'cd' command?",
+  "h017": "Which sudo versions respectively introduced default restrictions on running commands as an unknown runas ID compared with preservation of env_check variables under env_reset?",
+  "h018": "How does the systemd environment variable that overrides checking the first boot flag file created by PID 1 relate to the variable that overrides systemd-logind's built-in EFI reboot logic?",
+  "h019": "In systemd unit files, which directive propagates reloads to other units, and which condition checks whether a kernel module is loaded?",
+  "h020": "Which systemd components are specifically referenced in the context of home directories compared with device management?",
+  "h021": "In the Userspace RCU API, which RCU flavor does not require calling rcu_register_thread(), and which flag is used if worker threads associated with a new helper thread require real-time response?",
+  "h022": "Which auditctl command option is wrapped by scripts to locate and signal the audit daemon, and which service file was developed through trial and error from well-intentioned patches gone wrong?",
+  "h023": "Which specific OS installer is described as a severe hazard to LUKS containers, and which LUKS version's header might be damaged while the container is still mapped?",
+  "h024": "What function called inside big_realloc does the garbage collector debugging advice recommend removing via an appropriate #define?",
+  "h025": "Which function in include/gc.h provides finalizer registration, and what build flag eliminates the dangling pointer risk from user-defined finalizer dependencies in finalize.c?",
+  "h026": "In the garbage collector, what is the mark state reset to when the mark stack overflows, and how many mark bits are allocated per word?",
+  "h027": "Which function is malloc redirected to when using the -DREDIRECT_MALLOC build option, and which function is normally used to deallocate objects when using the garbage collector as a leak detector?",
+  "h028": "Which individual copyright holders of the garbage collector code share their last names with the Boehm-Demers-Weiser collector analyzed by Detlefs, Dosser and Zorn?",
+  "h029": "What execution state and what environment variable setting both cause the collector lock to bypass pure spinning or busy waiting first?",
+  "h030": "Which function may yield only 1900 samples on its first call with 1000 input samples at ratio 2, and which function was designed for converting a whole file all at once?",
+  "h031": "Which option was removed from the Snapper CLI to fix empty list-configs, and which option handles out-of-sync prevention when adding snapshots?",
+  "h032": "In the bootloader configuration, what is the default value of wallpaper_style and at how many characters is an option's value truncated?",
+  "h033": "How does Limine's minimum partition size for a BIOS/GPT device relate to the memory boundary below which modules must fit on the IA-32 UEFI port?",
+  "h034": "Which two OpenVPN proxy options relate respectively to forcing IPv4 when paired with UDP versus being vulnerable to pre-authentication remote crashes under CVE-2017-7520?",
+  "h035": "In OpenVPN what option does the static challenge/response protocol use compared with the management version in which the {KID} argument was added?",
+  "h036": "Which sudo versions superseded the sudoers2ldif script with cvtsudoers and stopped allowing commands to run as an unknown user or group ID by default, respectively?",
+  "h037": "Which systemd environment variables override the default UNIX crypt() hash method prefix and the compiled-in fallback hostname, respectively?",
+  "h038": "Which login service is ordered after nss-user-lookup.target, and which component mounts home directories with UID mapping applied by default?",
+  "h039": "What is the number of records in a simple audit event compared with the audit backlog size suggested when casually collecting SELinux AVCs?",
+  "h040": "Which hash is specified with the --hash option when reencrypting a LUKS header for gcrypt 1.5.x or earlier, and what replaced PBKDF2 in LUKS2?",
+  "h041": "In the garbage collector, which signals are used by default on Linux, and which field specifies the layout of objects in a chunk?",
+  "h042": "In the discussed garbage collection implementation, at what rate are long chains of finalizable objects finalized, and what principal goal of garbage collection is threatened if object B is finalized before A?",
+  "h043": "In the garbage collector, which function allocates the object kind heavily used by the GCJ runtime, and which function explicitly checks for interior pointers if ALL_INTERIOR_POINTERS is not defined?",
+  "h044": "What only appears in collector error reports when using -DREDIRECT_MALLOC=GC_malloc alone, and what script replaces program counter values on adb systems?",
+  "h045": "Which BDWGC tutorial slides were presented at ISMM two years after the publication of \"Bounding Space Usage of Conservative Garbage Collectors\"?",
+  "h046": "Which processor model yielded far less encouraging preliminary results with the garbage collector, and what function enables incremental/generational collection with its parallel collector?",
+  "h047": "When using SRC_SINC_* converters to get 2000 output samples how many samples did the user put in compared with how many samples should always be supplied at the input?",
+  "h048": "Which desktop application was added in version 1.3.0, and which native command is supported by the opensuse restore method?",
+  "h049": "In Limine, what firmware table provides the fallback DTB, and what firmware function cannot reach addresses above 4 GiB on IA-32 UEFI?",
+  "h050": "Which cipher was added for use in the OpenVPN channel whose packets mssfix tries to limit when configured by max-packet-size?",
+  "h051": "In the OpenVPN management interface, which web-based authentication method is deprecated, and which prompt must clients announcing a version > 1 handle?",
+  "h052": "Which Sudo versions respectively introduced the change where a pipe is only used when I/O logging is enabled compared with the change where sudo no longer sets the USERNAME environment variable?",
+  "h053": "Which debugging environment variable overrides the file path that always takes precedence when evaluating `$SYSTEMD_REMOUNT_ROOT_RW=1`?",
+  "h054": "Which systemd condition directive checks for memory pressure, and which directive specifies the memory pressure threshold in seconds?",
+  "h055": "What UID range automatically assigned to home directories managed by systemd-homed falls between the 0\u202660000 and 60514\u202665534 ranges mapped by default?",
+  "h056": "Which functions are specified to be called before invoking pthread_exit() compared with before allowing dlclose() to complete?",
+  "h057": "What short option is common to the aureport command for all account modifications this month compared with the aureport command piped from ausearch for the unsuccessful-access key?",
+  "h058": "Which format is recommended if a user does not understand the cryptographic background well, and which tool from the cryptsetup package can change that format's volume key?",
+  "h059": "In the Boehm garbage collector, which macro enables debugging allocation when defined prior to including gc.h, and which function can obtain the real object address of pointer p for GC_is_marked?",
+  "h060": "Which C++ construct should finalization not emulate, and how many open files do most modern systems allow?",
+  "h061": "What is built linked through the first words in the objects when sweeping pages allocated in chunks of size `HBLKSIZE`?",
+  "h062": "For the collector, what script replaces program counter values with symbolic names on adb systems compared with what utility in /usr/bin is recommended for Linux leak detection?",
+  "h063": "In bdwgc documentation, which branch should code contributions be rebased to, and which collector configuration can significantly outperform malloc/free in multi-threaded environments?",
+  "h064": "What is presented with a complete event in the feed API, what list holds ausearch/aureport/auparse records until an event is complete, and what strategy does the kernel's rule engine use?",
+  "h065": "In the context of LUKS and disk encryption, what tool supports hidden containers, what target device is zeroed using cat, and what is the default unlock time for LUKS2?",
+  "h066": "When debugging the Boehm-Demers-Weiser conservative garbage collector, what function breakpoint is suggested to identify large allocation calls, and what maximum new_size in big_realloc invokes GC_realloc?",
+  "h067": "What alternative mechanism avoids breaking up objects, what problem results from failing to split an object under topologically ordered finalization, and what are finalizers intended for?",
+  "h068": "When using the garbage collector for leak detection, what script replaces program counter values on adb systems, what routine is normally used to deallocate objects, and what program is recommended in /usr/bin?",
+  "h069": "In the Boehm-GC documentation, what Stack Overflow tag is recommended for technical questions, in what year was \"Bounding Space Usage of Conservative Garbage Collectors\" published, and who authored \"Memory Allocation Costs in Large C and C++ Programs\"?",
+  "h070": "Regarding the garbage collector, what machine model was used in preliminary experiments, which function enables incremental collection with the parallel collector, and what institution developed the algorithm it adapts?",
+  "h071": "In libsamplerate, which function is passed each new block of audio data, what intermediate sample rate is 44.1 upsampled to in the Q3 example, and by what factor is src_ratio more accurate than the crystal clock source?",
+  "h072": "What default value is used if SPACE_NUMBER is unset, how many formats does SNAPSHOT_FORMAT_CHOICE add, and which issue number fixed non-unique systemd-run unit names?",
+  "h073": "In Limine, what is the minimum BIOS/GPT partition size, below what boundary must IA-32 UEFI modules fit, and which PCR receives on-disk limine.conf bytes?",
+  "h074": "In OpenVPN, what CVE fixed tapctl calling netsh.exe without a full path, what is the minimum RSA key size for mbed TLS builds, and which option was introduced in OpenVPN 2.4 to generate random tokens?",
+  "h075": "Identify the distribution shipped with PCRE2 10.44 that reaches EOL on 31 May 2030, the PCRE2 packaging source described as a rolling release, and the distribution shipped with PCRE2 10.39 that reaches EOL on 01 Apr 2027.",
+  "h076": "In the sudo documentation, what are the path of the sudo binary requiring chmod 4755, the macro defined in config.h for SVR4 shadow passwords, and the standalone path for cd?",
+  "h077": "In sudo, which default option resets HOME and MAIL, which version stopped using /tmp/.odus for time stamps, and which option restores legacy group matching?",
+  "h078": "In systemd, which path is replaced by $SYSTEMD_PROC_CMDLINE, which function handles allocations under $SYSTEMD_MEMPOOL=0, and which manager often omits tracking swap units?",
+  "h079": "In systemd configuration, which directives define the CPU quota period, the maximum defer trigger time for sockets, and the managed OOM memory pressure duration?",
+  "h080": "Which module implicitly synthesizes dynamic user records, which long switch enables systemd-nspawn's automatic UID range allocation, and what value should the lower 16-bits be set to for the first container UID?",
+  "h081": "For the Linux Audit System, what minimum kernel version is listed as a runtime dependency, what systemd service file is used for the daemon, and what two warning levels track logging space?",
+  "h082": "In LUKS documentation, what flag disables keyring storage in LUKS2, how much spare area may a 240GB SSD have, and what algorithm slightly improves bad passphrase protection in LUKS2?",
+  "h083": "In Boehm-Demers-Weiser collector debugging, what should be tried if a bug in the collector itself is suspected, which header redefines pthread_create, and what realloc increment factor is suggested?",
+  "h084": "In the garbage collector finalization documentation, which C++ class provides finalization, what open file limit example warrants a descriptor caching scheme, and what function call at program start enables on-demand finalization?",
+  "h085": "In the garbage collector, what mode is initially assumed instead of incremental mode, which allocator is used for sufficiently small local counter values, and what objects can be allocated to black-listed pages?",
+  "h086": "For collector leak diagnostics, which program should be installed in `/usr/bin`, which option redirects `malloc` when building the collector, and which script replaces program counter values on systems supporting `adb`?",
+  "h087": "For the bdwgc project, what C string package header is included in the distribution, which git branch contains the development snapshot, and which Stack Overflow tag is used for technical questions?",
+  "h088": "In the parallel garbage collector benchmarks, what descriptor value indicates a removed queue entry, by what multiple of sequential execution time do two thread-local allocation clients run, and what function is first repeatedly attempted to acquire the allocation lock under -DTHREAD_LOCAL_ALLOC?",
+  "h089": "In the sample rate converter FAQ, what intermediate sample rate is given in the Q3 example, how many samples are put in during Q6, and how many input samples should always be supplied to get 2000 output samples?",
+  "h090": "What configuration argument was added alongside EFI and BIOS validation methods, which desktop application was added in version 1.3.0, and which CLI tool dropped `--no-force-save`?",
+  "h091": "In Limine configuration, what countdown is stopped by using the mouse, which paging mode is supported on loongarch64, and what is the default value of the mouse setting?",
+  "h092": "In the Limine bootloader, what fallback firmware table supplies the DTB, what is the minimum partition size for a BIOS install on GPT, and what hash type must be appended to file paths?",
+  "h093": "In OpenVPN, what new packet format includes peer-id, which management version activates multi-line responses for pkcs11-id commands, and what optional parameter do `--mssfix` and `--fragment` allow?",
+  "h094": "In OpenVPN management documentation, what minimum client version supports username-only prompting, what is the total byte limit including INFO_PRE:WEB_AUTH:flags, and which directive is required by the remote command?",
+  "h095": "In sudo administration, what library function resolves duplicate group-IDs, what configure flag restores pre-1.7.0 search behavior, and what utility superseded sudoers2ldif in version 1.8.23?",
+  "h096": "Under systemd, what path is checked for a new root file system during soft-reboot, what is the default netlink reply timeout, and where are host home records kept by default?",
+  "h097": "Which systemd directives configure the CPU quota period, allowed system call architectures, and the CPU feature condition?"
+ },
+ "split": {
+  "orig:h001": [
+   "Which tool recommended for learning to write custom audit rules via its man page is executed with the \"--signal\" option by wrapper scripts?"
+  ],
+  "orig:h002": [
+   "In cryptsetup, which mode requires two keys?",
+   "In cryptsetup, what metadata offers the feature of storing the cipher?"
+  ],
+  "orig:h003": [
+   "In the garbage collector, which function is cited alongside typed allocation as a potential cause of incorrect use?",
+   "In the garbage collector, which macro defines the collector's chunk size?"
+  ],
+  "orig:h004": [
+   "In GC finalization, which function provides an alternative to breaking up objects to avoid dependencies, and which function should be called with argument 1 at program start to circumvent finalizer lock restrictions?"
+  ],
+  "orig:h005": [
+   "In the collector, what array in the page header is scanned when sweeping a nonempty small object page?",
+   "Which file implements stopping threads for Linux in the collector?"
+  ],
+  "orig:h006": [
+   "When using the garbage collector as a leak detector, what function is normally used for deallocating objects, and what option can be passed when building the collector to redirect malloc?"
+  ],
+  "orig:h007": [
+   "In the BDWGC documentation navigation table, what link text corresponds to the description of alternate interfaces to the garbage collector?"
+  ],
+  "orig:h008": [
+   "Which older machine was tested in the garbage collector experiments?",
+   "Which build flag adds support for thread-local allocation in the garbage collector?"
+  ],
+  "orig:h009": [
+   "Which directory in the libsamplerate source code tarball contains example programs for src_process()?",
+   "What is the configured Program directory for libsamplerate?"
+  ],
+  "orig:h010": [
+   "On what date was Limine-Snapper-Sync version 1.18.0 released?",
+   "Which hash function supported in Limine-Snapper-Sync version 1.18.0 is faster than SHA256?"
+  ],
+  "orig:h011": [
+   "In systemd-boot, what type of boot menu entry is formed when an entry is immediately followed by a sub-entry and disables autoboot when named by path or index?"
+  ],
+  "orig:h012": [
+   "Which file expected on the server alongside `limine-bios.sys` has its BLAKE2B hash enrolled into the Limine EFI executable image for Secure Boot?"
+  ],
+  "orig:h013": [
+   "In OpenVPN updates, which configure option was removed to stop supporting client-/p2p-only binary builds?",
+   "In OpenVPN updates, what is the updated default adapter type created by tapctl.exe?"
+  ],
+  "orig:h014": [
+   "In OpenVPN, which command introduced in version 2.1 or higher handles \">NEED-STR\" notifications?",
+   "In OpenVPN, which command shows connected clients?"
+  ],
+  "orig:h015": [
+   "Which PCRE2 patch restores STR_END during JIT backtracking through non-atomic variable-length lookbehinds?",
+   "Which PCRE2 patch fixes CVE-2022-1587?"
+  ],
+  "orig:h016": [
+   "Which configure option addresses sudo segmentation faults on Linux, and which path do some operating systems provide for the 'cd' command?"
+  ],
+  "orig:h017": [
+   "Which sudo version introduced default restrictions on running commands as an unknown runas ID?",
+   "Which sudo version introduced preservation of env_check variables under env_reset?"
+  ],
+  "orig:h018": [
+   "Which systemd environment variable overrides checking the first boot flag file created by PID 1?",
+   "Which systemd-logind environment variable overrides systemd-logind's built-in EFI reboot logic?"
+  ],
+  "orig:h019": [
+   "In systemd unit files, which directive propagates reloads to other units?",
+   "In systemd unit files, which condition checks whether a kernel module is loaded?"
+  ],
+  "orig:h020": [
+   "Which systemd components are specifically referenced in the context of home directories?",
+   "Which systemd components are specifically referenced in the context of device management?"
+  ],
+  "orig:h021": [
+   "In the Userspace RCU API, which RCU flavor does not require calling rcu_register_thread()?",
+   "In the Userspace RCU API, which flag is used if worker threads associated with a new helper thread require real-time response?"
+  ],
+  "orig:h022": [
+   "Which auditctl command option is wrapped by scripts to locate and signal the audit daemon, and which service file was developed through trial and error from well-intentioned patches gone wrong?"
+  ],
+  "orig:h023": [
+   "Which specific OS installer is described as a severe hazard to LUKS containers?",
+   "Which LUKS version's header might be damaged while the LUKS container is still mapped?"
+  ],
+  "orig:h024": [
+   "Which function invoked within big_realloc does the garbage collector debugging advice suggest removing with a suitable #define?"
+  ],
+  "orig:h025": [
+   "In Boehm GC, which function in include/gc.h provides finalizer registration?",
+   "In Boehm GC, what build flag eliminates the dangling pointer risk from user-defined finalizer dependencies in finalize.c?"
+  ],
+  "orig:h026": [
+   "In the garbage collector, what is the mark state reset to when the mark stack overflows?",
+   "In the garbage collector, how many mark bits are allocated per word?"
+  ],
+  "orig:h027": [
+   "When building the Boehm-Demers-Weiser garbage collector with the -DREDIRECT_MALLOC option, which function is malloc redirected to?",
+   "When using the Boehm-Demers-Weiser garbage collector as a leak detector, which function is normally used to deallocate objects?"
+  ],
+  "orig:h028": [
+   "Which individual copyright holders of the garbage collector code share their last names with the Boehm-Demers-Weiser collector analyzed by Detlefs, Dosser and Zorn?"
+  ],
+  "orig:h029": [
+   "What execution state and what environment variable setting both cause the collector lock to bypass pure spinning or busy waiting first?"
+  ],
+  "orig:h030": [
+   "Which function may yield only 1900 samples on its first call with 1000 input samples at ratio 2, and which function was designed for converting a whole file all at once?"
+  ],
+  "orig:h031": [
+   "Which option was removed from the Snapper CLI to fix empty list-configs?",
+   "Which option in the Snapper CLI handles out-of-sync prevention when adding snapshots?"
+  ],
+  "orig:h032": [
+   "In the bootloader configuration, what is the default value of wallpaper_style?",
+   "In the bootloader configuration, at how many characters is an option's value truncated?"
+  ],
+  "orig:h033": [
+   "In Limine, what is the minimum partition size required for a BIOS/GPT device?",
+   "In Limine, below what memory boundary must modules fit on the IA-32 UEFI port?"
+  ],
+  "orig:h034": [
+   "Which OpenVPN proxy option is identified for forcing IPv4 when paired with UDP?",
+   "Which OpenVPN proxy option is identified as vulnerable to pre-authentication remote crashes under CVE-2017-7520?"
+  ],
+  "orig:h035": [
+   "What OpenVPN option does the static challenge/response protocol use?",
+   "In which OpenVPN management version was the {KID} argument added?"
+  ],
+  "orig:h036": [
+   "Which sudo version superseded the sudoers2ldif script with cvtsudoers?",
+   "Which sudo version stopped allowing commands to run as an unknown user or group ID by default?"
+  ],
+  "orig:h037": [
+   "Which systemd environment variable overrides the default UNIX crypt() hash method prefix?",
+   "Which systemd environment variable overrides the compiled-in fallback hostname?"
+  ],
+  "orig:h038": [
+   "Which login service is ordered after nss-user-lookup.target, and which component mounts home directories with UID mapping applied by default?"
+  ],
+  "orig:h039": [
+   "How many records are in a simple audit event?",
+   "What audit backlog size is suggested when casually collecting SELinux AVCs with audit?"
+  ],
+  "orig:h040": [
+   "When reencrypting a LUKS header with cryptsetup for gcrypt 1.5.x or earlier, which hash is specified with the --hash option?",
+   "In cryptsetup LUKS2, what replaced PBKDF2?"
+  ],
+  "orig:h041": [
+   "In the garbage collector, which signals are used by default on Linux?",
+   "In the garbage collector, which field specifies the layout of objects in a chunk?"
+  ],
+  "orig:h042": [
+   "In the discussed garbage collection implementation, at what rate are long chains of finalizable objects finalized, and what principal goal of garbage collection is threatened if object B is finalized before A?"
+  ],
+  "orig:h043": [
+   "In the garbage collector, which function allocates the object kind heavily used by the GCJ runtime?",
+   "In the garbage collector, which function explicitly checks for interior pointers if ALL_INTERIOR_POINTERS is not defined?"
+  ],
+  "orig:h044": [
+   "What only appears in Boehm GC collector error reports when using -DREDIRECT_MALLOC=GC_malloc alone?",
+   "What script replaces program counter values on adb systems in Boehm GC?"
+  ],
+  "orig:h045": [
+   "Which BDWGC tutorial slides were presented at ISMM two years after the publication of \"Bounding Space Usage of Conservative Garbage Collectors\"?"
+  ],
+  "orig:h046": [
+   "Which processor model yielded far less encouraging preliminary results with the garbage collector, and what function enables incremental/generational collection with its parallel collector?"
+  ],
+  "orig:h047": [
+   "When attempting to get 2000 output samples with SRC_SINC_* converters, how many samples did the user put in, and how many should always be supplied at the input?"
+  ],
+  "orig:h048": [
+   "Which desktop application was added in version 1.3.0, and which native command is supported by the opensuse restore method?"
+  ],
+  "orig:h049": [
+   "In Limine, what firmware table provides the fallback DTB?",
+   "In Limine, what firmware function cannot reach addresses above 4 GiB on IA-32 UEFI?"
+  ],
+  "orig:h050": [
+   "Which cipher was added for use in the OpenVPN channel whose packets mssfix tries to limit when configured by max-packet-size?"
+  ],
+  "orig:h051": [
+   "In the OpenVPN management interface, which web-based authentication method is deprecated?",
+   "In the OpenVPN management interface, which prompt must clients announcing a version > 1 handle?"
+  ],
+  "orig:h052": [
+   "Which Sudo version introduced the change where a pipe is only used when I/O logging is enabled?",
+   "Which Sudo version introduced the change where sudo no longer sets the USERNAME environment variable?"
+  ],
+  "orig:h053": [
+   "Which debugging environment variable overrides the file path that always takes precedence when evaluating `$SYSTEMD_REMOUNT_ROOT_RW=1`?"
+  ],
+  "orig:h054": [
+   "Which systemd condition directive checks for memory pressure?",
+   "Which systemd directive specifies the memory pressure threshold in seconds?"
+  ],
+  "orig:h055": [
+   "What UID range is automatically assigned to home directories managed by systemd-homed, falling between the 0\u202660000 and 60514\u202665534 ranges mapped by default?"
+  ],
+  "orig:h056": [
+   "Which functions are specified to be called before invoking pthread_exit()?",
+   "Which functions are specified to be called before allowing dlclose() to complete?"
+  ],
+  "orig:h057": [
+   "Which short option is shared between the aureport command for all account modifications this month and the aureport command piped from ausearch for the unsuccessful-access key?"
+  ],
+  "orig:h058": [
+   "Which disk-encryption format does cryptsetup recommend for a user who does not understand the cryptographic background well?",
+   "Which tool from the cryptsetup package can change the volume key of the format that cryptsetup recommends for users who do not understand the cryptographic background well?"
+  ],
+  "orig:h059": [
+   "In the Boehm garbage collector, which macro enables debugging allocation when defined prior to including gc.h?",
+   "In the Boehm garbage collector, which function can obtain the real object address of pointer p for GC_is_marked?"
+  ],
+  "orig:h060": [
+   "Which C++ construct should finalization not emulate, and how many open files do most modern systems allow?"
+  ],
+  "orig:h061": [
+   "In the Boehm-Demers-Weiser garbage collector, what is built by linking through the first words of objects when sweeping pages allocated in chunks of size HBLKSIZE?"
+  ],
+  "orig:h062": [
+   "For the collector, what script replaces program counter values with symbolic names on adb systems?",
+   "For the collector, what utility in /usr/bin is recommended for Linux leak detection?"
+  ],
+  "orig:h063": [
+   "According to bdwgc documentation, which branch should code contributions be rebased to?",
+   "According to bdwgc documentation, which collector configuration can significantly outperform malloc/free in multi-threaded environments?"
+  ],
+  "orig:h064": [
+   "What is presented with a complete event in the feed API, what list holds ausearch/aureport/auparse records until an event is complete, and what strategy does the kernel's rule engine use?"
+  ],
+  "orig:h065": [
+   "In the context of LUKS and disk encryption, what tool supports hidden containers, what target device is zeroed using cat, and what is the default unlock time for LUKS2?"
+  ],
+  "orig:h066": [
+   "When debugging the Boehm-Demers-Weiser conservative garbage collector, what function breakpoint is suggested to identify large allocation calls?",
+   "In the Boehm-Demers-Weiser conservative garbage collector, what maximum new_size in big_realloc invokes GC_realloc?"
+  ],
+  "orig:h067": [
+   "What alternative mechanism avoids breaking up objects, what problem results from failing to split an object under topologically ordered finalization, and what are finalizers intended for?"
+  ],
+  "orig:h068": [
+   "When using the garbage collector for leak detection, what script replaces program counter values on adb systems, what routine is normally used to deallocate objects, and what program is recommended in /usr/bin?"
+  ],
+  "orig:h069": [
+   "In the Boehm-GC documentation, what Stack Overflow tag is recommended for technical questions?",
+   "According to the Boehm-GC documentation, in what year was \"Bounding Space Usage of Conservative Garbage Collectors\" published?",
+   "According to the Boehm-GC documentation, who authored \"Memory Allocation Costs in Large C and C++ Programs\"?"
+  ],
+  "orig:h070": [
+   "Regarding the garbage collector, what machine model was used in preliminary experiments, which function enables incremental collection with the parallel collector, and what institution developed the algorithm it adapts?"
+  ],
+  "orig:h071": [
+   "In libsamplerate, which function is passed each new block of audio data?",
+   "In the libsamplerate Q3 example, what intermediate sample rate is 44.1 upsampled to?",
+   "In libsamplerate, by what factor is src_ratio more accurate than the crystal clock source?"
+  ],
+  "orig:h072": [
+   "What default value is used if SPACE_NUMBER is unset, how many formats does SNAPSHOT_FORMAT_CHOICE add, and which issue number fixed non-unique systemd-run unit names?"
+  ],
+  "orig:h073": [
+   "In Limine, what is the minimum BIOS/GPT partition size?",
+   "In Limine, below what boundary must IA-32 UEFI modules fit?",
+   "In Limine, which PCR receives on-disk limine.conf bytes?"
+  ],
+  "orig:h074": [
+   "Which CVE in OpenVPN fixed tapctl calling netsh.exe without a full path?",
+   "What is the minimum RSA key size for OpenVPN mbed TLS builds?",
+   "Which OpenVPN option was introduced in OpenVPN 2.4 to generate random tokens?"
+  ],
+  "orig:h075": [
+   "Which distribution shipped with PCRE2 10.44 reaches EOL on 31 May 2030?",
+   "Which PCRE2 packaging source is described as a rolling release?",
+   "Which distribution shipped with PCRE2 10.39 reaches EOL on 01 Apr 2027?"
+  ],
+  "orig:h076": [
+   "In the sudo documentation, what is the path of the sudo binary that requires chmod 4755?",
+   "In the sudo documentation, what macro is defined in config.h for SVR4 shadow passwords?",
+   "In the sudo documentation, what is the standalone path for cd?"
+  ],
+  "orig:h077": [
+   "In sudo, which default option resets HOME and MAIL?",
+   "Which version of sudo stopped using /tmp/.odus for time stamps?",
+   "In sudo, which option restores legacy group matching?"
+  ],
+  "orig:h078": [
+   "In systemd, which path is replaced by $SYSTEMD_PROC_CMDLINE?",
+   "In systemd, which function handles allocations under $SYSTEMD_MEMPOOL=0?",
+   "In systemd, which manager often omits tracking swap units?"
+  ],
+  "orig:h079": [
+   "Which systemd configuration directive defines the CPU quota period?",
+   "Which systemd configuration directive defines the maximum defer trigger time for sockets?",
+   "Which systemd configuration directive defines the managed OOM memory pressure duration?"
+  ],
+  "orig:h080": [
+   "Which module implicitly synthesizes dynamic user records, which long switch enables systemd-nspawn's automatic UID range allocation, and what value should the lower 16-bits be set to for the first container UID?"
+  ],
+  "orig:h081": [
+   "For the Linux Audit System, what minimum kernel version is listed as a runtime dependency?",
+   "For the Linux Audit System, what systemd service file is used for the daemon?",
+   "For the Linux Audit System, what two warning levels track logging space?"
+  ],
+  "orig:h082": [
+   "In LUKS documentation, what flag disables keyring storage in LUKS2?",
+   "In LUKS documentation, how much spare area may a 240GB SSD have?",
+   "In LUKS2 documentation, what algorithm slightly improves bad passphrase protection in LUKS2?"
+  ],
+  "orig:h083": [
+   "In Boehm-Demers-Weiser collector debugging, what should be tried if a bug in the collector itself is suspected, which header redefines pthread_create, and what realloc increment factor is suggested?"
+  ],
+  "orig:h084": [
+   "In the garbage collector finalization documentation, which C++ class provides finalization, what open file limit example warrants a descriptor caching scheme, and what function call at program start enables on-demand finalization?"
+  ],
+  "orig:h085": [
+   "In the garbage collector, what mode is initially assumed instead of incremental mode?",
+   "In the garbage collector, which allocator is used for sufficiently small local counter values?",
+   "In the garbage collector, what objects can be allocated to black-listed pages?"
+  ],
+  "orig:h086": [
+   "For collector leak diagnostics, which program should be installed in `/usr/bin`, which option redirects `malloc` when building the collector, and which script replaces program counter values on systems supporting `adb`?"
+  ],
+  "orig:h087": [
+   "For the bdwgc project, what C string package header is included in the distribution?",
+   "Which git branch of the bdwgc project contains the development snapshot?",
+   "Which Stack Overflow tag is used for technical questions about the bdwgc project?"
+  ],
+  "orig:h088": [
+   "In the parallel garbage collector benchmarks, what descriptor value indicates a removed queue entry, by what multiple of sequential execution time do two thread-local allocation clients run, and what function is first repeatedly attempted to acquire the allocation lock under -DTHREAD_LOCAL_ALLOC?"
+  ],
+  "orig:h089": [
+   "In the sample rate converter FAQ, what intermediate sample rate is given in the Q3 example?",
+   "In the sample rate converter FAQ, how many samples are put in during Q6?",
+   "In the sample rate converter FAQ, how many input samples should always be supplied to get 2000 output samples?"
+  ],
+  "orig:h090": [
+   "What configuration argument was added alongside EFI and BIOS validation methods, which desktop application was added in version 1.3.0, and which CLI tool dropped `--no-force-save`?"
+  ],
+  "orig:h091": [
+   "In Limine configuration, what countdown is stopped by using the mouse?",
+   "In Limine configuration, which paging mode is supported on loongarch64?",
+   "In Limine configuration, what is the default value of the mouse setting?"
+  ],
+  "orig:h092": [
+   "In the Limine bootloader, which fallback firmware table supplies the DTB?",
+   "In the Limine bootloader, what is the minimum partition size for a BIOS install on GPT?",
+   "In the Limine bootloader, what hash type must be appended to file paths?"
+  ],
+  "orig:h093": [
+   "In OpenVPN, what new packet format includes peer-id?",
+   "In OpenVPN, which management version activates multi-line responses for pkcs11-id commands?",
+   "In OpenVPN, what optional parameter do --mssfix and --fragment allow?"
+  ],
+  "orig:h094": [
+   "In OpenVPN management documentation, what minimum client version supports username-only prompting, what is the total byte limit including INFO_PRE:WEB_AUTH:flags, and which directive is required by the remote command?"
+  ],
+  "orig:h095": [
+   "In sudo administration, what library function resolves duplicate group-IDs?",
+   "In sudo administration, what configure flag restores pre-1.7.0 search behavior?",
+   "In sudo administration, what utility superseded sudoers2ldif in version 1.8.23?"
+  ],
+  "orig:h096": [
+   "Under systemd, what path is checked for a new root file system during soft-reboot?",
+   "What is the default netlink reply timeout for systemd?",
+   "Where are host home records kept by default in systemd?",
+   "Under systemd, what path is checked for a new root file system during soft-reboot?"
+  ],
+  "orig:h097": [
+   "Which systemd directive configures the CPU quota period?",
+   "Which systemd directive configures the allowed system call architectures?",
+   "Which systemd directive configures the CPU feature condition?"
+  ],
+  "nat:h001": [
+   "Which tool recommended via its man page for learning to write custom audit rules is executed by wrapper scripts with the \"--signal\" option?"
+  ],
+  "nat:h002": [
+   "In cryptsetup, which mode requires two keys?",
+   "In cryptsetup, what metadata offers the feature of storing the cipher?"
+  ],
+  "nat:h003": [
+   "In the garbage collector, which function is cited alongside typed allocation as a potential cause of incorrect use?",
+   "In the garbage collector, which macro defines the collector's chunk size?"
+  ],
+  "nat:h004": [
+   "In GC finalization, which function provides an alternative to breaking up objects to avoid dependencies, and which function should be called with argument 1 at program start to circumvent finalizer lock restrictions?"
+  ],
+  "nat:h005": [
+   "In the collector, what array in the page header is scanned when sweeping a nonempty small object page?",
+   "Which file implements stopping threads for Linux in the collector?"
+  ],
+  "nat:h006": [
+   "When using the garbage collector as a leak detector, what function is normally used for deallocating objects?",
+   "When building the garbage collector, what option can be passed to redirect malloc?"
+  ],
+  "nat:h007": [
+   "What link text in the BDWGC documentation navigation table corresponds to the description of alternate interfaces to the BDWGC garbage collector?"
+  ],
+  "nat:h008": [
+   "Which older machine was tested in the garbage collector experiments?",
+   "Which build flag adds support for thread-local allocation in the garbage collector?"
+  ],
+  "nat:h009": [
+   "Which directory in the libsamplerate source code tarball contains example programs for src_process()?",
+   "What is the configured Program directory for libsamplerate?"
+  ],
+  "nat:h010": [
+   "On what date was Limine-Snapper-Sync version 1.18.0 released?",
+   "Which hash function supported in Limine-Snapper-Sync version 1.18.0 is faster than SHA256?"
+  ],
+  "nat:h011": [
+   "In systemd-boot, what type of boot menu entry is formed when an entry is immediately followed by a sub-entry and disables autoboot when named by path or index?"
+  ],
+  "nat:h012": [
+   "Which file expected on the server alongside `limine-bios.sys` has its BLAKE2B hash enrolled into the Limine EFI executable image for Secure Boot?"
+  ],
+  "nat:h013": [
+   "In OpenVPN updates, which configure option was removed to stop supporting client-/p2p-only binary builds?",
+   "In OpenVPN updates, what is the updated default adapter type created by tapctl.exe?"
+  ],
+  "nat:h014": [
+   "In OpenVPN, what command introduced in version 2.1 or higher handles \">NEED-STR\" notifications?",
+   "In OpenVPN, what command shows connected clients?"
+  ],
+  "nat:h015": [
+   "Which PCRE2 patch restores STR_END during JIT backtracking through non-atomic variable-length lookbehinds?",
+   "Which PCRE2 patch fixes CVE-2022-1587?"
+  ],
+  "nat:h016": [
+   "Which configure option addresses sudo segmentation faults on Linux, and which path do some operating systems provide for the 'cd' command?"
+  ],
+  "nat:h017": [
+   "In which sudo version was the default restriction on running commands as an unknown runas ID introduced?",
+   "In which sudo version was preservation of env_check variables under env_reset introduced?"
+  ],
+  "nat:h018": [
+   "How does the systemd environment variable that overrides checking the first boot flag file created by PID 1 relate to the variable that overrides systemd-logind's built-in EFI reboot logic?"
+  ],
+  "nat:h019": [
+   "In systemd unit files, which directive propagates reloads to other units?",
+   "In systemd unit files, which condition checks whether a kernel module is loaded?"
+  ],
+  "nat:h020": [
+   "Which systemd components are specifically referenced in the context of home directories?",
+   "Which systemd components are specifically referenced in the context of device management?"
+  ],
+  "nat:h021": [
+   "In the Userspace RCU API, which RCU flavor does not require calling rcu_register_thread()?",
+   "In the Userspace RCU API, which flag is used if worker threads associated with a new helper thread require real-time response?"
+  ],
+  "nat:h022": [
+   "Which auditctl command option is wrapped by scripts to locate and signal the audit daemon, and which service file was developed through trial and error from well-intentioned patches gone wrong?"
+  ],
+  "nat:h023": [
+   "Which specific OS installer is described as a severe hazard to LUKS containers?",
+   "Which LUKS version's header might be damaged while the LUKS container is still mapped?"
+  ],
+  "nat:h024": [
+   "In the garbage collector debugging advice, what function called inside big_realloc is recommended to be removed via an appropriate #define?"
+  ],
+  "nat:h025": [
+   "In Boehm GC, which function in include/gc.h provides finalizer registration?",
+   "In Boehm GC, what build flag eliminates the dangling pointer risk from user-defined finalizer dependencies in finalize.c?"
+  ],
+  "nat:h026": [
+   "In the garbage collector, what is the mark state reset to when the mark stack overflows?",
+   "In the garbage collector, how many mark bits are allocated per word?"
+  ],
+  "nat:h027": [
+   "When building the Boehm-Demers-Weiser garbage collector with the -DREDIRECT_MALLOC option, which function is malloc redirected to?",
+   "When using the Boehm-Demers-Weiser garbage collector as a leak detector, which function is normally used to deallocate objects?"
+  ],
+  "nat:h028": [
+   "Which individual copyright holders of the garbage collector code share their last names with the Boehm-Demers-Weiser collector analyzed by Detlefs, Dosser and Zorn?"
+  ],
+  "nat:h029": [
+   "What execution state and what environment variable setting both cause the collector lock to bypass pure spinning or busy waiting first?"
+  ],
+  "nat:h030": [
+   "Which function may yield only 1900 samples on its first call with 1000 input samples at ratio 2, and which function was designed for converting a whole file all at once?"
+  ],
+  "nat:h031": [
+   "Which option was removed from the Snapper CLI to fix empty list-configs?",
+   "Which option in the Snapper CLI handles out-of-sync prevention when adding snapshots?"
+  ],
+  "nat:h032": [
+   "In the bootloader configuration, what is the default value of wallpaper_style?",
+   "In the bootloader configuration, at how many characters is an option's value truncated?"
+  ],
+  "nat:h033": [
+   "How does Limine's minimum partition size for a BIOS/GPT device relate to the memory boundary below which modules must fit on the IA-32 UEFI port?"
+  ],
+  "nat:h034": [
+   "Which OpenVPN proxy option relates to forcing IPv4 when paired with UDP?",
+   "Which OpenVPN proxy option is vulnerable to pre-authentication remote crashes under CVE-2017-7520?"
+  ],
+  "nat:h035": [
+   "In OpenVPN what option does the static challenge/response protocol use compared with the management version in which the {KID} argument was added?"
+  ],
+  "nat:h036": [
+   "Which sudo version superseded the sudoers2ldif script with cvtsudoers?",
+   "Which sudo version stopped allowing commands to run as an unknown user or group ID by default?"
+  ],
+  "nat:h037": [
+   "Which systemd environment variable overrides the default UNIX crypt() hash method prefix?",
+   "Which systemd environment variable overrides the compiled-in fallback hostname?"
+  ],
+  "nat:h038": [
+   "Which login service is ordered after nss-user-lookup.target, and which component mounts home directories with UID mapping applied by default?"
+  ],
+  "nat:h039": [
+   "How many records are in a simple audit event in the audit system?",
+   "What audit backlog size is suggested when casually collecting SELinux AVCs in the audit system?"
+  ],
+  "nat:h040": [
+   "When reencrypting a LUKS header with cryptsetup for gcrypt 1.5.x or earlier, which hash is specified with the --hash option?",
+   "In cryptsetup LUKS2, what replaced PBKDF2?"
+  ],
+  "nat:h041": [
+   "In the garbage collector, which signals are used by default on Linux?",
+   "In the garbage collector, which field specifies the layout of objects in a chunk?"
+  ],
+  "nat:h042": [
+   "In the discussed garbage collection implementation, at what rate are long chains of finalizable objects finalized, and what principal goal of garbage collection is threatened if object B is finalized before A?"
+  ],
+  "nat:h043": [
+   "In the garbage collector, which function allocates the object kind heavily used by the GCJ runtime?",
+   "In the garbage collector, which function explicitly checks for interior pointers if ALL_INTERIOR_POINTERS is not defined?"
+  ],
+  "nat:h044": [
+   "What only appears in Boehm GC collector error reports when using -DREDIRECT_MALLOC=GC_malloc alone?",
+   "What script replaces program counter values on adb systems in Boehm GC?"
+  ],
+  "nat:h045": [
+   "Which BDWGC tutorial slides were presented at ISMM two years after the publication of \"Bounding Space Usage of Conservative Garbage Collectors\"?"
+  ],
+  "nat:h046": [
+   "Which processor model yielded far less encouraging preliminary results with the garbage collector, and what function enables incremental/generational collection with its parallel collector?"
+  ],
+  "nat:h047": [
+   "When using SRC_SINC_* converters to get 2000 output samples, how many samples did the user put in?",
+   "When using SRC_SINC_* converters to get 2000 output samples, how many samples should always be supplied at the input?"
+  ],
+  "nat:h048": [
+   "Which desktop application was added in version 1.3.0, and which native command is supported by the opensuse restore method?"
+  ],
+  "nat:h049": [
+   "In Limine, what firmware table provides the fallback DTB?",
+   "In Limine, what firmware function cannot reach addresses above 4 GiB on IA-32 UEFI?"
+  ],
+  "nat:h050": [
+   "Which cipher was added for use in the OpenVPN channel whose packets mssfix tries to limit when configured by max-packet-size?"
+  ],
+  "nat:h051": [
+   "In the OpenVPN management interface, which web-based authentication method is deprecated?",
+   "In the OpenVPN management interface, which prompt must clients announcing a version > 1 handle?"
+  ],
+  "nat:h052": [
+   "Which Sudo version introduced the change where a pipe is only used when I/O logging is enabled?",
+   "Which Sudo version introduced the change where sudo no longer sets the USERNAME environment variable?"
+  ],
+  "nat:h053": [
+   "Which debugging environment variable overrides the file path that always takes precedence when evaluating `$SYSTEMD_REMOUNT_ROOT_RW=1`?"
+  ],
+  "nat:h054": [
+   "Which systemd condition directive checks for memory pressure?",
+   "Which systemd directive specifies the memory pressure threshold in seconds?"
+  ],
+  "nat:h055": [
+   "What UID range is automatically assigned to home directories managed by systemd-homed, falling between the 0\u202660000 and 60514\u202665534 ranges mapped by default?"
+  ],
+  "nat:h056": [
+   "Which functions are specified to be called before invoking pthread_exit() compared with before allowing dlclose() to complete?"
+  ],
+  "nat:h057": [
+   "What short option is common to the aureport command for all account modifications this month compared with the aureport command piped from ausearch for the unsuccessful-access key?"
+  ],
+  "nat:h058": [
+   "Which disk-encryption format does cryptsetup recommend for a user who does not understand the cryptographic background well?",
+   "Which tool from the cryptsetup package can change the volume key of the format that cryptsetup recommends for users who do not understand the cryptographic background well?"
+  ],
+  "nat:h059": [
+   "In the Boehm garbage collector, which macro enables debugging allocation when defined prior to including gc.h?",
+   "In the Boehm garbage collector, which function can obtain the real object address of pointer p for GC_is_marked?"
+  ],
+  "nat:h060": [
+   "Which C++ construct should finalization not emulate, and how many open files do most modern systems allow?"
+  ],
+  "nat:h061": [
+   "In the Boehm-Demers-Weiser garbage collector, what is built by linking through the first words of objects when sweeping pages allocated in chunks of size HBLKSIZE?"
+  ],
+  "nat:h062": [
+   "For the collector, what script replaces program counter values with symbolic names on adb systems compared with what utility in /usr/bin is recommended for Linux leak detection?"
+  ],
+  "nat:h063": [
+   "According to bdwgc documentation, which branch should code contributions be rebased to?",
+   "According to bdwgc documentation, which collector configuration can significantly outperform malloc/free in multi-threaded environments?"
+  ],
+  "nat:h064": [
+   "What is presented with a complete event in the feed API, what list holds ausearch/aureport/auparse records until an event is complete, and what strategy does the kernel's rule engine use?"
+  ],
+  "nat:h065": [
+   "In the context of LUKS and disk encryption, what tool supports hidden containers, what target device is zeroed using cat, and what is the default unlock time for LUKS2?"
+  ],
+  "nat:h066": [
+   "When debugging the Boehm-Demers-Weiser conservative garbage collector, what function breakpoint is suggested to identify large allocation calls?",
+   "In the Boehm-Demers-Weiser conservative garbage collector, what maximum new_size in big_realloc invokes GC_realloc?"
+  ],
+  "nat:h067": [
+   "What alternative mechanism avoids breaking up objects, what problem results from failing to split an object under topologically ordered finalization, and what are finalizers intended for?"
+  ],
+  "nat:h068": [
+   "When using the garbage collector for leak detection, what script replaces program counter values on adb systems, what routine is normally used to deallocate objects, and what program is recommended in /usr/bin?"
+  ],
+  "nat:h069": [
+   "In the Boehm-GC documentation, what Stack Overflow tag is recommended for technical questions?",
+   "According to the Boehm-GC documentation, in what year was \"Bounding Space Usage of Conservative Garbage Collectors\" published?",
+   "According to the Boehm-GC documentation, who authored \"Memory Allocation Costs in Large C and C++ Programs\"?"
+  ],
+  "nat:h070": [
+   "Regarding the garbage collector, what machine model was used in preliminary experiments, which function enables incremental collection with the parallel collector, and what institution developed the algorithm it adapts?"
+  ],
+  "nat:h071": [
+   "In libsamplerate, which function is passed each new block of audio data?",
+   "In the libsamplerate Q3 example, what intermediate sample rate is 44.1 upsampled to?",
+   "In libsamplerate, by what factor is src_ratio more accurate than the crystal clock source?"
+  ],
+  "nat:h072": [
+   "What default value is used if SPACE_NUMBER is unset, how many formats does SNAPSHOT_FORMAT_CHOICE add, and which issue number fixed non-unique systemd-run unit names?"
+  ],
+  "nat:h073": [
+   "In Limine, what is the minimum BIOS/GPT partition size?",
+   "In Limine, below what boundary must IA-32 UEFI modules fit?",
+   "In Limine, which PCR receives on-disk limine.conf bytes?"
+  ],
+  "nat:h074": [
+   "Which CVE in OpenVPN fixed tapctl calling netsh.exe without a full path?",
+   "What is the minimum RSA key size for OpenVPN mbed TLS builds?",
+   "Which OpenVPN option was introduced in OpenVPN 2.4 to generate random tokens?"
+  ],
+  "nat:h075": [
+   "Which distribution shipped with PCRE2 10.44 reaches EOL on 31 May 2030?",
+   "Which PCRE2 packaging source is described as a rolling release?",
+   "Which distribution shipped with PCRE2 10.39 reaches EOL on 01 Apr 2027?"
+  ],
+  "nat:h076": [
+   "In the sudo documentation, what is the path of the sudo binary that requires chmod 4755?",
+   "In the sudo documentation, what macro is defined in config.h for SVR4 shadow passwords?",
+   "In the sudo documentation, what is the standalone path for cd?"
+  ],
+  "nat:h077": [
+   "In sudo, which default option resets HOME and MAIL?",
+   "Which version of sudo stopped using /tmp/.odus for time stamps?",
+   "In sudo, which option restores legacy group matching?"
+  ],
+  "nat:h078": [
+   "In systemd, which path is replaced by $SYSTEMD_PROC_CMDLINE?",
+   "In systemd, which function handles allocations under $SYSTEMD_MEMPOOL=0?",
+   "In systemd, which manager often omits tracking swap units?"
+  ],
+  "nat:h079": [
+   "Which systemd configuration directive defines the CPU quota period?",
+   "Which systemd configuration directive defines the maximum defer trigger time for sockets?",
+   "Which systemd configuration directive defines the managed OOM memory pressure duration?"
+  ],
+  "nat:h080": [
+   "Which module implicitly synthesizes dynamic user records, which long switch enables systemd-nspawn's automatic UID range allocation, and what value should the lower 16-bits be set to for the first container UID?"
+  ],
+  "nat:h081": [
+   "For the Linux Audit System, what minimum kernel version is listed as a runtime dependency?",
+   "For the Linux Audit System, what systemd service file is used for the daemon?",
+   "For the Linux Audit System, what two warning levels track logging space?"
+  ],
+  "nat:h082": [
+   "In LUKS documentation, what flag disables keyring storage in LUKS2?",
+   "In LUKS documentation, how much spare area may a 240GB SSD have?",
+   "In LUKS2 documentation, what algorithm slightly improves bad passphrase protection in LUKS2?"
+  ],
+  "nat:h083": [
+   "In Boehm-Demers-Weiser collector debugging, what should be tried if a bug in the collector itself is suspected, which header redefines pthread_create, and what realloc increment factor is suggested?"
+  ],
+  "nat:h084": [
+   "In the garbage collector finalization documentation, which C++ class provides finalization, what open file limit example warrants a descriptor caching scheme, and what function call at program start enables on-demand finalization?"
+  ],
+  "nat:h085": [
+   "In the garbage collector, what mode is initially assumed instead of incremental mode?",
+   "In the garbage collector, which allocator is used for sufficiently small local counter values?",
+   "In the garbage collector, what objects can be allocated to black-listed pages?"
+  ],
+  "nat:h086": [
+   "For collector leak diagnostics, which program should be installed in `/usr/bin`, which option redirects `malloc` when building the collector, and which script replaces program counter values on systems supporting `adb`?"
+  ],
+  "nat:h087": [
+   "For the bdwgc project, what C string package header is included in the distribution?",
+   "Which git branch of the bdwgc project contains the development snapshot?",
+   "Which Stack Overflow tag is used for technical questions about the bdwgc project?"
+  ],
+  "nat:h088": [
+   "In the parallel garbage collector benchmarks, what descriptor value indicates a removed queue entry, by what multiple of sequential execution time do two thread-local allocation clients run, and what function is first repeatedly attempted to acquire the allocation lock under -DTHREAD_LOCAL_ALLOC?"
+  ],
+  "nat:h089": [
+   "In the sample rate converter FAQ, what intermediate sample rate is given in the Q3 example?",
+   "In the sample rate converter FAQ, how many samples are put in during Q6?",
+   "In the sample rate converter FAQ, how many input samples should always be supplied to get 2000 output samples?"
+  ],
+  "nat:h090": [
+   "What configuration argument was added alongside EFI and BIOS validation methods, which desktop application was added in version 1.3.0, and which CLI tool dropped `--no-force-save`?"
+  ],
+  "nat:h091": [
+   "In Limine configuration, what countdown is stopped by using the mouse?",
+   "In Limine configuration, which paging mode is supported on loongarch64?",
+   "In Limine configuration, what is the default value of the mouse setting?"
+  ],
+  "nat:h092": [
+   "In the Limine bootloader, which fallback firmware table supplies the DTB?",
+   "In the Limine bootloader, what is the minimum partition size for a BIOS install on GPT?",
+   "In the Limine bootloader, what hash type must be appended to file paths?"
+  ],
+  "nat:h093": [
+   "In OpenVPN, what new packet format includes peer-id?",
+   "In OpenVPN, which management version activates multi-line responses for pkcs11-id commands?",
+   "In OpenVPN, what optional parameter do --mssfix and --fragment allow?"
+  ],
+  "nat:h094": [
+   "In OpenVPN management documentation, what minimum client version supports username-only prompting, what is the total byte limit including INFO_PRE:WEB_AUTH:flags, and which directive is required by the remote command?"
+  ],
+  "nat:h095": [
+   "In sudo administration, what library function resolves duplicate group-IDs?",
+   "In sudo administration, what configure flag restores pre-1.7.0 search behavior?",
+   "In sudo administration, what utility superseded sudoers2ldif in version 1.8.23?"
+  ],
+  "nat:h096": [
+   "Under systemd, what path is checked for a new root file system during soft-reboot?",
+   "What is the default netlink reply timeout for systemd?",
+   "Where are host home records kept by default in systemd?",
+   "Under systemd, what path is checked for a new root file system during soft-reboot?"
+  ],
+  "nat:h097": [
+   "Which systemd directive configures the CPU quota period?",
+   "Which systemd directive configures the allowed system call architectures?",
+   "Which systemd directive configures the CPU feature condition?"
+  ]
+ }
+}

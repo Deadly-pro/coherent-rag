@@ -38,3 +38,45 @@ returned is about the same for all strategies (about 620-650 characters per chun
 - n=48-49 per half: differences under about 10 points are not resolvable. The gain here (about 25 points) is large enough to see.
 - A split that cuts a fact in two or loses the topic name ("In Limine, ...") could hurt on other phrasings; not tested.
 - The reranker is the small MiniLM-L6 model downloaded from Hugging Face (about 90 MB), like the embedding model before it.
+
+---
+
+# Part 2: flash-based splitting and flash answer arms (cost $0.12, cumulative $3.983 of $4.90)
+
+Script `eval/h4_flash.py`; raw `results/h4_flash_retrieval.json`, `results/h4_answers.json`. All 97 hard questions, `deepseek-v4.1-flash`,
+temperature 0, scorer v2. No tuning was done on these numbers; they are reported on all 97 and on the test half.
+
+## Retrieval (all gold chunks in top k=5, all 97)
+| Question form | Current retriever | Rule split + rerank | Flash split + rerank |
+|---|---|---|---|
+| Original template questions | 50.5% | 75.3% | 62.9% |
+| Flash-rewritten "natural" questions | 51.5% | 71.1% | 60.8% |
+
+- Flash's own decomposition recalls **less** than the dumb "split on and/commas" rule (63% vs 75%). The rule wins because these questions
+  are templated; flash sometimes splits differently from how the facts are laid out, or drops the topic name.
+- The rewrite test was **not clean**: flash's "natural" rewrites often still contain "and" (see `nat` in the JSON), so the rule split
+  barely suffers (75% -> 71%). Treat the rule-split number as flattered and the flash-split number as the more honest one.
+
+## Answer accuracy (flash, 97 questions)
+| Arm | Chunks given | All 97 | Test half (48) | Abstain rate |
+|---|---|---|---|---|
+| Current retriever, top 5 | 5 | 57.7% | 56.2% | 40% |
+| Flash split + rerank, top 5 | up to 5 | 74.2% | 70.8% | 25% |
+| Current retriever, top 12 | 12 | **78.4%** | 75.0% | 16% |
+
+Paired exact McNemar on 97: split vs base 22 fixed / 6 broken (p=0.004); top-12 vs base 20 / 0 (p<0.001); **top-12 vs split 11 / 7 (p=0.48, not
+distinguishable)**. By kind (base / split / top-12): two-chunk 68% / 86% / 84%; three-chunk 38% / 53% / 68%.
+
+## Reading
+- Answer accuracy tracks recall: when all chunks are in context flash mostly answers correctly. The bottleneck on multi-fact questions
+  is still retrieval, as before.
+- **The simplest fix is as good as the clever one.** Just handing over 12 chunks instead of 5 beats base by 21 points and is not
+  distinguishable from flash split+rerank, and on three-fact questions it is ahead (68% vs 53%). Splitting's advantage is **tokens**
+  (5 chunks instead of 12, about 2.4x less context), and it needs extra flash calls to split plus a reranker model.
+- At flash prices a 12-chunk prompt costs about $0.0004 extra per query. The token saving only matters with an expensive model or long
+  latency budgets. For this project the practical recommendation is: retrieve more chunks (and/or retry at 12 on abstain, already in
+  the pipeline behind `retry_k`) before building a decomposition pipeline.
+- The 40% abstain rate at k=5 also confirms the earlier H2 worry: here the abstention retry would fire often (these questions fail
+  loudly), unlike the feared partial-answer case, which this run did not count.
+- Caveats: 97 questions, one run, one model, template-written questions, scorer v2 on multi-part answers is unvalidated (token
+  containment may under- or over-credit). The question set rewards retrieval of all chunks; it does not test reasoning.
