@@ -1,0 +1,18 @@
+{
+ "synthetic": {
+  "chunks": 75,
+  "questions": 108,
+  "mean_invalidated_top5_key": 9.3,
+  "mean_invalidated_cited_key": 2.33,
+  "pct_questions_top5": 8.6,
+  "pct_questions_cited": 2.2
+ },
+ "real": {
+  "chunks": 1037,
+  "questions": 151,
+  "edited_chunks_sampled": 69,
+  "mean_invalidated_top5_key": 3.03,
+  "pct_questions_top5": 2.0,
+  "note": "each edit touches a gold chunk; ~1 question is truly affected, the rest is needless"
+ }
+}
