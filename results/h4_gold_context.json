@@ -1,0 +1,789 @@
+{
+ "n": 97,
+ "acc_gold_context": 1.0,
+ "abstain": 0,
+ "by_kind": {
+  "hard2": 1.0,
+  "hard3": 1.0
+ },
+ "spent_cumulative": 3.9964334599999973,
+ "wrong_examples": [],
+ "per_item": [
+  {
+   "id": "h001",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "auditctl",
+   "gold": "auditctl"
+  },
+  {
+   "id": "h002",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "XTS mode requires two keys, and LUKS metadata offers the feature of storing the cipher.",
+   "gold": "XTS mode and LUKS metadata"
+  },
+  {
+   "id": "h003",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "GC_malloc_atomic is cited alongside typed allocation, and HBLKSIZE defines the collector's chunk size.",
+   "gold": "`GC_malloc_atomic` and `HBLKSIZE`"
+  },
+  {
+   "id": "h004",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "`GC_register_disappearing_link` provides the alternative to breaking up objects, and `GC_set_finalize_on_demand(1)` should be called at prog",
+   "gold": "`GC_register_disappearing_link` and `GC_set_finalize_on_demand(1)`"
+  },
+  {
+   "id": "h005",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The mark bit array in the page header is scanned, and the file `pthread_stop_world.c` implements stopping threads for Linux.",
+   "gold": "mark bit array and `pthread_stop_world.c`"
+  },
+  {
+   "id": "h006",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Objects are normally deallocated with `GC_FREE`, and the build option `-DREDIRECT_MALLOC=GC_malloc` can be used to redirect malloc to the co",
+   "gold": "`GC_FREE` and `-DREDIRECT_MALLOC=GC_malloc`"
+  },
+  {
+   "id": "h007",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Interface Overview",
+   "gold": "Interface Overview"
+  },
+  {
+   "id": "h008",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The older machine was a Pentium Pro; thread-local allocation is added by building with `-DTHREAD_LOCAL_ALLOC`.",
+   "gold": "Pentium Pro machine, -DTHREAD_LOCAL_ALLOC"
+  },
+  {
+   "id": "h009",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The example programs are in the examples/ directory; the configured Program directory is /usr/local/bin.",
+   "gold": "examples/ and /usr/local/bin"
+  },
+  {
+   "id": "h010",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Limine-Snapper-Sync 1.18.0 was released on 2025-11-27, and Blake3 is the supported hash function faster than SHA256.",
+   "gold": "2025-11-27 and Blake3"
+  },
+  {
+   "id": "h011",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "A directory entry.",
+   "gold": "directory"
+  },
+  {
+   "id": "h012",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "limine.conf",
+   "gold": "`limine.conf`"
+  },
+  {
+   "id": "h013",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The `--disable-server` configure option was removed, and tapctl.exe now defaults to creating `ovpn-dco` adapters.",
+   "gold": "`--disable-server` and `ovpn-dco`"
+  },
+  {
+   "id": "h014",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The `needstr` command (OpenVPN 2.1 or higher) handles `>NEED-STR` notifications; the `status` command shows connected clients.",
+   "gold": "needstr and status"
+  },
+  {
+   "id": "h015",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "`patches/pcre2-10.48-Fix-JIT-STR_END.patch` restores STR_END during JIT backtracking through non-atomic variable-length lookbehinds, and `pa",
+   "gold": "`patches/pcre2-10.48-Fix-JIT-STR_END.patch` and `patches/pcre2-10.40-B-Fixed-an-issue-affecting.patch`"
+  },
+  {
+   "id": "h016",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Use configure with `--disable-pie`; some operating systems provide `/usr/bin/cd`.",
+   "gold": "--disable-pie and /usr/bin/cd"
+  },
+  {
+   "id": "h017",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "1.8.30 and 1.6.9, respectively.",
+   "gold": "1.8.30 and 1.6.9"
+  },
+  {
+   "id": "h018",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "`$SYSTEMD_FIRST_BOOT` overrides the first boot flag file check, and `$SYSTEMD_REBOOT_TO_BOOT_LOADER_MENU` overrides systemd-logind's built-i",
+   "gold": "$SYSTEMD_FIRST_BOOT and $SYSTEMD_REBOOT_TO_BOOT_LOADER_MENU"
+  },
+  {
+   "id": "h019",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "PropagatesReloadTo= propagates reloads to other units, and ConditionKernelModuleLoaded= checks whether a kernel module is loaded.",
+   "gold": "PropagatesReloadTo= and ConditionKernelModuleLoaded="
+  },
+  {
+   "id": "h020",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Home directories: `systemd-homed`; device management: `systemd-udevd`.",
+   "gold": "`systemd-homed` and `systemd-udevd`"
+  },
+  {
+   "id": "h021",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The rcu-bp (\"bullet proof\" RCU) flavor does not require rcu_register_thread(). Use the URCU_CALL_RCU_RT flag for real-time response worker t",
+   "gold": "rcu-bp and URCU_CALL_RCU_RT"
+  },
+  {
+   "id": "h022",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The scripts wrap the auditctl --signal option, and the auditd.service file was developed through trial and error from well-intentioned patch",
+   "gold": "auditctl --signal and auditd.service"
+  },
+  {
+   "id": "h023",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The Ubuntu installer is described as a severe hazard to LUKS containers. A LUKS1 header might be damaged while the container is still mapped",
+   "gold": "Ubuntu installer and LUKS1"
+  },
+  {
+   "id": "h024",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "GC_free",
+   "gold": "GC_free"
+  },
+  {
+   "id": "h025",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "GC_register_finalizer in include/gc.h provides finalizer registration, and building the collector with -DJAVA_FINALIZATION eliminates the da",
+   "gold": "`GC_register_finalizer` and `-DJAVA_FINALIZATION`"
+  },
+  {
+   "id": "h026",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The mark state is reset to `MS_INVALID` when the mark stack overflows, and one mark bit is allocated per word.",
+   "gold": "`MS_INVALID` and one"
+  },
+  {
+   "id": "h027",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "With -DREDIRECT_MALLOC, malloc is redirected to GC_malloc; objects are normally deallocated with GC_FREE.",
+   "gold": "GC_malloc and GC_FREE"
+  },
+  {
+   "id": "h028",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Hans-J. Boehm and Alan J. Demers (Boehm and Demers); no individual copyright holder named Weiser is listed.",
+   "gold": "Hans-J. Boehm and Alan J. Demers"
+  },
+  {
+   "id": "h029",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "A collection in progress causes the pure spinning stage to be skipped; setting `GC_NPROCS=1` causes some collector lock acquisitions to yiel",
+   "gold": "A collection is in progress and setting `GC_NPROCS` to 1"
+  },
+  {
+   "id": "h030",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "src_process() may yield only 1900 samples on its first call; src_simple() was designed for converting a whole file all at once.",
+   "gold": "src_process() and src_simple()"
+  },
+  {
+   "id": "h031",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The `--no-dbus` option was removed from the Snapper CLI, and `--add` handles out-of-sync prevention when adding snapshots.",
+   "gold": "`--no-dbus` and `--add`"
+  },
+  {
+   "id": "h032",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The default value of wallpaper_style is stretched, and an option's value is truncated at 4095 characters.",
+   "gold": "`stretched` and 4095 characters"
+  },
+  {
+   "id": "h033",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The BIOS/GPT partition must be at least 32KiB, and on the IA-32 UEFI port modules must fit below 4 GiB.",
+   "gold": "32KiB and 4 GiB"
+  },
+  {
+   "id": "h034",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "`--socks-proxy` (paired with `--proto udp*`) and `--http-proxy` (with NTLM authentication, per CVE-2017-7520).",
+   "gold": "`--socks-proxy` and `--http-proxy`"
+  },
+  {
+   "id": "h035",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The static challenge/response protocol uses OpenVPN's --static-challenge option, and the {KID} argument was added in management version 5.",
+   "gold": "--static-challenge and version 5"
+  },
+  {
+   "id": "h036",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "sudo 1.8.23 superseded sudoers2ldif with cvtsudoers, and sudo 1.8.30 stopped allowing commands to run as an unknown user or group ID by defa",
+   "gold": "1.8.23 and 1.8.30"
+  },
+  {
+   "id": "h037",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "`$SYSTEMD_CRYPT_PREFIX` overrides the UNIX `crypt()` hash method prefix, and `$SYSTEMD_DEFAULT_HOSTNAME` overrides the compiled-in fallback ",
+   "gold": "`$SYSTEMD_CRYPT_PREFIX` and `$SYSTEMD_DEFAULT_HOSTNAME`"
+  },
+  {
+   "id": "h038",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The login service ordered after nss-user-lookup.target is systemd-logind.service, and systemd-homed mounts its managed home directories with",
+   "gold": "`systemd-logind.service` and `systemd-homed`"
+  },
+  {
+   "id": "h039",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "A simple audit event has one record, and a backlog size of about 256 is suggested when casually collecting SELinux AVCs.",
+   "gold": "one and 256"
+  },
+  {
+   "id": "h040",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "For gcrypt 1.5.x or earlier, reencrypt with --hash sha256. In LUKS2, PBKDF2 was replaced by Argon2.",
+   "gold": "sha256 and Argon2"
+  },
+  {
+   "id": "h041",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "On Linux, the collector uses SIGPWR and SIGXCPU by default. The hb_descr field specifies the layout of objects in a heap chunk.",
+   "gold": "SIGPWR, SIGXCPU, hb_descr"
+  },
+  {
+   "id": "h042",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Long chains of finalizable objects are finalized one per collection. If B is finalized before A, the principal goal threatened is avoiding d",
+   "gold": "one per collection and to avoid dangling pointers"
+  },
+  {
+   "id": "h043",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "`GC_gcj_malloc` allocates the kind heavily used by the GCJ runtime; `GC_push_all_stack` explicitly checks for interior pointers when `ALL_IN",
+   "gold": "`GC_gcj_malloc` and `GC_push_all_stack`"
+  },
+  {
+   "id": "h044",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Only object addresses appear in the error reports; on adb systems, the `tools/callprocs.sh` script replaces program counter values with symb",
+   "gold": "object addresses and tools/callprocs.sh"
+  },
+  {
+   "id": "h045",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The Boehm-Demers-Weiser Conservative Garbage Collector (ISMM 2004 tutorial slides).",
+   "gold": "The Boehm-Demers-Weiser Conservative Garbage Collector"
+  },
+  {
+   "id": "h046",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "An older Pentium Pro machine yielded far less encouraging preliminary results; `GC_enable_incremental` enables incremental/generational coll",
+   "gold": "Pentium Pro and `GC_enable_incremental`"
+  },
+  {
+   "id": "h047",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The user put in 1000 samples; to reliably get 2000 output samples, always supply 1500 input samples.",
+   "gold": "1000 samples and 1500 samples"
+  },
+  {
+   "id": "h048",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The added desktop app was `limine-snapper-restore.desktop`, and the `opensuse` restore method supports native `snapper rollback <id>`.",
+   "gold": "`limine-snapper-restore.desktop` and `snapper rollback <id>`"
+  },
+  {
+   "id": "h049",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The fallback DTB comes from the firmware's `EFI_DTB_TABLE_GUID` table. On IA-32 UEFI, firmware's `HashLogExtendEvent` cannot reach addresses",
+   "gold": "`EFI_DTB_TABLE_GUID` and `HashLogExtendEvent`"
+  },
+  {
+   "id": "h050",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "ChaCha20-Poly1305",
+   "gold": "ChaCha20-Poly1305"
+  },
+  {
+   "id": "h051",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "The OPEN_URL method is deprecated, and clients announcing a version > 1 must handle the '>PK_SIGN' prompt (responding with 'pk-sig').",
+   "gold": "OPEN_URL and >PK_SIGN"
+  },
+  {
+   "id": "h052",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "1.8.20 and 1.8.26, respectively.",
+   "gold": "1.8.20 and 1.8.26"
+  },
+  {
+   "id": "h053",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "$SYSTEMD_FSTAB",
+   "gold": "$SYSTEMD_FSTAB"
+  },
+  {
+   "id": "h054",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "ConditionMemoryPressure= checks for memory pressure, and MemoryPressureThresholdSec= specifies the memory pressure threshold in seconds.",
+   "gold": "ConditionMemoryPressure= and MemoryPressureThresholdSec="
+  },
+  {
+   "id": "h055",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "60001\u202660513",
+   "gold": "60001\u202660513"
+  },
+  {
+   "id": "h056",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "rcu_unregister_thread() must be called before invoking pthread_exit(), and rcu_barrier() is used to ensure completion before allowing dlclos",
+   "gold": "`rcu_unregister_thread()` and `rcu_barrier()`"
+  },
+  {
+   "id": "h057",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "-i",
+   "gold": "-i"
+  },
+  {
+   "id": "h058",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "LUKS is recommended; cryptsetup-reencrypt from the cryptsetup package can change the volume key.",
+   "gold": "LUKS and cryptsetup-reencrypt"
+  },
+  {
+   "id": "h059",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Defining `GC_DEBUG` before including gc.h enables debugging allocation; `GC_base(p)` obtains the real (base) address of the object pointed t",
+   "gold": "GC_DEBUG and GC_base"
+  },
+  {
+   "id": "h060",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Finalization should not emulate C++ destructors, and most modern systems allow thousands of open files.",
+   "gold": "C++ destructors and thousands"
+  },
+  {
+   "id": "h061",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "A free list is built, linked through the first words of the objects themselves.",
+   "gold": "a free list"
+  },
+  {
+   "id": "h062",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "On adb systems, the `tools/callprocs.sh` script replaces program counter values with symbolic names; for Linux leak detection, `addr2line` i",
+   "gold": "tools/callprocs.sh and addr2line"
+  },
+  {
+   "id": "h063",
+   "kind": "hard2",
+   "ok": true,
+   "abst": false,
+   "ans": "Code contributions should be rebased to the latest master branch. In multi-threaded environments, a collector configured for thread-local al",
+   "gold": "master and thread-local allocation"
+  },
+  {
+   "id": "h064",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The feed API presents a callback function with a single, complete event. ausearch/aureport/auparse put records on a holding list until the e",
+   "gold": "callback function, holding list, and first match wins"
+  },
+  {
+   "id": "h065",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Truecrypt supports hidden containers; cat /dev/zero > /dev/mapper/e1 zeroes the encrypted device e1; the default unlock time for LUKS2 is 2 ",
+   "gold": "Truecrypt, /dev/mapper/e1, 2 seconds"
+  },
+  {
+   "id": "h066",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Set a breakpoint in GC_default_warn_proc to identify large allocation calls; in big_realloc, new_size <= 10000 invokes GC_realloc.",
+   "gold": "GC_default_warn_proc and 10000"
+  },
+  {
+   "id": "h067",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "`GC_register_disappearing_link` is the alternative mechanism. Failing to split an object can leave an accidental cycle, resulting in a leak.",
+   "gold": "`GC_register_disappearing_link`, a leak, resource reclamation"
+  },
+  {
+   "id": "h068",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "On adb systems, `tools/callprocs.sh` can replace program counter values with symbolic names. Objects are normally deallocated with `GC_FREE`",
+   "gold": "tools/callprocs.sh, GC_FREE, addr2line"
+  },
+  {
+   "id": "h069",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Use the _boehm-gc_ tag on Stack Overflow; \"Bounding Space Usage of Conservative Garbage Collectors\" was published in 2002; \"Memory Allocatio",
+   "gold": "boehm-gc, 2002, Detlefs, Dosser and Zorn"
+  },
+  {
+   "id": "h070",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Preliminary experiments used an older Pentium Pro machine running an older kernel; `GC_enable_incremental` enables incremental collection wi",
+   "gold": "Pentium Pro, `GC_enable_incremental`, University of Tokyo"
+  },
+  {
+   "id": "h071",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "src_process() is passed each new block of audio data; the intermediate sample rate in the 44.1->96->44.1 example is 96; src_ratio is 4503599",
+   "gold": "src_process(), 96, 45035996"
+  },
+  {
+   "id": "h072",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "If SPACE_NUMBER is unset, it defaults to 5. SNAPSHOT_FORMAT_CHOICE adds 3 snapshot naming formats. Non-unique systemd-run unit names were fi",
+   "gold": "5, 3, #12"
+  },
+  {
+   "id": "h073",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The BIOS/GPT partition must be at least 32KiB, IA-32 UEFI modules must fit below 4 GiB, and PCR 9 receives the on-disk limine.conf bytes.",
+   "gold": "32KiB, 4 GiB, and PCR 9"
+  },
+  {
+   "id": "h074",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The tapctl full-path fix is CVE-2026-84226; the mbed TLS minimum RSA key size is 2048 bits; and the option introduced in OpenVPN 2.4 to gene",
+   "gold": "CVE-2026-84226, 2048 bits, --auth-gen-token"
+  },
+  {
+   "id": "h075",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "CentOS Stream 10; Arch; Ubuntu 22.04 \"Jammy Jellyfish\"",
+   "gold": "CentOS Stream 10, Arch, Ubuntu 22.04"
+  },
+  {
+   "id": "h076",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "/usr/local/bin/sudo; HAVE_GETSPNAM; /usr/bin/cd",
+   "gold": "/usr/local/bin/sudo, HAVE_GETSPNAM, /usr/bin/cd"
+  },
+  {
+   "id": "h077",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The env_reset sudoers option resets HOME and MAIL; sudo 1.6.8 stopped using /tmp/.odus for time stamp files; the match_group_by_gid Defaults",
+   "gold": "env_reset, 1.6.8, match_group_by_gid"
+  },
+  {
+   "id": "h078",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "$SYSTEMD_PROC_CMDLINE replaces the kernel command line in /proc/cmdline; under $SYSTEMD_MEMPOOL=0, libc malloc() is used for all allocations",
+   "gold": "/proc/cmdline, malloc(), and --user manager"
+  },
+  {
+   "id": "h079",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "CPUQuotaPeriodSec=, DeferTriggerMaxSec=, and ManagedOOMMemoryPressureDurationSec=",
+   "gold": "CPUQuotaPeriodSec=, DeferTriggerMaxSec=, ManagedOOMMemoryPressureDurationSec="
+  },
+  {
+   "id": "h080",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The `nss-systemd` module implicitly synthesizes dynamic user records; `--private-users=pick` enables systemd-nspawn's automatic UID range al",
+   "gold": "nss-systemd, --private-users=pick, zero"
+  },
+  {
+   "id": "h081",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Minimum kernel: >= 5.15; systemd service file: auditd.service; warning levels: \"space left\" and \"admin space left\".",
+   "gold": "kernel >= 5.15, auditd.service, \"space left\", and \"admin space left\""
+  },
+  {
+   "id": "h082",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The flag is \"--disable-keyring\", a 240GB SSD has about 16GB of spare area, and Argon2 slightly improves bad passphrase protection in LUKS2.",
+   "gold": "--disable-keyring, 16GB, Argon2"
+  },
+  {
+   "id": "h083",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Try the latest collector release; gc.h redefines pthread_create; use a realloc size increment factor of about 3/2.",
+   "gold": "latest collector release, gc.h, 3/2"
+  },
+  {
+   "id": "h084",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "C++ class: gc_cleanup (include/gc_cpp.h). Open-file-limit example: systems with a limit of 20 open files. On-demand finalization function: G",
+   "gold": "`gc_cleanup`, 20, and `GC_set_finalize_on_demand(1)`"
+  },
+  {
+   "id": "h085",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The collector initially assumes stop-the-world, non-incremental mode. For sufficiently small local counter values, the global allocator is u",
+   "gold": "Stop-the-world, non-incremental mode, global allocator, small pointer-free objects"
+  },
+  {
+   "id": "h086",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Install `addr2line` in `/usr/bin`; build with `-DREDIRECT_MALLOC=GC_malloc`; use `tools/callprocs.sh` to replace program counters with symbo",
+   "gold": "`addr2line`, `-DREDIRECT_MALLOC=GC_malloc`, and `tools/callprocs.sh`"
+  },
+  {
+   "id": "h087",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The C string package header is `cord.h`; the development snapshot is in the `master` branch of the bdwgc git repository; technical questions",
+   "gold": "cord.h, master, and boehm-gc"
+  },
+  {
+   "id": "h088",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "A removed queue entry's global descriptor is changed to zero; two clients with thread-local allocation run in only 1.4 times the sequential ",
+   "gold": "zero, 1.4, pthread_mutex_try_lock"
+  },
+  {
+   "id": "h089",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The Q3 example intermediate rate is 96 (44.1\u219296\u219244.1); Q6 puts in 1000 samples; to always get 2000 output samples, supply 1500 input samples",
+   "gold": "96, 1000, 1500"
+  },
+  {
+   "id": "h090",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "`TERMINAL_ARG`; the `limine-snapper-restore.desktop` app; and the `limine-snapper-sync` CLI.",
+   "gold": "`TERMINAL_ARG`, `limine-snapper-restore.desktop`, and `limine-snapper-sync`"
+  },
+  {
+   "id": "h091",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Using the mouse stops the `timeout` countdown; loongarch64 supports `4level` paging mode; the `mouse` setting defaults to `yes`.",
+   "gold": "`timeout`, `4level`, and `yes`"
+  },
+  {
+   "id": "h092",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The fallback DTB source is the firmware's EFI_DTB_TABLE_GUID table; the minimum GPT BIOS-boot partition size is 32KiB; and file paths must h",
+   "gold": "EFI_DTB_TABLE_GUID, 32KiB, BLAKE2b"
+  },
+  {
+   "id": "h093",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "P_DATA_V2 is the new packet format that includes peer-id; multi-line responses for pkcs11-id commands are activated for management-clients u",
+   "gold": "P_DATA_V2, \"version 7\", mtu"
+  },
+  {
+   "id": "h094",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "Username-only prompting requires the client to announce version >= 4; the total length is limited to 1024 bytes including INFO_PRE:WEB_AUTH:",
+   "gold": "4, 1024 bytes, and --management-query-remote"
+  },
+  {
+   "id": "h095",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "getgrgid(); --with-nsswitch=no; cvtsudoers",
+   "gold": "getgrgid(), --with-nsswitch=no, and cvtsudoers"
+  },
+  {
+   "id": "h096",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "The path checked is `/run/nextroot/`; the default netlink reply timeout is 25 seconds; host home records are kept in `/var/lib/systemd/home/",
+   "gold": "`/run/nextroot/`, 25 seconds, `/var/lib/systemd/home/`"
+  },
+  {
+   "id": "h097",
+   "kind": "hard3",
+   "ok": true,
+   "abst": false,
+   "ans": "CPUQuotaPeriodSec=, SystemCallArchitectures=, and ConditionCPUFeature=",
+   "gold": "CPUQuotaPeriodSec=, SystemCallArchitectures=, ConditionCPUFeature="
+  }
+ ]
+}

@@ -14,7 +14,9 @@ def dec(**kw):
 def test_router_signals_in_order():
     assert dec().tier == Tier.WORKHORSE
     assert dec(draft_answer=None).reason == "no_draft"
-    assert dec(flagged_unanswerable=True).reason == "flagged_unanswerable"
+    assert dec(flagged_unanswerable=True).reason == "abstain_accepted"
+    from coherent_rag.router import RouterConfig
+    assert Router(RouterConfig(escalate_on_abstain=True)).decide(question="q", retrieved=R, draft_answer="x", confidence=0.9, citation_ok=True, flagged_unanswerable=True).reason == "flagged_unanswerable"
     assert dec(confidence=0.3).reason == "low_confidence"
     assert dec(citation_ok=False).reason == "citation_check_failed"
 

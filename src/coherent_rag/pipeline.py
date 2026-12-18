@@ -72,6 +72,7 @@ def answer_question(
     llm_cache_dir: str | None = None,
     k: int = 5,
     retry_k: int | None = None,
+    guard: bool = True,
 ) -> Answer:
     """mode: 'baseline' (oracle only) or 'tiered' (workhorse, escalate via router).
     retry_k (tiered mode only): if the workhorse draft abstains, retrieve retry_k chunks and ask again (retrieval retry, see docs/failure-analysis.md H2)."""
@@ -116,6 +117,11 @@ def answer_question(
         cost += r.cost_usd
         lat += r.latency_s
         final, model = parse(r.text), oracle
+        if guard and draft and draft["answerable"] and draft["supported"]:
+            # Accept guard: never let escalation replace a supported draft with an abstention or an unsupported answer.
+            o_sup = citation_supported(final["answer"], [texts[c] for c in final["cited"] if c in texts])
+            if not final["answerable"] or not o_sup:
+                final, model, tier, reason = draft, workhorse, Tier.WORKHORSE.value, reason + "+kept_draft"
     out = Answer(question, final["answer"], not final["answerable"], final["cited"], tier, reason,
                  cost, ret_t + lat, False, ids, draft)
     if cache is not None:

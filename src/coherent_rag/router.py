@@ -33,6 +33,9 @@ class RouterConfig:
     min_score_margin: float = 0.0
     min_confidence: float = 0.55
     require_citation_support: bool = True
+    # Abstaining is the right behaviour on unanswerable questions and Opus reads the same chunks, so by default an abstention is
+    # accepted (the pipeline's retry_k handles retrieval failures). docs/offline-hypotheses.md: escalating abstentions cost 37% of tiered spend for 0 fixes.
+    escalate_on_abstain: bool = False
 
 
 class Router:
@@ -54,7 +57,9 @@ class Router:
         if draft_answer is None:
             return TierDecision(Tier.ORACLE, "no_draft")
         if flagged_unanswerable:
-            return TierDecision(Tier.ORACLE, "flagged_unanswerable")
+            if c.escalate_on_abstain:
+                return TierDecision(Tier.ORACLE, "flagged_unanswerable")
+            return TierDecision(Tier.WORKHORSE, "abstain_accepted")
         if confidence is None or confidence < c.min_confidence:
             return TierDecision(Tier.ORACLE, "low_confidence")
         if c.require_citation_support and not citation_ok:
