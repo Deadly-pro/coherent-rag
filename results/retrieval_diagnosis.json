@@ -1,0 +1,39 @@
+{
+ "hard": {
+  "questions_missed": 48,
+  "found_status": {
+   "partly found": 44,
+   "no gold chunk found": 4
+  },
+  "top5_occupants_of_missed": {
+   "other gold chunk (question's own)": 60,
+   "same document, not gold": 126,
+   "other document": 54
+  },
+  "missed_gold_chunks": 62,
+  "rank_of_missed_gold": {
+   "6-10": 40,
+   "11-20": 16,
+   "not in pool of 20": 6
+  },
+  "missed_gold_where_a_question_term_is_only_in_heading": 13
+ },
+ "real": {
+  "questions_missed": 10,
+  "found_status": {
+   "no gold chunk found": 6,
+   "partly found": 4
+  },
+  "top5_occupants_of_missed": {
+   "other document": 27,
+   "same document, not gold": 19,
+   "other gold chunk (question's own)": 4
+  },
+  "missed_gold_chunks": 10,
+  "rank_of_missed_gold": {
+   "11-20": 5,
+   "6-10": 5
+  },
+  "missed_gold_where_a_question_term_is_only_in_heading": 3
+ }
+}
