@@ -1,126 +1,57 @@
 # Coherent-RAG
 
-Version-pinned, invalidation-correct tiered RAG — an offline evaluation harness for
-**cost-aware multi-tier RAG with deterministic answer-cache invalidation**.
+A small RAG pipeline plus an honest evaluation study: **does routing between a cheap and a strong model pay off, and how do you cache
+answers without serving stale ones?** The measured answer is mostly negative on the first question and nuanced on the second, and the
+study explains why. Status: **evaluated prototype, not a product.** All numbers are single runs at temperature 0 on public documentation.
 
-> **Status (18 Dec 2026): evaluated prototype, not a product.** The measured conclusions are in
-> [docs/INTERVIEW_NOTES.md](docs/INTERVIEW_NOTES.md) and [docs/v12-results.md](docs/v12-results.md).
-> The "Results" section below is the superseded V1 run on a synthetic corpus and is kept for the record.
+## What the pipeline does
+- **Hybrid retrieval:** dense (bge-small + FAISS) plus BM25, fused by reciprocal rank fusion. The document title is prepended to the
+  *indexed* text only (recall@5 89.2% -> 92.3%).
+- **Chunk registry:** SQLite, every chunk has a SHA-256 hash and version.
+- **Answer cache:** key = exact question + ids/hashes of the retrieved top-5. An edit that changes the retrieved context changes the key,
+  so stale answers cannot be found. It only hits verbatim repeats. (`cache.gate_ok` is for semantic lookups and is eval-only.)
+- **Router:** cheap model (`deepseek-v4.1-flash`) drafts. Abstention is accepted, retrieval failures get a retry with more chunks
+  (`retry_k`, recommended `DEFAULT_RETRY_K = 12`), and low confidence or a failed citation check escalate to Claude Opus 5.5. An accept
+  guard keeps a supported draft if Opus abstains or answers unsupported.
 
-## Current findings (real docs, 151 questions, single runs, temperature 0)
+## Findings (what the evidence supports)
+| Question | Result | Where |
+|---|---|---|
+| Is the cheap model as good as Opus on real-doc extractive QA (n=151)? | 87.4% vs 86.8%, not significantly different (smallest p=0.22, CIs about +-6) | [v12-results](docs/v12-results.md), [error-audit](docs/error-audit.md) |
+| Does escalating to Opus help? | No: Opus fixed 0 of flash's errors on identical context. The original tiered policy cost 39% of Opus-only, missing the pre-set 30% bar | [failure-analysis](docs/failure-analysis.md) |
+| Why did routing fail? | It escalated abstentions (37% of spend, 0 fixes) and the errors are retrieval errors a stronger reader cannot fix | [offline-hypotheses](docs/offline-hypotheses.md) |
+| Where do errors come from? | Retrieval. With the right chunk present every model scores 91-94% (flash 100% on the hard set with gold chunks) | [retrieval-diagnosis](docs/retrieval-diagnosis.md) |
+| Is it memorisation? | No: flash closed-book 20.0% [14.0, 27.7] vs about 87% with retrieval | [h5-closed-book](docs/h5-closed-book.md) |
+| What fixes multi-fact retrieval? | More chunks (top-12 answer accuracy 78% vs 58% at top-5). Split + per-part rerank gets similar recall at about half the chunks | [h4-retrieval-sweep](docs/h4-retrieval-sweep.md) |
+| Does a strong model plan (split) questions better? | About +7 points over flash on all 97, not robust, and no better than a regex split | [opus-planner](docs/opus-planner.md) |
+| Is the exact-key cache safe? | 0 wrong served in 260 queries (bound: below about 4.6% at 95%); a plain semantic cache served 1.5-8.9% wrong | [cache-experiment](docs/cache-experiment.md) |
 
-- A cheap model (`deepseek-v4.1-flash`, 87%) is statistically tied with Claude Opus 5.5 (87%); no pair differs
-  significantly (smallest p=0.22, CIs about +-6 points). Escalating to Opus fixed 0 of the cheap model's errors.
-- The pre-registered goal (tiered within 2 points of the oracle at <=30% of its cost) was **not met**: tiered cost 39%.
-- Most errors are retrieval misses. Title headers on chunks lift recall@5 89.2% -> 92.3%; retrying with 12 chunks on an
-  abstention lifts accuracy 91.7% -> 93.8% (eval script only, not in the pipeline).
-- Cache: an exact-key cache gated on retrieved hashes served 0 wrong answers but only hits verbatim repeats. A plain semantic
-  cache served 1.5-8.9% wrong; gating it on an identical retrieved set removed those errors at the cost of most hits.
-- Scorer is a deterministic token check and is conservative (about 3 points low vs an LLM judge).
-- Third-party docs in `data/corpus_real/` are covered by `data/third_party/NOTICE.md`.
-- Reproducing: a fresh clone has no LLM cache, so model-calling scripts cost real money (see INTERVIEW_NOTES, Reproduce).
+**Bottom line:** on this task a cheap model plus better retrieval beats escalation. Whether a stronger model ever pays for itself on
+harder *reasoning* questions is untested; the plan and its pre-set kill rule are in [escalation-plan](docs/escalation-plan.md).
 
-## What it does
+## Limits (read before quoting anything)
+- Questions are LLM-written from the chunks (they echo chunk wording); "right chunk" means the chunk of the evidence quote, not the only valid one.
+- n=97-151, one model per tier; differences under about 5 points are noise. The scorer is token overlap (about 3 points conservative vs an LLM judge).
+- Several rules were fitted on the data that suggested them; only the hard set has a dev/test split.
+- Single process, full index rebuilds, no serving layer.
 
-- **Hybrid retrieval** — dense (FAISS) + sparse (BM25) fused with reciprocal rank fusion.
-- **Chunk registry** — every chunk has a stable `chunk_id`, `content_hash` and monotonic
-  `version`, stored in SQLite.
-- **Write-invalidate answer cache** — an answer is only reused while every cited chunk's
-  hash still matches the current registry state. Borrowed from MSI cache invalidation; when a
-  document changes, dependent answers are invalidated deterministically in code, not by
-  prompting the model.
-- **Tiered generation** — a cheap workhorse model handles most queries; a frontier "oracle"
-  is escalated only on low retrieval margin, low self-reported confidence, or failed citation
-  check.
-- **Evaluation** — fixed golden Q/A set with gold `chunk_id`s, an unanswerable subset for
-  abstention, and controlled document mutations to measure stale-answer rate with the cache
-  on versus off.
-
-## Why this framing
-
-The interesting claim is not "cheap model saves money". It is:
-
-1. At matched grounded-faithfulness and abstention, tiered routing cuts spend by X% and the
-   cost/quality curve is published.
-2. After controlled document edits, the controller drives stale-answer rate to ~0 while a
-   naive answer cache without invalidation stays stale.
-
-See `PLAN.md` for scope and `docs/advisor-review-2026-12-17.md` for the design review.
-
-## Quickstart
-
+## Reproduce
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
+pip install torch --index-url https://download.pytorch.org/whl/cpu   # skip if you have a GPU build
 pip install -e ".[dev]"
-cp .env.example .env   # add OPENCODE_API_KEY; set COHERENT_RAG_MAX_SPEND_USD
-pytest
+cp .env.example .env     # add OPENCODE_API_KEY; set COHERENT_RAG_MAX_SPEND_USD
+pytest                   # 25 tests, no network or key needed
 ```
+The saved LLM responses (`results/runs/`) are gitignored, so on a fresh clone any script that calls a model spends real money
+(about $4.4 for everything here). Committed `results/*.json` hold the outputs. Third-party docs in `data/corpus_real/` are covered by
+[`data/third_party/NOTICE.md`](data/third_party/NOTICE.md).
 
-## Results
-
-*Offline eval on a fixed synthetic corpus (28 docs, 75 chunks, 108 golden questions, 27 mutations).
-Workhorse `deepseek-v4.1-flash` ($0.12/$0.48 per 1M tokens), oracle `claude-opus-5-5` ($4/$20),
-both via the opencode gateway. Single run, temperature 0, no confidence intervals: with n=108 a
-one-question difference is 0.9 points, so treat gaps under ~3 points as noise.
-Raw outputs: `results/*.json`.*
-
-### Tiering (cost vs quality)
-
-| Metric | Oracle only | Tiered (workhorse + escalation) | Workhorse only |
-|---|---|---|---|
-| Accuracy (108 q) | 97.2% | 97.2% | 97.2% |
-| Abstention accuracy (12 unanswerable) | 100% | 100% | - |
-| Citation precision / citation-level faithfulness | 97.1% / 96.8% | 99.3% / 98.9% | - |
-| Cost per query (USD) | 0.00786 | 0.00157 | 0.00016 |
-| Escalation rate / escalation precision | - | 15.7% / 17.6% | - |
-| p95 latency (s) | 2.4 | 5.8 | - |
-
-**Honest reading:** on this corpus the cheap model matches the frontier model, so routing saves
-money (5x vs oracle-only) but escalation itself does not improve accuracy: only 3 of 17
-escalations were needed, and most escalated queries were retrieval misses (3 questions whose gold
-chunk was not in the top 5) that the oracle cannot fix either. The questions and corpus were
-written together, so this likely overstates how easy retrieval is on real documents.
-
-### Cache invalidation (the differentiating result)
-
-Each of 27 edits is applied to the warmed cache independently; 21 affected answers were scored.
-
-| Metric | Value |
-|---|---|
-| Stale-answer rate, naive query-keyed cache (no invalidation) | 95.2% (20/21) |
-| Stale-answer rate, registry-gated cache | 0% (0/21) |
-| Regenerated answers correct after invalidation | 100% (21/21) |
-| Needless invalidation (unaffected questions that missed) | 9.6% |
-
-The gated cache keys on the hashes of the **retrieved context** (top 5), not the cited chunks,
-because the lookup happens before generation. That is safe but coarse: one chunk edit evicts about
-21 unrelated cached answers. Keying on cited chunks only, plus a retrieval-stability check, is the
-obvious next step.
-
-### Known limitations
-- Answer scoring is token containment (numbers / content words), not semantic equivalence; one
-  naive-cache "non-stale" case is a scorer artifact (an old answer happened to contain the new number).
-- Synthetic corpus and self-written questions; no real-document or adversarial test yet.
-- No cross-family LLM judge; faithfulness is the deterministic citation-level check only.
-
-## Repo layout
-
+## Layout
 ```text
-src/coherent_rag/   registry, ingest, retrieve, cache, router, llm
-eval/               golden.jsonl, mutations.jsonl, run_eval.py
-config/             litellm tier map + budget
-results/            eval outputs (not yet populated)
-docs/               design review notes
+src/coherent_rag/   registry, ingest, retrieve, cache, router, pipeline, llm, metrics
+eval/               question sets (golden*.jsonl) and experiment scripts
+docs/               one write-up per experiment; INTERVIEW_NOTES.md is the study guide
+results/            committed outputs
 ```
-
-
-## V1.2 decisive test (real docs, independent questions)
-See [docs/v12-results.md](docs/v12-results.md). Flash, v4-pro, Opus and tiered are statistically tied
-(81-84%, n=151); tiered costs 39% of Opus, missing the pre-registered 30% bar. Retrieval misses dominate errors.
-
-Retrieval follow-up: contextual chunk headers lift recall@5 89.2% -> 92.3% on the real docs; see
-[docs/retrieval-improvements.md](docs/retrieval-improvements.md).
-
-Cache experiment (paraphrases, edits, inserts): [docs/cache-experiment.md](docs/cache-experiment.md). Exact-key + hash gate
-is safe but hits only verbatim repeats; semantic caches serve wrong answers unless gated on identical retrieved context,
-which keeps ~19% of paraphrase hits.
+The first V1 evaluation (97.2% for every arm on a synthetic corpus) was a ceiling effect and is superseded; it lives in git history.

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "r068",
+  "abstained": true,
+  "correct": false,
+  "tier": "L2_workhorse",
+  "reason": "abstain_accepted",
+  "cost": 0.00061
+ },
+ {
+  "id": "r069",
+  "abstained": true,
+  "correct": false,
+  "tier": "L2_workhorse",
+  "reason": "abstain_accepted",
+  "cost": 0.00059
+ },
+ {
+  "id": "r070",
+  "abstained": true,
+  "correct": false,
+  "tier": "L2_workhorse",
+  "reason": "abstain_accepted",
+  "cost": 0.00039
+ },
+ {
+  "id": "r073",
+  "abstained": false,
+  "correct": true,
+  "tier": "L2_workhorse",
+  "reason": "accepted",
+  "cost": 0.00017
+ },
+ {
+  "id": "r128",
+  "abstained": false,
+  "correct": true,
+  "tier": "L2_workhorse",
+  "reason": "accepted",
+  "cost": 0.00017
+ },
+ {
+  "id": "r148",
+  "abstained": false,
+  "correct": true,
+  "tier": "L2_workhorse",
+  "reason": "accepted",
+  "cost": 0.00018
+ },
+ {
+  "id": "r149",
+  "abstained": false,
+  "correct": true,
+  "tier": "L2_workhorse",
+  "reason": "accepted",
+  "cost": 0.00053
+ },
+ {
+  "id": "r161",
+  "abstained": false,
+  "correct": true,
+  "tier": "L2_workhorse",
+  "reason": "accepted",
+  "cost": 0.00018
+ }
+]

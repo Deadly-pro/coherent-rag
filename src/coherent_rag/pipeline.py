@@ -13,6 +13,9 @@ from .metrics import citation_supported
 from .retrieve import HybridRetriever, RetrievedChunk
 from .router import Router, Tier
 
+DEFAULT_RETRY_K = 12  # recommended retry_k; measured offline (docs/retrieval-diagnosis.md, retry_k.py), kept opt-in so older experiment scripts replay unchanged
+
+
 SYSTEM = (
     "You answer questions using ONLY the context chunks provided. Each chunk is labelled with "
     "its id in square brackets. If the context does not contain the answer, set answerable to "
