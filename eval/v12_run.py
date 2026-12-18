@@ -93,7 +93,7 @@ def main():
         kinds[g["kind"]] = kinds.get(g["kind"], 0) + 1
     out = {"label": "V1.2: independently-written questions over real docs (data/corpus_real)",
            "n": len(golden), "kinds": kinds, "arms": res, "paired": pairs, "spent_usd_cumulative": tr.spent_usd}
-    (ROOT / "results" / "v12.json").write_text(json.dumps(out, indent=1))
+    (ROOT / "results" / (__import__("os").environ.get("V12_OUT") or "v12.json")).write_text(json.dumps(out, indent=1))
     print(json.dumps(pairs, indent=1))
 
 

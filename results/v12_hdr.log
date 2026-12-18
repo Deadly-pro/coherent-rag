@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10887.62it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+arm workhorse: n=151 spent $2.863
+{"n": 151, "accuracy": 0.8609, "answer_accuracy_answerable": 0.8769, "abstention_accuracy_unanswerable": 0.7619, "false_abstain_rate_answerable": 0.0462, "citation_precision": 0.8071, "faithfulness_citation_level": 0.8629, "cost_total_usd": 0.02655, "cost_per_query_usd": 0.000176, "p95_latency_s": 6.03, "median_latency_s": 2.99, "accuracy_ci95": [0.7967, 0.9072], "cost_per_correct_usd": 0.0002}
+{}

@@ -102,3 +102,6 @@ docs/               design review notes
 ## V1.2 decisive test (real docs, independent questions)
 See [docs/v12-results.md](docs/v12-results.md). Flash, v4-pro, Opus and tiered are statistically tied
 (81-84%, n=151); tiered costs 39% of Opus, missing the pre-registered 30% bar. Retrieval misses dominate errors.
+
+Retrieval follow-up: contextual chunk headers lift recall@5 89.2% -> 92.3% on the real docs; see
+[docs/retrieval-improvements.md](docs/retrieval-improvements.md).
