@@ -1,0 +1,1212 @@
+{
+ "label": "offline eval on a fixed synthetic corpus",
+ "mode": "baseline",
+ "workhorse": "deepseek-v4.1-flash",
+ "oracle": "claude-opus-5-5",
+ "n_questions": 108,
+ "summary": {
+  "n": 108,
+  "accuracy": 0.9722,
+  "answer_accuracy_answerable": 0.9688,
+  "abstention_accuracy_unanswerable": 1.0,
+  "false_abstain_rate_answerable": 0.0312,
+  "citation_precision": 0.9713,
+  "faithfulness_citation_level": 0.9677,
+  "cost_total_usd": 0.84887,
+  "cost_per_query_usd": 0.00786,
+  "p95_latency_s": 2.43,
+  "median_latency_s": 1.53
+ },
+ "rows": [
+  {
+   "id": "q001",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007776,
+   "answer": "14.5 kg",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q002",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008236,
+   "answer": "The Kestrel K1 had a payload of 9 kg and a pick rate of 410 picks per hour.",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q003",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00758,
+   "answer": "30 June 2025",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q004",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008048,
+   "answer": "20,000 cycles",
+   "cited": [
+    "products/kestrel-overview.md::c0001",
+    "ops/spare-parts.md::c0001"
+   ]
+  },
+  {
+   "id": "q005",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007768,
+   "answer": "0.4 seconds",
+   "cited": [
+    "products/kestrel-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q006",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007932,
+   "answer": "At 6,000 operating hours",
+   "cited": [
+    "products/kestrel-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q007",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007988,
+   "answer": "79 Nm (four M12 bolts)",
+   "cited": [
+    "products/kestrel-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q008",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007264,
+   "answer": "5 grams",
+   "cited": [
+    "products/kestrel-overview.md::c0002"
+   ]
+  },
+  {
+   "id": "q009",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007764,
+   "answer": "1,180 mm",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q010",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00776,
+   "answer": "Performance Level d (PL d)",
+   "cited": [
+    "products/kestrel-safety.md::c0000"
+   ]
+  },
+  {
+   "id": "q011",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007636,
+   "answer": "85 ms",
+   "cited": [
+    "products/kestrel-safety.md::c0000"
+   ]
+  },
+  {
+   "id": "q012",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007876,
+   "answer": "Tool speed is limited to 250 mm/s when a person is detected within 1.5 m. If the person comes closer than 0.6 m, the arm performs a protective stop.",
+   "cited": [
+    "products/kestrel-safety.md::c0000"
+   ]
+  },
+  {
+   "id": "q013",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.0077,
+   "answer": "310 mm (measured at the tool flange)",
+   "cited": [
+    "products/kestrel-safety.md::c0002"
+   ]
+  },
+  {
+   "id": "q014",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007356,
+   "answer": "Operators must complete a 4-hour safety course before using the teach pendant, with training records renewed every 24 months.",
+   "cited": [
+    "products/kestrel-safety.md::c0002"
+   ]
+  },
+  {
+   "id": "q015",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006364,
+   "answer": "7 years",
+   "cited": [
+    "policies/data-retention.md::c0000"
+   ]
+  },
+  {
+   "id": "q016",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008108,
+   "answer": "2.3 megapixels (wrist-mounted stereo camera, 30 frames per second)",
+   "cited": [
+    "products/kestrel-vision.md::c0000"
+   ]
+  },
+  {
+   "id": "q017",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008116,
+   "answer": "About 25 minutes.",
+   "cited": [
+    "products/kestrel-vision.md::c0000",
+    "products/firmware-2x-notes.md::c0001"
+   ]
+  },
+  {
+   "id": "q018",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007448,
+   "answer": "Between 100 and 1,500 lux ambient light (direct sunlight on the pick area must be avoided).",
+   "cited": [
+    "products/kestrel-vision.md::c0001"
+   ]
+  },
+  {
+   "id": "q019",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008052,
+   "answer": "Up to 50,000 SKUs",
+   "cited": [
+    "products/kestrel-vision.md::c0000"
+   ]
+  },
+  {
+   "id": "q020",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007744,
+   "answer": "750 kg",
+   "cited": [
+    "products/marten-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q021",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007016,
+   "answer": "9 hours",
+   "cited": [
+    "products/marten-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q022",
+   "correct": false,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.012332,
+   "answer": "The context does not give a per-site robot limit for Fleet Server release 4.2. It only says each Fleet Server node handles about 30 robots, so a 120-robot site needs at least 4 nodes plus 1 spare. It does not say this is specific to release 4.2.",
+   "cited": [
+    "ops/fleet-deploy.md::c0002",
+    "ops/fleet-deploy.md::c0000"
+   ]
+  },
+  {
+   "id": "q023",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007732,
+   "answer": "92 kg",
+   "cited": [
+    "products/marten-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q024",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006932,
+   "answer": "1.8 m",
+   "cited": [
+    "products/marten-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q025",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008056,
+   "answer": "Inspect for obstruction, then clear remotely (NAV-118 indicates bumper contact on a Marten robot).",
+   "cited": [
+    "api/error-codes.md::c0001"
+   ]
+  },
+  {
+   "id": "q026",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007208,
+   "answer": "24 months from delivery. Batteries are covered separately for 12 months or 800 charge cycles, whichever comes first.",
+   "cited": [
+    "products/marten-overview.md::c0002"
+   ]
+  },
+  {
+   "id": "q027",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007668,
+   "answer": "Marten batteries are covered for 12 months or 800 charge cycles, whichever comes first. The robot hardware itself has a 24-month warranty from delivery.",
+   "cited": [
+    "products/marten-overview.md::c0002"
+   ]
+  },
+  {
+   "id": "q028",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008256,
+   "answer": "0.65 \u2014 the robot stops and requests help from the Fleet Server when localisation confidence falls below 0.65.",
+   "cited": [
+    "products/marten-navigation.md::c0000"
+   ]
+  },
+  {
+   "id": "q029",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008096,
+   "answer": "At 0.8 m. The Marten slows to 0.5 m/s once an obstacle is within 2.0 m, then stops and waits when it is 0.8 m away.",
+   "cited": [
+    "products/marten-navigation.md::c0000"
+   ]
+  },
+  {
+   "id": "q030",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007824,
+   "answer": "Ceiling markers must be spaced no more than 6 m apart (and mounted 3.0\u20138.0 m above the floor).",
+   "cited": [
+    "products/marten-navigation.md::c0000"
+   ]
+  },
+  {
+   "id": "q031",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007948,
+   "answer": "Marten traffic deadlocks are detected after 20 seconds. They are resolved by sending the lower-priority robot to the nearest bay.",
+   "cited": [
+    "products/marten-navigation.md::c0001"
+   ]
+  },
+  {
+   "id": "q032",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007052,
+   "answer": "0.8 m/s near charging stations",
+   "cited": [
+    "products/marten-navigation.md::c0001"
+   ]
+  },
+  {
+   "id": "q033",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007724,
+   "answer": "A change of more than 15% of the cells in a zone triggers a mandatory re-validation run with one robot before the map is released to the fleet.",
+   "cited": [
+    "products/marten-navigation.md::c0002"
+   ]
+  },
+  {
+   "id": "q034",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00734,
+   "answer": "A lift ride adds about 45 seconds to a task.",
+   "cited": [
+    "products/marten-navigation.md::c0002"
+   ]
+  },
+  {
+   "id": "q035",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007404,
+   "answer": "The CS-2 charges at 50 A.",
+   "cited": [
+    "products/charging-stations.md::c0000"
+   ]
+  },
+  {
+   "id": "q036",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006964,
+   "answer": "Marten robots always return to charge at 20% battery.",
+   "cited": [
+    "products/charging-stations.md::c0001"
+   ]
+  },
+  {
+   "id": "q037",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00754,
+   "answer": "A wear alert is raised when contact resistance exceeds 15 milliohms.",
+   "cited": [
+    "products/charging-stations.md::c0001"
+   ]
+  },
+  {
+   "id": "q038",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007524,
+   "answer": "15 minutes of inactivity",
+   "cited": [
+    "products/firmware-2x-notes.md::c0000"
+   ]
+  },
+  {
+   "id": "q039",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006956,
+   "answer": "4",
+   "cited": [
+    "products/firmware-3x-notes.md::c0000"
+   ]
+  },
+  {
+   "id": "q040",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00802,
+   "answer": "Port 8080. In firmware 3.0.0 it moved to port 8443 and now requires TLS.",
+   "cited": [
+    "products/firmware-2x-notes.md::c0000"
+   ]
+  },
+  {
+   "id": "q041",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008512,
+   "answer": "Firmware 3.0.0 (released 3 September 2025) dropped support for K1 hardware; K1 stays on firmware 2.9.x.",
+   "cited": [
+    "products/firmware-3x-notes.md::c0000"
+   ]
+  },
+  {
+   "id": "q042",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008376,
+   "answer": "Picks with a grip-quality score below 55 (on a scale of 0 to 100) are automatically retried. This was introduced in firmware 3.1.2.",
+   "cited": [
+    "products/firmware-3x-notes.md::c0000"
+   ]
+  },
+  {
+   "id": "q043",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007876,
+   "answer": "Firmware 2.9.3 disabled the legacy telnet service, which had been left enabled on port 2323.",
+   "cited": [
+    "products/firmware-2x-notes.md::c0001"
+   ]
+  },
+  {
+   "id": "q044",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007116,
+   "answer": "Firmware 3.0.x reaches end of support on 30 September 2026.",
+   "cited": [
+    "products/firmware-3x-notes.md::c0002"
+   ]
+  },
+  {
+   "id": "q045",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00722,
+   "answer": "About 14 minutes, during which the arm reboots three times.",
+   "cited": [
+    "products/firmware-3x-notes.md::c0002"
+   ]
+  },
+  {
+   "id": "q046",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008556,
+   "answer": "At 85% of rated cycles. With the suction cup set rated for 20,000 cycles, that works out to about 17,000 cycles.",
+   "cited": [
+    "products/firmware-3x-notes.md::c0001",
+    "products/kestrel-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q047",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008408,
+   "answer": "Fleet API v1 allows 60 requests per minute per API key. Going over that limit returns HTTP 429 with a `Retry-After` header.",
+   "cited": [
+    "api/fleet-api-v1.md::c0000"
+   ]
+  },
+  {
+   "id": "q048",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.009308,
+   "answer": "600 requests per minute per client, with bursts of up to 50 requests per second tolerated. Exceeding the limit returns HTTP 429 with a Retry-After header (error code `rate_limited`).",
+   "cited": [
+    "api/fleet-api-v2.md::c0000",
+    "api/fleet-api-v2.md::c0001"
+   ]
+  },
+  {
+   "id": "q049",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008196,
+   "answer": "Fleet API v2 access tokens expire after 45 minutes. They are OAuth 2.0 client-credentials tokens.",
+   "cited": [
+    "api/fleet-api-v2.md::c0000"
+   ]
+  },
+  {
+   "id": "q050",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008032,
+   "answer": "The `X-Halcyon-Key` header carries the static API key in Fleet API v1.",
+   "cited": [
+    "api/fleet-api-v1.md::c0000"
+   ]
+  },
+  {
+   "id": "q051",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00794,
+   "answer": "250 (via the `limit` parameter; the default page size is 100)",
+   "cited": [
+    "api/fleet-api-v2.md::c0001"
+   ]
+  },
+  {
+   "id": "q052",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008324,
+   "answer": "The default task priority in Fleet API v1 is 3, on a scale of 1 to 5 where 5 is the highest.",
+   "cited": [
+    "api/fleet-api-v1.md::c0001"
+   ]
+  },
+  {
+   "id": "q053",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008516,
+   "answer": "The default task priority in v2 is 5, on a scale of 1 to 10 where 10 is the highest.",
+   "cited": [
+    "api/fleet-api-v2.md::c0001"
+   ]
+  },
+  {
+   "id": "q054",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007808,
+   "answer": "Idempotency-Key values are remembered for 24 hours. Repeating a POST request with the same key within that time returns the original response.",
+   "cited": [
+    "api/fleet-api-v2.md::c0002"
+   ]
+  },
+  {
+   "id": "q055",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007776,
+   "answer": "A failed webhook delivery is retried up to 6 times, with exponential backoff starting at 10 seconds. After 6 failures the webhook is disabled and the account owner is emailed.",
+   "cited": [
+    "api/fleet-webhooks.md::c0000"
+   ]
+  },
+  {
+   "id": "q056",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008004,
+   "answer": "Each account may register up to 10 webhook endpoints.",
+   "cited": [
+    "api/fleet-webhooks.md::c0001"
+   ]
+  },
+  {
+   "id": "q057",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008532,
+   "answer": "SRV-503 means the Fleet Server task queue is saturated. It is raised when more than 5,000 tasks are pending for one site. As an SRV 5xx code, it is treated as SEV2 for paging.",
+   "cited": [
+    "api/error-codes.md::c0002"
+   ]
+  },
+  {
+   "id": "q058",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006772,
+   "answer": "24 days of paid annual leave per calendar year, plus public holidays",
+   "cited": [
+    "handbook/leave-policy.md::c0000"
+   ]
+  },
+  {
+   "id": "q059",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007252,
+   "answer": "Up to 5 unused annual leave days may be carried into the following year, and they must be used by 31 March.",
+   "cited": [
+    "handbook/leave-policy.md::c0000"
+   ]
+  },
+  {
+   "id": "q060",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006988,
+   "answer": "Primary caregivers receive 20 weeks of paid parental leave, which may be taken in up to two blocks within the first 12 months.",
+   "cited": [
+    "handbook/leave-policy.md::c0000"
+   ]
+  },
+  {
+   "id": "q061",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006556,
+   "answer": "190 EUR per night for international hotel stays.",
+   "cited": [
+    "handbook/expenses.md::c0000"
+   ]
+  },
+  {
+   "id": "q062",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007388,
+   "answer": "Business travel in a private car is reimbursed at 0.30 EUR per kilometre.",
+   "cited": [
+    "handbook/expenses.md::c0001"
+   ]
+  },
+  {
+   "id": "q063",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006272,
+   "answer": "A one-time allowance of 400 EUR is available for home office equipment.",
+   "cited": [
+    "handbook/remote-work.md::c0000"
+   ]
+  },
+  {
+   "id": "q064",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00758,
+   "answer": "Up to 20 working days per calendar year, with manager approval. Longer stays need HR and tax review, and requests should be filed at least 6 weeks ahead.",
+   "cited": [
+    "handbook/remote-work.md::c0000"
+   ]
+  },
+  {
+   "id": "q065",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00698,
+   "answer": "6 months (with a review at the 3-month mark)",
+   "cited": [
+    "handbook/onboarding.md::c0000"
+   ]
+  },
+  {
+   "id": "q066",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.005964,
+   "answer": "1,200 EUR per year, available from the first day. It can be spent on courses, books and conferences with manager approval.",
+   "cited": [
+    "handbook/onboarding.md::c0002"
+   ]
+  },
+  {
+   "id": "q067",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007364,
+   "answer": "Core hours are 10:00 to 15:00 local time. Outside these hours employees can flex their time freely, as long as they average 40 hours per week.",
+   "cited": [
+    "handbook/onboarding.md::c0002"
+   ]
+  },
+  {
+   "id": "q068",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.0066,
+   "answer": "Marta Veskioja",
+   "cited": [
+    "handbook/company-facts.md::c0000"
+   ]
+  },
+  {
+   "id": "q069",
+   "correct": false,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007572,
+   "answer": "",
+   "cited": []
+  },
+  {
+   "id": "q070",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006696,
+   "answer": "118 employees",
+   "cited": [
+    "handbook/company-facts.md::c0001"
+   ]
+  },
+  {
+   "id": "q071",
+   "correct": false,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00606,
+   "answer": "The provided context does not specify a minimum password length.",
+   "cited": []
+  },
+  {
+   "id": "q072",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006864,
+   "answer": "Within 4 hours of discovery, by reporting it to security@halcyon.example.",
+   "cited": [
+    "policies/security.md::c0000"
+   ]
+  },
+  {
+   "id": "q073",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006068,
+   "answer": "Within 7 days.",
+   "cited": [
+    "policies/security.md::c0002"
+   ]
+  },
+  {
+   "id": "q074",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007016,
+   "answer": "90 days",
+   "cited": [
+    "policies/data-retention.md::c0000"
+   ]
+  },
+  {
+   "id": "q075",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006928,
+   "answer": "Production databases are backed up every 6 hours, and backups are kept for 35 days.",
+   "cited": [
+    "policies/data-retention.md::c0001"
+   ]
+  },
+  {
+   "id": "q076",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008812,
+   "answer": "At least 2 approvals, one of which must come from a code owner. Safety-critical code under `safety/` needs a third approval from a member of the Functional Safety group. Hotfixes may skip the second approval but need a retrospective within 3 working days.",
+   "cited": [
+    "policies/code-review.md::c0000"
+   ]
+  },
+  {
+   "id": "q077",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006348,
+   "answer": "Safety-critical code requires 95% branch coverage.",
+   "cited": [
+    "policies/code-review.md::c0002"
+   ]
+  },
+  {
+   "id": "q078",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00728,
+   "answer": "15 minutes (SEV1 = customer site fully stopped)",
+   "cited": [
+    "ops/oncall.md::c0000"
+   ]
+  },
+  {
+   "id": "q079",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.006696,
+   "answer": "350 EUR per week served, paid in the next payroll cycle.",
+   "cited": [
+    "ops/oncall.md::c0002"
+   ]
+  },
+  {
+   "id": "q080",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008072,
+   "answer": "A rollback is triggered if the error rate exceeds 2% over 10 minutes after a wave starts.",
+   "cited": [
+    "ops/fleet-deploy.md::c0000"
+   ]
+  },
+  {
+   "id": "q081",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00812,
+   "answer": "Tuesdays and Thursdays, 01:00 to 03:00 local site time. Deployments outside the window need the SRE lead's sign-off.",
+   "cited": [
+    "ops/fleet-deploy.md::c0000"
+   ]
+  },
+  {
+   "id": "q082",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007064,
+   "answer": "20 minutes (24x7, with a named engineer)",
+   "cited": [
+    "ops/support-sla.md::c0000"
+   ]
+  },
+  {
+   "id": "q083",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007532,
+   "answer": "The customer receives a service credit of 5% of the monthly support fee for that incident. Credits are capped at 25% per month and must be claimed within 30 days.",
+   "cited": [
+    "ops/support-sla.md::c0001"
+   ]
+  },
+  {
+   "id": "q084",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007724,
+   "answer": "At least 95% task success over the 72-hour production trial, with mean charge-station wait under 4 minutes.",
+   "cited": [
+    "ops/commissioning.md::c0001"
+   ]
+  },
+  {
+   "id": "q085",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007512,
+   "answer": "One charging station is required per 6 robots (each station supports one robot at a time).",
+   "cited": [
+    "ops/commissioning.md::c0000"
+   ]
+  },
+  {
+   "id": "q086",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007644,
+   "answer": "The standard supplier payment term is 45 days from invoice. Suppliers designated as small businesses are paid within 30 days.",
+   "cited": [
+    "policies/supplier-code.md::c0001"
+   ]
+  },
+  {
+   "id": "q087",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00694,
+   "answer": "No more than 15% of employees may be rated Exceeds in any review cycle.",
+   "cited": [
+    "handbook/performance-review.md::c0000"
+   ]
+  },
+  {
+   "id": "q088",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007412,
+   "answer": "The Marten M1 is 87% recyclable by mass.",
+   "cited": [
+    "policies/environmental.md::c0000"
+   ]
+  },
+  {
+   "id": "q089",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00916,
+   "answer": "Kestrel K1 units are supported until 31 December 2027. K1 arms stay on the firmware 2.9.x line, because firmware 3.0.0 dropped K1 support.",
+   "cited": [
+    "products/kestrel-overview.md::c0000",
+    "products/firmware-3x-notes.md::c0000"
+   ]
+  },
+  {
+   "id": "q090",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008828,
+   "answer": "In firmware 3.x (from 3.0.0) the default pick-retry limit is 4. Release 2.8.1 raised it from 2 to 3.",
+   "cited": [
+    "products/firmware-3x-notes.md::c0000",
+    "products/firmware-2x-notes.md::c0000"
+   ]
+  },
+  {
+   "id": "q091",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.01038,
+   "answer": "At 15% charge or below, the Fleet Server sends the `robot.low_battery` webhook event, and the robot stops accepting new tasks. The charge level is carried in the `charge_percent` field of the payload. One small wording mismatch: the webhook doc says the event fires when charge drops below 15%, while the charging doc says at 15% or below.",
+   "cited": [
+    "products/charging-stations.md::c0001",
+    "api/fleet-webhooks.md::c0000",
+    "api/fleet-webhooks.md::c0001"
+   ]
+  },
+  {
+   "id": "q092",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00948,
+   "answer": "ARM-402 (joint brake test failed at power-up) is an ARM-4xx code, so it is treated as SEV2 for paging. SEV2 has a response target of 1 hour.",
+   "cited": [
+    "api/error-codes.md::c0002",
+    "ops/oncall.md::c0000",
+    "api/error-codes.md::c0001"
+   ]
+  },
+  {
+   "id": "q093",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.011416,
+   "answer": "A 120-robot site needs at least 4 Fleet Server nodes plus 1 spare, so 5 nodes in total, since each node handles about 30 robots. It also needs a minimum of 20 charging stations, based on one station per 6 robots (120 \u00f7 6).",
+   "cited": [
+    "ops/fleet-deploy.md::c0002",
+    "ops/commissioning.md::c0000"
+   ]
+  },
+  {
+   "id": "q094",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008332,
+   "answer": "Firewalls must allow port 8443, which replaces the old port 8080 for the local diagnostics UI. TLS is required on that port in firmware 3.x.",
+   "cited": [
+    "products/firmware-3x-notes.md::c0000",
+    "products/firmware-3x-notes.md::c0002"
+   ]
+  },
+  {
+   "id": "q095",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008484,
+   "answer": "ARM-402 is raised when a joint brake test fails at power-up. The brake test takes 12 seconds.",
+   "cited": [
+    "products/kestrel-safety.md::c0001",
+    "api/error-codes.md::c0001"
+   ]
+  },
+  {
+   "id": "q096",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00856,
+   "answer": "Webhooks are only available on API v2 (registered via POST /api/v2/webhooks). API v1 was deprecated on 1 April 2025 and will be switched off on 31 March 2026.",
+   "cited": [
+    "api/fleet-webhooks.md::c0000",
+    "api/fleet-api-v1.md::c0000"
+   ]
+  },
+  {
+   "id": "q097",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00938,
+   "answer": "The context does not say. It gives payload figures only for the Kestrel K2 (14.5 kg) and the earlier K1 (9 kg), and does not mention a K3.",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q098",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008004,
+   "answer": "The provided context does not state the price of a Kestrel K2.",
+   "cited": []
+  },
+  {
+   "id": "q099",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.0087,
+   "answer": "The provided context does not describe Halcyon's product roadmap for 2027. The only 2027 reference is that firmware 3.1.x and later will be supported until at least 31 December 2027, which is a support commitment rather than a roadmap.",
+   "cited": []
+  },
+  {
+   "id": "q100",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.007128,
+   "answer": "The context does not state the CEO's annual salary. It names the CEO as Marta Veskioja but gives no salary figures.",
+   "cited": []
+  },
+  {
+   "id": "q101",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00902,
+   "answer": "The context does not say. It lists rated loads only for the Marten M1 (300 kg) and Marten M1-HD (750 kg); no Marten M2 is mentioned.",
+   "cited": [
+    "products/marten-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q102",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008612,
+   "answer": "The context does not say. It gives rate limits only for API v1 (60 requests per minute per key) and v2 (600 requests per minute per client, bursts up to 50 per second). Fleet API v3 is not mentioned.",
+   "cited": []
+  },
+  {
+   "id": "q103",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.009928,
+   "answer": "The context does not state the ingress protection rating of the Kestrel K1. It lists IP54 only for the K2, and gives just the K1's payload (9 kg) and pick rate (410 picks per hour).",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q104",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.00922,
+   "answer": "The provided documents do not say how much paternity leave Dutch law gives Rotterdam employees. The company policy grants secondary caregivers 6 weeks of paid parental leave, but it does not mention Dutch statutory paternity leave.",
+   "cited": [
+    "handbook/leave-policy.md::c0000"
+   ]
+  },
+  {
+   "id": "q105",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008904,
+   "answer": "The context does not give a 2026 headcount. The most recent figure is 212 employees as of the end of 2025.",
+   "cited": [
+    "handbook/company-facts.md::c0000"
+   ]
+  },
+  {
+   "id": "q106",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008784,
+   "answer": "The provided context does not say when firmware 4.0 will be released. It only covers firmware 2.x and 3.x releases, the latest listed being 3.1.2 on 21 November 2025.",
+   "cited": []
+  },
+  {
+   "id": "q107",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.008268,
+   "answer": "The context does not state Halcyon's total 2025 revenue. It only gives the split: about 70% from Kestrel sales and 30% from Marten sales and subscriptions.",
+   "cited": [
+    "handbook/company-facts.md::c0001"
+   ]
+  },
+  {
+   "id": "q108",
+   "correct": true,
+   "tier": "L3_oracle",
+   "reason": "baseline",
+   "cost_usd": 0.0096,
+   "answer": "The context does not state a maximum backoff delay. It only says webhook deliveries are retried up to 6 times with exponential backoff starting at 10 seconds; neither the multiplier nor a cap is given.",
+   "cited": [
+    "api/fleet-webhooks.md::c0000"
+   ]
+  }
+ ],
+ "spent_usd_cumulative": 0.8563
+}

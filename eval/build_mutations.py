@@ -53,7 +53,7 @@ M = [
  ("value_change", "If localisation confidence falls under 0.65", "If localisation confidence falls under 0.70", ["loc"], "Below 0.70"),
  ("value_change", "Deadlocks are detected after 20 seconds", "Deadlocks are detected after 30 seconds", ["dead"], "30 seconds"),
  ("value_change", "A lift ride adds about 45 seconds to a task", "A lift ride adds about 60 seconds to a task", ["lift"], "About 60 seconds"),
- ("value_change", "The default pick-retry limit is 4.", "The default pick-retry limit is 5.", ["retry3", "retrym"], "5 (single); 5 in 3.x, 2.8.1 raised it from 2 to 3 (multi)"),
+ ("value_change", "The default pick-retry limit is 4.", "The default pick-retry limit is 5.", ["retry3", "retrym"], {"retry3": "5", "retrym": "5 in 3.x; 2.8.1 raised it from 2 to 3"}),
  ("value_change", "Access tokens expire after 45 minutes", "Access tokens expire after 60 minutes", ["token"], "60 minutes"),
  ("value_change", "v1 allows 60 requests per minute per key", "v1 allows 30 requests per minute per key", ["v1rate"], "30 requests per minute per key"),
  ("value_change", "receive 24 days of paid annual leave", "receive 25 days of paid annual leave", ["leave"], "25 days plus public holidays"),
@@ -97,6 +97,8 @@ def main() -> None:
                    if (before[j] if j < len(before) else None) != (after[j] if j < len(after) else None)]
         idx = int(c.chunk_id.rsplit("::c", 1)[1])
         affects = [qid[Q[k]] for k in keys]
+        if isinstance(ans, dict):  # per-question expected answers
+            ans = {qid[Q[k]]: v for k, v in ans.items()}
         gold_changed = {g["id"] for g in golden if set(g["gold_chunk_ids"]) & set(changed)}
         if kind == "control_uncited":
             assert c.chunk_id not in cited, f"{c.chunk_id} is cited by a golden question"

@@ -28,7 +28,9 @@ class TierDecision:
 
 @dataclass(frozen=True)
 class RouterConfig:
-    min_score_margin: float = 0.05
+    # relative gap (s1-s2)/s1 between top-2 fused scores; 0 = signal off. RRF scores are
+    # rank-based and weakly informative, so this stays off unless an ablation shows it helps.
+    min_score_margin: float = 0.0
     min_confidence: float = 0.55
     require_citation_support: bool = True
 
@@ -45,6 +47,19 @@ class Router:
         draft_answer: str | None = None,
         confidence: float | None = None,
         citation_ok: bool | None = None,
+        flagged_unanswerable: bool = False,
     ) -> TierDecision:
-        """Choose a tier; must be deterministic and unit-testable."""
-        raise NotImplementedError("V1 step 4: implement escalation rule")
+        """Choose a tier; deterministic. First matching escalation signal wins."""
+        c = self.config
+        if draft_answer is None:
+            return TierDecision(Tier.ORACLE, "no_draft")
+        if flagged_unanswerable:
+            return TierDecision(Tier.ORACLE, "flagged_unanswerable")
+        if confidence is None or confidence < c.min_confidence:
+            return TierDecision(Tier.ORACLE, "low_confidence")
+        if c.require_citation_support and not citation_ok:
+            return TierDecision(Tier.ORACLE, "citation_check_failed")
+        if c.min_score_margin > 0 and len(retrieved) >= 2 and retrieved[0].score > 0:
+            if (retrieved[0].score - retrieved[1].score) / retrieved[0].score < c.min_score_margin:
+                return TierDecision(Tier.ORACLE, "low_retrieval_margin")
+        return TierDecision(Tier.WORKHORSE, "accepted")

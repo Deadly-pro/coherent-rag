@@ -1,0 +1,159 @@
+{
+ "label": "offline eval on a fixed synthetic corpus",
+ "mode": "tiered",
+ "workhorse": "deepseek-v4.1-flash",
+ "oracle": "claude-opus-5-5",
+ "n_questions": 12,
+ "summary": {
+  "n": 12,
+  "accuracy": 0.9167,
+  "answer_accuracy_answerable": 0.9167,
+  "abstention_accuracy_unanswerable": null,
+  "false_abstain_rate_answerable": 0.0,
+  "citation_precision": 1.0,
+  "faithfulness_citation_level": 1.0,
+  "cost_total_usd": 0.00192,
+  "cost_per_query_usd": 0.00016,
+  "p95_latency_s": 3.02,
+  "median_latency_s": 2.4,
+  "escalation_rate": 0.0,
+  "escalation_precision": null,
+  "workhorse_only_accuracy": 0.9167,
+  "workhorse_only_cost_usd": 0.00192
+ },
+ "rows": [
+  {
+   "id": "q001",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00016716,
+   "answer": "The Kestrel K2 has a maximum payload of 14.5 kg.",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q002",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00018336,
+   "answer": "The Kestrel K1 had a 9 kg payload and a pick rate of 410 picks per hour.",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q003",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00015948,
+   "answer": "30 June 2025",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q004",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00016944,
+   "answer": "20,000 cycles",
+   "cited": [
+    "products/kestrel-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q005",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00015864,
+   "answer": "0.4 seconds",
+   "cited": [
+    "products/kestrel-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q006",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00016044,
+   "answer": "6,000 operating hours",
+   "cited": [
+    "products/kestrel-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q007",
+   "correct": false,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00015168,
+   "answer": "79 Nm",
+   "cited": [
+    "products/kestrel-overview.md::c0001"
+   ]
+  },
+  {
+   "id": "q008",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00015732,
+   "answer": "5 grams",
+   "cited": [
+    "products/kestrel-overview.md::c0002"
+   ]
+  },
+  {
+   "id": "q009",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00015216,
+   "answer": "1,180 mm",
+   "cited": [
+    "products/kestrel-overview.md::c0000"
+   ]
+  },
+  {
+   "id": "q010",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.0001512,
+   "answer": "PL d (Performance Level d)",
+   "cited": [
+    "products/kestrel-safety.md::c0000"
+   ]
+  },
+  {
+   "id": "q011",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.00015852,
+   "answer": "85 ms",
+   "cited": [
+    "products/kestrel-safety.md::c0000"
+   ]
+  },
+  {
+   "id": "q012",
+   "correct": true,
+   "tier": "L2_workhorse",
+   "reason": "accepted",
+   "cost_usd": 0.0001494,
+   "answer": "250 mm/s",
+   "cited": [
+    "products/kestrel-safety.md::c0000"
+   ]
+  }
+ ],
+ "spent_usd_cumulative": 0.0018
+}

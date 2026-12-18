@@ -58,7 +58,8 @@ class HybridRetriever:
 
         self._chunks = self.registry.list_chunks()
         self._bm25 = BM25Okapi([_tokens(c.text) for c in self._chunks])
-        self._model = SentenceTransformer(self.embed_model)
+        if getattr(self, "_model", None) is None:  # reuse across rebuilds (mutation replay)
+            self._model = SentenceTransformer(self.embed_model)
         vecs = self._model.encode([c.text for c in self._chunks], normalize_embeddings=True)
         self._index = faiss.IndexFlatIP(vecs.shape[1])  # exact search; corpus is tiny
         self._index.add(np.asarray(vecs, dtype="float32"))
