@@ -1,0 +1,104 @@
+{
+ "n": 145,
+ "by_reason": {
+  "accepted": {
+   "n": 98,
+   "unans": 0,
+   "retr_miss": 2,
+   "flash_ok": 96,
+   "oracle_ok": 95,
+   "oracle_fixes": 0,
+   "oracle_breaks": 1
+  },
+  "flagged_unanswerable": {
+   "n": 24,
+   "unans": 15,
+   "retr_miss": 9,
+   "flash_ok": 15,
+   "oracle_ok": 15,
+   "oracle_fixes": 0,
+   "oracle_breaks": 0
+  },
+  "citation_check_failed": {
+   "n": 23,
+   "unans": 0,
+   "retr_miss": 3,
+   "flash_ok": 21,
+   "oracle_ok": 20,
+   "oracle_fixes": 0,
+   "oracle_breaks": 1
+  }
+ },
+ "policies": {
+  "flash_only": {
+   "all": [
+    0.9103,
+    0.0261
+   ],
+   "dev": [
+    0.8904,
+    0.0134
+   ],
+   "test": [
+    0.9306,
+    0.0127
+   ]
+  },
+  "oracle_only": {
+   "all": [
+    0.8966,
+    1.2372
+   ],
+   "dev": [
+    0.863,
+    0.6259
+   ],
+   "test": [
+    0.9306,
+    0.6113
+   ]
+  },
+  "current": {
+   "all": [
+    0.9034,
+    0.4725
+   ],
+   "dev": [
+    0.8767,
+    0.232
+   ],
+   "test": [
+    0.9306,
+    0.2405
+   ]
+  },
+  "no_unanswerable_escalation": {
+   "all": [
+    0.9034,
+    0.2346
+   ],
+   "dev": [
+    0.8767,
+    0.1248
+   ],
+   "test": [
+    0.9306,
+    0.1098
+   ]
+  },
+  "only_citation_fail": {
+   "all": [
+    0.9034,
+    0.2346
+   ],
+   "dev": [
+    0.8767,
+    0.1248
+   ],
+   "test": [
+    0.9306,
+    0.1098
+   ]
+  }
+ }
+}
