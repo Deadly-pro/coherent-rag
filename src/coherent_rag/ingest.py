@@ -6,6 +6,7 @@ detect content-hash changes and bump versions deterministically.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -20,8 +21,38 @@ class IngestStats:
 
 
 def chunk_text(text: str, chunk_size: int = 800, overlap: int = 120) -> list[str]:
-    """Split ``text`` into overlapping chunks of roughly ``chunk_size`` characters."""
-    raise NotImplementedError("V1 step 1: implement deterministic chunking")
+    """Pack blank-line-separated blocks (paragraphs, tables, headings) into chunks.
+
+    Blocks are never split unless one alone exceeds ``chunk_size``; only then is it
+    hard-split with ``overlap`` characters shared between pieces. Deterministic: same text
+    in, same chunks out. ponytail: an edit that changes a chunk's length can shift later
+    chunk boundaries; upgrade to per-section chunk ids if mutation tests show churn.
+    """
+    blocks: list[str] = []
+    for b in (b.strip() for b in re.split(r"\n\s*\n", text)):
+        if not b:
+            continue
+        # keep a heading attached to the block it introduces
+        if blocks and blocks[-1].startswith("#") and "\n" not in blocks[-1]:
+            b = f"{blocks.pop()}\n\n{b}"
+        blocks.append(b)
+    chunks: list[str] = []
+    cur = ""
+    for block in blocks:
+        if len(block) > chunk_size:
+            if cur:
+                chunks.append(cur)
+                cur = ""
+            step = chunk_size - overlap
+            chunks += [block[i : i + chunk_size] for i in range(0, len(block), step)]
+        elif cur and len(cur) + 2 + len(block) > chunk_size:
+            chunks.append(cur)
+            cur = block
+        else:
+            cur = f"{cur}\n\n{block}" if cur else block
+    if cur:
+        chunks.append(cur)
+    return chunks
 
 
 def chunk_id_for(doc_id: str, index: int) -> str:
@@ -38,7 +69,14 @@ def ingest_document(
     overlap: int = 120,
 ) -> IngestStats:
     """Chunk one document and upsert every chunk; returns stats including changed count."""
-    raise NotImplementedError("V1 step 1: chunk and upsert into Registry")
+    changed = 0
+    chunks = chunk_text(text, chunk_size, overlap)
+    for i, chunk in enumerate(chunks):
+        cid = chunk_id_for(doc_id, i)
+        before = registry.get_chunk(cid)
+        after = registry.upsert_chunk(cid, doc_id, chunk)
+        changed += before is None or before.version != after.version
+    return IngestStats(documents=1, chunks=len(chunks), changed_chunks=changed)
 
 
 def ingest_directory(
@@ -50,4 +88,12 @@ def ingest_directory(
     glob: str = "**/*.md",
 ) -> IngestStats:
     """Ingest all matching files in ``directory``; ``doc_id`` is the relative path."""
-    raise NotImplementedError("V1 step 1: iterate files and call ingest_document")
+    root = Path(directory)
+    docs = chunks = changed = 0
+    for path in sorted(root.glob(glob)):
+        st = ingest_document(
+            registry, path.relative_to(root).as_posix(), path.read_text(),
+            chunk_size=chunk_size, overlap=overlap,
+        )
+        docs, chunks, changed = docs + 1, chunks + st.chunks, changed + st.changed_chunks
+    return IngestStats(docs, chunks, changed)
