@@ -71,8 +71,10 @@ def answer_question(
     cache: AnswerCache | None = None,
     llm_cache_dir: str | None = None,
     k: int = 5,
+    retry_k: int | None = None,
 ) -> Answer:
-    """mode: 'baseline' (oracle only) or 'tiered' (workhorse, escalate via router)."""
+    """mode: 'baseline' (oracle only) or 'tiered' (workhorse, escalate via router).
+    retry_k (tiered mode only): if the workhorse draft abstains, retrieve retry_k chunks and ask again (retrieval retry, see docs/failure-analysis.md H2)."""
     t0 = time.time()
     ctx = retriever.search(question, k=k)
     ret_t = time.time() - t0
@@ -94,6 +96,13 @@ def answer_question(
         cost += r.cost_usd
         lat += r.latency_s
         p = parse(r.text)
+        if retry_k and retry_k > k and not p["answerable"]:  # retry the cheap model with more context before routing
+            ctx = retriever.search(question, k=retry_k)
+            msgs, texts = _messages(question, ctx), {c.chunk_id: c.text for c in ctx}
+            r = generate(workhorse, msgs, tracker=tracker, cache_dir=llm_cache_dir)
+            cost += r.cost_usd
+            lat += r.latency_s
+            p = parse(r.text)
         supported = citation_supported(p["answer"], [texts[c] for c in p["cited"] if c in texts])
         draft = {**p, "supported": supported, "cost": r.cost_usd, "latency_s": r.latency_s}
         decision = (router or Router()).decide(
