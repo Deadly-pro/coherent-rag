@@ -1,0 +1,28 @@
+{
+ "strategy": "split+rerank",
+ "n": 48,
+ "k5": {
+  "base": {
+   "strict": 0.5,
+   "partial": 0.75,
+   "avg_chars_per_chunk": 650
+  },
+  "split+rerank": {
+   "strict": 0.75,
+   "partial": 0.882,
+   "avg_chars_per_chunk": 635
+  }
+ },
+ "k8": {
+  "base": {
+   "strict": 0.604,
+   "partial": 0.833,
+   "avg_chars_per_chunk": 652
+  },
+  "split+rerank": {
+   "strict": 0.854,
+   "partial": 0.92,
+   "avg_chars_per_chunk": 634
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "n": 49,
+ "base": {
+  "k5": {
+   "strict": 0.51,
+   "partial": 0.735,
+   "avg_chars_per_chunk": 650
+  },
+  "k8": {
+   "strict": 0.673,
+   "partial": 0.827,
+   "avg_chars_per_chunk": 653
+  }
+ },
+ "rulesplit": {
+  "k5": {
+   "strict": 0.592,
+   "partial": 0.779,
+   "avg_chars_per_chunk": 621
+  },
+  "k8": {
+   "strict": 0.755,
+   "partial": 0.864,
+   "avg_chars_per_chunk": 630
+  }
+ },
+ "rerank50": {
+  "k5": {
+   "strict": 0.408,
+   "partial": 0.673,
+   "avg_chars_per_chunk": 646
+  },
+  "k8": {
+   "strict": 0.531,
+   "partial": 0.748,
+   "avg_chars_per_chunk": 650
+  }
+ },
+ "mmr": {
+  "k5": {
+   "strict": 0.347,
+   "partial": 0.646,
+   "avg_chars_per_chunk": 606
+  },
+  "k8": {
+   "strict": 0.531,
+   "partial": 0.759,
+   "avg_chars_per_chunk": 616
+  }
+ },
+ "neighbours": {
+  "k5": {
+   "strict": 0.02,
+   "partial": 0.374,
+   "avg_chars_per_chunk": 635
+  },
+  "k8": {
+   "strict": 0.265,
+   "partial": 0.568,
+   "avg_chars_per_chunk": 625
+  }
+ },
+ "split+rerank": {
+  "k5": {
+   "strict": 0.755,
+   "partial": 0.878,
+   "avg_chars_per_chunk": 643
+  },
+  "k8": {
+   "strict": 0.878,
+   "partial": 0.939,
+   "avg_chars_per_chunk": 643
+  }
+ },
+ "split+mmr": {
+  "k5": {
+   "strict": 0.49,
+   "partial": 0.701,
+   "avg_chars_per_chunk": 620
+  },
+  "k8": {
+   "strict": 0.551,
+   "partial": 0.762,
+   "avg_chars_per_chunk": 609
+  }
+ },
+ "split+rerank+full": {
+  "k5": {
+   "strict": 0.429,
+   "partial": 0.684,
+   "avg_chars_per_chunk": 647
+  },
+  "k8": {
+   "strict": 0.531,
+   "partial": 0.748,
+   "avg_chars_per_chunk": 654
+  }
+ }
+}
