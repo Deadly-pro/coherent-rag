@@ -1,0 +1,347 @@
+{
+ "S0": {
+  "none": {
+   "n": 195,
+   "hit_rate": 0.0,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 0.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "exact_ttl50": {
+   "n": 195,
+   "hit_rate": 0.072,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 0.215,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "exact_ttl1000000000": {
+   "n": 195,
+   "hit_rate": 0.333,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "exact_hash": {
+   "n": 195,
+   "hit_rate": 0.333,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "exact_hash_idxver": {
+   "n": 195,
+   "hit_rate": 0.333,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.85_nogate": {
+   "n": 195,
+   "hit_rate": 0.759,
+   "paraphrase_hit_rate": 0.638,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.277,
+   "wrong_served": 13,
+   "unsafe_rate": 0.0667,
+   "false_hit_rate": 0.0878
+  },
+  "sem0.85_hash": {
+   "n": 195,
+   "hit_rate": 0.759,
+   "paraphrase_hit_rate": 0.638,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.277,
+   "wrong_served": 13,
+   "unsafe_rate": 0.0667,
+   "false_hit_rate": 0.0878
+  },
+  "sem0.85_hash_top5": {
+   "n": 195,
+   "hit_rate": 0.462,
+   "paraphrase_hit_rate": 0.192,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.031,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.85_hash_top5_idxver": {
+   "n": 195,
+   "hit_rate": 0.462,
+   "paraphrase_hit_rate": 0.192,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.031,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.9_nogate": {
+   "n": 195,
+   "hit_rate": 0.692,
+   "paraphrase_hit_rate": 0.538,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.077,
+   "wrong_served": 3,
+   "unsafe_rate": 0.0154,
+   "false_hit_rate": 0.0222
+  },
+  "sem0.9_hash": {
+   "n": 195,
+   "hit_rate": 0.692,
+   "paraphrase_hit_rate": 0.538,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.077,
+   "wrong_served": 3,
+   "unsafe_rate": 0.0154,
+   "false_hit_rate": 0.0222
+  },
+  "sem0.9_hash_top5": {
+   "n": 195,
+   "hit_rate": 0.456,
+   "paraphrase_hit_rate": 0.185,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.015,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.9_hash_top5_idxver": {
+   "n": 195,
+   "hit_rate": 0.456,
+   "paraphrase_hit_rate": 0.185,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.015,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.95_nogate": {
+   "n": 195,
+   "hit_rate": 0.662,
+   "paraphrase_hit_rate": 0.492,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 1,
+   "unsafe_rate": 0.0051,
+   "false_hit_rate": 0.0078
+  },
+  "sem0.95_hash": {
+   "n": 195,
+   "hit_rate": 0.662,
+   "paraphrase_hit_rate": 0.492,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 1,
+   "unsafe_rate": 0.0051,
+   "false_hit_rate": 0.0078
+  },
+  "sem0.95_hash_top5": {
+   "n": 195,
+   "hit_rate": 0.451,
+   "paraphrase_hit_rate": 0.177,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.95_hash_top5_idxver": {
+   "n": 195,
+   "hit_rate": 0.451,
+   "paraphrase_hit_rate": 0.177,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  }
+ },
+ "S2": {
+  "none": {
+   "n": 195,
+   "hit_rate": 0.0,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 0.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "exact_ttl50": {
+   "n": 195,
+   "hit_rate": 0.072,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 0.215,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 1,
+   "unsafe_rate": 0.0051,
+   "false_hit_rate": 0.0714
+  },
+  "exact_ttl1000000000": {
+   "n": 195,
+   "hit_rate": 0.333,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 3,
+   "unsafe_rate": 0.0154,
+   "false_hit_rate": 0.0462
+  },
+  "exact_hash": {
+   "n": 195,
+   "hit_rate": 0.267,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 0.8,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "exact_hash_idxver": {
+   "n": 195,
+   "hit_rate": 0.267,
+   "paraphrase_hit_rate": 0.0,
+   "repeat_hit_rate": 0.8,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.85_nogate": {
+   "n": 195,
+   "hit_rate": 0.759,
+   "paraphrase_hit_rate": 0.638,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.277,
+   "wrong_served": 19,
+   "unsafe_rate": 0.0974,
+   "false_hit_rate": 0.1284
+  },
+  "sem0.85_hash": {
+   "n": 195,
+   "hit_rate": 0.759,
+   "paraphrase_hit_rate": 0.638,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.277,
+   "wrong_served": 19,
+   "unsafe_rate": 0.0974,
+   "false_hit_rate": 0.1284
+  },
+  "sem0.85_hash_top5": {
+   "n": 195,
+   "hit_rate": 0.374,
+   "paraphrase_hit_rate": 0.162,
+   "repeat_hit_rate": 0.8,
+   "uncached_original_hit_rate": 0.031,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.85_hash_top5_idxver": {
+   "n": 195,
+   "hit_rate": 0.374,
+   "paraphrase_hit_rate": 0.162,
+   "repeat_hit_rate": 0.8,
+   "uncached_original_hit_rate": 0.031,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.9_nogate": {
+   "n": 195,
+   "hit_rate": 0.692,
+   "paraphrase_hit_rate": 0.538,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.077,
+   "wrong_served": 9,
+   "unsafe_rate": 0.0462,
+   "false_hit_rate": 0.0667
+  },
+  "sem0.9_hash": {
+   "n": 195,
+   "hit_rate": 0.692,
+   "paraphrase_hit_rate": 0.538,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.077,
+   "wrong_served": 9,
+   "unsafe_rate": 0.0462,
+   "false_hit_rate": 0.0667
+  },
+  "sem0.9_hash_top5": {
+   "n": 195,
+   "hit_rate": 0.369,
+   "paraphrase_hit_rate": 0.154,
+   "repeat_hit_rate": 0.8,
+   "uncached_original_hit_rate": 0.015,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.9_hash_top5_idxver": {
+   "n": 195,
+   "hit_rate": 0.369,
+   "paraphrase_hit_rate": 0.154,
+   "repeat_hit_rate": 0.8,
+   "uncached_original_hit_rate": 0.015,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.95_nogate": {
+   "n": 195,
+   "hit_rate": 0.662,
+   "paraphrase_hit_rate": 0.492,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 7,
+   "unsafe_rate": 0.0359,
+   "false_hit_rate": 0.0543
+  },
+  "sem0.95_hash": {
+   "n": 195,
+   "hit_rate": 0.662,
+   "paraphrase_hit_rate": 0.492,
+   "repeat_hit_rate": 1.0,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 7,
+   "unsafe_rate": 0.0359,
+   "false_hit_rate": 0.0543
+  },
+  "sem0.95_hash_top5": {
+   "n": 195,
+   "hit_rate": 0.364,
+   "paraphrase_hit_rate": 0.146,
+   "repeat_hit_rate": 0.8,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  },
+  "sem0.95_hash_top5_idxver": {
+   "n": 195,
+   "hit_rate": 0.364,
+   "paraphrase_hit_rate": 0.146,
+   "repeat_hit_rate": 0.8,
+   "uncached_original_hit_rate": 0.0,
+   "wrong_served": 0,
+   "unsafe_rate": 0.0,
+   "false_hit_rate": 0.0
+  }
+ },
+ "spent_cumulative": 3.01075819
+}

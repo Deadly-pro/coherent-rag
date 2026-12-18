@@ -1,0 +1,56 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10292.58it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7677.14it/s]
+S1 none                         {'n': 260, 'hit_rate': 0.0, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 exact_ttl50                  {'n': 260, 'hit_rate': 0.096, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.192, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 exact_ttl1000000000          {'n': 260, 'hit_rate': 0.5, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 1.0, 'wrong_served': 5, 'unsafe_rate': 0.0192, 'false_hit_rate': 0.0385}
+S1 exact_hash                   {'n': 260, 'hit_rate': 0.377, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.754, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 exact_hash_idxver            {'n': 260, 'hit_rate': 0.377, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.754, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 sem0.85_nogate               {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 13, 'unsafe_rate': 0.05, 'false_hit_rate': 0.05}
+S1 sem0.85_hash                 {'n': 260, 'hit_rate': 0.762, 'paraphrase_hit_rate': 0.762, 'repeat_hit_rate': 0.762, 'wrong_served': 2, 'unsafe_rate': 0.0077, 'false_hit_rate': 0.0101}
+S1 sem0.85_hash_top5            {'n': 260, 'hit_rate': 0.512, 'paraphrase_hit_rate': 0.269, 'repeat_hit_rate': 0.754, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 sem0.85_hash_top5_idxver     {'n': 260, 'hit_rate': 0.512, 'paraphrase_hit_rate': 0.269, 'repeat_hit_rate': 0.754, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 sem0.9_nogate                {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 13, 'unsafe_rate': 0.05, 'false_hit_rate': 0.05}
+S1 sem0.9_hash                  {'n': 260, 'hit_rate': 0.762, 'paraphrase_hit_rate': 0.762, 'repeat_hit_rate': 0.762, 'wrong_served': 2, 'unsafe_rate': 0.0077, 'false_hit_rate': 0.0101}
+S1 sem0.9_hash_top5             {'n': 260, 'hit_rate': 0.512, 'paraphrase_hit_rate': 0.269, 'repeat_hit_rate': 0.754, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 sem0.9_hash_top5_idxver      {'n': 260, 'hit_rate': 0.512, 'paraphrase_hit_rate': 0.269, 'repeat_hit_rate': 0.754, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 sem0.95_nogate               {'n': 260, 'hit_rate': 0.992, 'paraphrase_hit_rate': 0.985, 'repeat_hit_rate': 1.0, 'wrong_served': 11, 'unsafe_rate': 0.0423, 'false_hit_rate': 0.0426}
+S1 sem0.95_hash                 {'n': 260, 'hit_rate': 0.758, 'paraphrase_hit_rate': 0.754, 'repeat_hit_rate': 0.762, 'wrong_served': 1, 'unsafe_rate': 0.0038, 'false_hit_rate': 0.0051}
+S1 sem0.95_hash_top5            {'n': 260, 'hit_rate': 0.512, 'paraphrase_hit_rate': 0.269, 'repeat_hit_rate': 0.754, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S1 sem0.95_hash_top5_idxver     {'n': 260, 'hit_rate': 0.512, 'paraphrase_hit_rate': 0.269, 'repeat_hit_rate': 0.754, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 12117.87it/s]
+S2 none                         {'n': 260, 'hit_rate': 0.0, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S2 exact_ttl50                  {'n': 260, 'hit_rate': 0.096, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.192, 'wrong_served': 4, 'unsafe_rate': 0.0154, 'false_hit_rate': 0.16}
+S2 exact_ttl1000000000          {'n': 260, 'hit_rate': 0.5, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 1.0, 'wrong_served': 10, 'unsafe_rate': 0.0385, 'false_hit_rate': 0.0769}
+S2 exact_hash                   {'n': 260, 'hit_rate': 0.4, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.8, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S2 exact_hash_idxver            {'n': 260, 'hit_rate': 0.4, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.8, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S2 sem0.85_nogate               {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 23, 'unsafe_rate': 0.0885, 'false_hit_rate': 0.0885}
+S2 sem0.85_hash                 {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 23, 'unsafe_rate': 0.0885, 'false_hit_rate': 0.0885}
+S2 sem0.85_hash_top5            {'n': 260, 'hit_rate': 0.538, 'paraphrase_hit_rate': 0.277, 'repeat_hit_rate': 0.8, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S2 sem0.85_hash_top5_idxver     {'n': 260, 'hit_rate': 0.538, 'paraphrase_hit_rate': 0.277, 'repeat_hit_rate': 0.8, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S2 sem0.9_nogate                {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 23, 'unsafe_rate': 0.0885, 'false_hit_rate': 0.0885}
+S2 sem0.9_hash                  {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 23, 'unsafe_rate': 0.0885, 'false_hit_rate': 0.0885}
+S2 sem0.9_hash_top5             {'n': 260, 'hit_rate': 0.538, 'paraphrase_hit_rate': 0.277, 'repeat_hit_rate': 0.8, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S2 sem0.9_hash_top5_idxver      {'n': 260, 'hit_rate': 0.538, 'paraphrase_hit_rate': 0.277, 'repeat_hit_rate': 0.8, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S2 sem0.95_nogate               {'n': 260, 'hit_rate': 0.992, 'paraphrase_hit_rate': 0.985, 'repeat_hit_rate': 1.0, 'wrong_served': 22, 'unsafe_rate': 0.0846, 'false_hit_rate': 0.0853}
+S2 sem0.95_hash                 {'n': 260, 'hit_rate': 0.992, 'paraphrase_hit_rate': 0.985, 'repeat_hit_rate': 1.0, 'wrong_served': 22, 'unsafe_rate': 0.0846, 'false_hit_rate': 0.0853}
+S2 sem0.95_hash_top5            {'n': 260, 'hit_rate': 0.538, 'paraphrase_hit_rate': 0.277, 'repeat_hit_rate': 0.8, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S2 sem0.95_hash_top5_idxver     {'n': 260, 'hit_rate': 0.538, 'paraphrase_hit_rate': 0.277, 'repeat_hit_rate': 0.8, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14244.43it/s]
+S3 none                         {'n': 260, 'hit_rate': 0.0, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 exact_ttl50                  {'n': 260, 'hit_rate': 0.096, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.192, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 exact_ttl1000000000          {'n': 260, 'hit_rate': 0.5, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 1.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 exact_hash                   {'n': 260, 'hit_rate': 0.5, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 1.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 exact_hash_idxver            {'n': 260, 'hit_rate': 0.0, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 sem0.85_nogate               {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 2, 'unsafe_rate': 0.0077, 'false_hit_rate': 0.0077}
+S3 sem0.85_hash                 {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 2, 'unsafe_rate': 0.0077, 'false_hit_rate': 0.0077}
+S3 sem0.85_hash_top5            {'n': 260, 'hit_rate': 0.673, 'paraphrase_hit_rate': 0.346, 'repeat_hit_rate': 1.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 sem0.85_hash_top5_idxver     {'n': 260, 'hit_rate': 0.0, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 sem0.9_nogate                {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 2, 'unsafe_rate': 0.0077, 'false_hit_rate': 0.0077}
+S3 sem0.9_hash                  {'n': 260, 'hit_rate': 1.0, 'paraphrase_hit_rate': 1.0, 'repeat_hit_rate': 1.0, 'wrong_served': 2, 'unsafe_rate': 0.0077, 'false_hit_rate': 0.0077}
+S3 sem0.9_hash_top5             {'n': 260, 'hit_rate': 0.673, 'paraphrase_hit_rate': 0.346, 'repeat_hit_rate': 1.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 sem0.9_hash_top5_idxver      {'n': 260, 'hit_rate': 0.0, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 sem0.95_nogate               {'n': 260, 'hit_rate': 0.992, 'paraphrase_hit_rate': 0.985, 'repeat_hit_rate': 1.0, 'wrong_served': 1, 'unsafe_rate': 0.0038, 'false_hit_rate': 0.0039}
+S3 sem0.95_hash                 {'n': 260, 'hit_rate': 0.992, 'paraphrase_hit_rate': 0.985, 'repeat_hit_rate': 1.0, 'wrong_served': 1, 'unsafe_rate': 0.0038, 'false_hit_rate': 0.0039}
+S3 sem0.95_hash_top5            {'n': 260, 'hit_rate': 0.673, 'paraphrase_hit_rate': 0.346, 'repeat_hit_rate': 1.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
+S3 sem0.95_hash_top5_idxver     {'n': 260, 'hit_rate': 0.0, 'paraphrase_hit_rate': 0.0, 'repeat_hit_rate': 0.0, 'wrong_served': 0, 'unsafe_rate': 0.0, 'false_hit_rate': 0.0}
