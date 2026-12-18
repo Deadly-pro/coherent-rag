@@ -23,6 +23,7 @@ MODELS = {
     "deepseek-v4.1-flash": ("openai", f"{BASE}/openai/v1/chat/completions", 0.12, 0.48),
     "deepseek-v4-pro": ("openai", f"{BASE}/openai/v1/chat/completions", 1.74, 3.48),
     "claude-opus-5-5": ("anthropic", f"{BASE}/anthropic/v1/messages", 4.0, 20.0),
+    "gemini-3.8-flash": ("openai", f"{BASE}/openai/v1/chat/completions", 0.5, 3.0),  # price is a guess; usage.cost is authoritative
     "claude-haiku-5-5": ("anthropic", f"{BASE}/anthropic/v1/messages", 0.1, 0.5),
 }
 

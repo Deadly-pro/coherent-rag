@@ -41,3 +41,9 @@ def test_parse_tolerates_prose_and_garbage():
 def test_gold_parenthetical_is_not_required():
     assert answer_correct("79 Nm (four M12 bolts)", "79 Nm")
     assert answer_correct("5 (range 1 to 10)", "The default is 5.")
+
+
+def test_short_gold_answer_is_not_unscorable():
+    from coherent_rag.metrics import answer_correct
+    assert answer_correct("`U` key", "The `U` key opens the shell")
+    assert not answer_correct("`U` key", "The F5 key")

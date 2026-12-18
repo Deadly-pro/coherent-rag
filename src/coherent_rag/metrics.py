@@ -21,7 +21,8 @@ def _required(gold: str) -> list[str]:
     # parentheticals in gold answers are explanation, not required content
     toks = _toks(re.sub(r"\([^)]*\)", " ", gold))
     nums = [t for t in toks if any(c.isdigit() for c in t)]
-    return nums or [t for t in toks if len(t) >= 4 and t not in _STOP]
+    words = [t for t in toks if len(t) >= 4 and t not in _STOP]
+    return nums or words or toks  # short golds like "`U` key": fall back to every token
 
 
 def answer_correct(gold: str | None, answer: str) -> bool:
