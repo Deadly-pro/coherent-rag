@@ -1,7 +1,7 @@
 """Hash-keyed answer cache on top of the registry.
 
-Build order step 5. An answer is keyed by (query_text, cited chunk hashes) and
-may only be served while every cited hash is still current.
+Build order step 5. An answer is keyed by (exact query_text, chunk ids and hashes of the
+retrieved top-k context), so a changed context cannot hit. `gate_ok` is for semantic lookup (eval only).
 """
 
 from __future__ import annotations

@@ -13,8 +13,7 @@ st = Settings.from_env(); tr = Ledger(st.max_spend_usd)
 g = [x for x in load_jsonl(ROOT / "eval/golden_real.jsonl") if not x["unanswerable"]]
 arms = json.load(open(ROOT / "results/v12.json"))["arms"]
 pool = [(a, x, v["per_item"][i]["answer"]) for a, v in arms.items() for i, x in enumerate(load_jsonl(ROOT / "eval/golden_real.jsonl")) if not x["unanswerable"]
-        for _ in [0] if v["per_item"][i]["answer"].strip()]
-pool = [(a, x, ans) for a, x, ans in pool]
+        if v["per_item"][i]["answer"].strip()]
 rnd = random.Random(3); rnd.shuffle(pool)
 P = [p for p in pool if answer_correct(p[1]["answer"], p[2])][:40]; Fl = [p for p in pool if not answer_correct(p[1]["answer"], p[2])][:40]
 Q = ("You grade a question-answering system. Reference answer and the system's answer are given. Say YES if the system's answer "

@@ -17,10 +17,12 @@ answers 1-9% of the time unless gated on identical retrieved context, which keep
   I also prepend the document title to the *indexed* text (recall@5 89.2% -> 92.3%).
 - **Tiered routing:** a cheap model (deepseek-v4.1-flash) answers; if confidence is low, the answer cites nothing valid, or it
   abstains, a strong model (Claude Opus 5.5) answers instead.
-- **Answer cache:** stores answers keyed by the question plus the hashes of the retrieved chunks. `cache.gate_ok` only serves
-  a stored answer if the retrieved chunk ids and hashes are identical now.
+- **Answer cache:** keyed by the exact question text plus the chunk ids and hashes of the retrieved top-5. Any edit that changes
+  the retrieved context changes the key, so a stale answer cannot be found. That is only exact-repeat caching.
+  `cache.gate_ok` (same retrieved set AND all hashes valid) is NOT used by the pipeline: it is the gate for a *semantic*
+  lookup, which exists only in `eval/cache_sim.py` and a unit test. Adopting it is future work.
 - **Eval harness:** fixed question sets, a deterministic scorer, Wilson confidence intervals, exact McNemar test for paired
-  comparisons, a hard spend cap, and a disk cache of LLM calls so re-runs are free.
+  comparisons, a hard spend cap, and a disk cache of LLM calls (gitignored, so only on the machine that made the calls).
 - **Why "write-invalidate":** same idea as cache coherence in CPUs (a write invalidates other copies). I borrowed the idea;
   I do NOT claim coherence between GPU KV caches.
 
@@ -44,7 +46,7 @@ answers 1-9% of the time unless gated on identical retrieved context, which keep
 4. I proposed keying the cache on cited chunks only; I retracted it because it would miss a newly inserted superseding doc.
 5. I proposed a real-doc mutation test and dropped it: with an exact key including current hashes, 0% stale is guaranteed
    by construction, so the test could not fail.
-6. "Chunks still valid" looked sufficient and was not: inserts leave old hashes valid (8.9% wrong). Fixed with `gate_ok` + test.
+6. "Chunks still valid" looked sufficient and was not: inserts leave old hashes valid (8.9% wrong). `gate_ok` + test show the fix in the simulation; it is not wired into the pipeline.
 
 ## Questions you will be asked
 - **"Why not just use a TTL?"** A TTL is a fair baseline (hit 7%, 0 wrong in my stream only because TTL expired before the
@@ -74,5 +76,9 @@ answers 1-9% of the time unless gated on identical retrieved context, which keep
 5. Reading `src/coherent_rag/pipeline.py` and `cache.py` line by line (both short).
 
 ## Reproduce
-`python -m venv .venv && .venv/bin/pip install -e .[dev]`, set `OPENCODE_API_KEY` in `.env` (gitignored), then
-`eval/run_eval.py`, `eval/v12_run.py`, `eval/cache_sim.py`. Disk-cached LLM calls make re-runs free; `eval/audit_*.py` need no key.
+`python -m venv .venv && .venv/bin/pip install -e .[dev]` (on a machine without a GPU, install CPU torch first:
+`pip install torch --index-url https://download.pytorch.org/whl/cpu`), set `OPENCODE_API_KEY` in `.env` (gitignored), then
+`eval/run_eval.py`, `eval/v12_run.py`, `eval/cache_sim.py`.
+**A fresh clone has no LLM cache** (`results/runs/` is gitignored), so every script that calls a model spends real money
+(about $3 for everything in this repo). The `eval/audit_*.py` scripts replay saved model calls and only work where that
+cache exists; on a fresh clone they fail at the first uncached call. The committed `results/*.json` hold the saved outputs.

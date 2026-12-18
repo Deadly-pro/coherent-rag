@@ -98,7 +98,7 @@ def run(name):
         n = hits = wrong = paraH = repH = unH = unN = 0
         for t, (qid, q, kind) in enumerate(stream, 1):
             if qid in skip: continue
-            n += 1; f = F_(q); cur = f; hit = None; unc = kind == "para" and qid not in WARMSET; unN += unc
+            n += 1; f = F_(q); hit = None; unc = kind == "para" and qid not in WARMSET; unN += unc
             if spec is not None:
                 kind_, *p = spec
                 if kind_ == "ttl":
@@ -113,7 +113,7 @@ def run(name):
                         if float(best["e"] @ qe) >= tau and (not hv or reg.are_valid(best["a"]["hashes"])) and (not tp or best["a"]["set"] == f["set"]):
                             hit = best
             if hit is not None:
-                hits += 1; served = hit["a"]; (paraH if kind == "para" else repH).__class__
+                hits += 1; served = hit["a"]
                 unH += unc
                 if kind == "para": paraH += 1
                 else: repH += 1

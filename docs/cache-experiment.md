@@ -30,8 +30,9 @@ errors are not blamed on the cache). Scorer v2 (see below for its error rates). 
    tau=0.85 it answered 8.8% of sibling-question hits wrongly even with no changes. Raising tau to 0.95 cuts that to
    0.5% but does not remove it.
 3. **"Chunks still valid" is not enough.** It stops edits (S1: 0.8%) but fails on inserts (S2: 8.9% wrong), because a
-   superseding chunk leaves every old hash valid. Gating on *identical retrieved context* (`cache.gate_ok`) fixes it,
-   with a unit test showing the failure mode.
+   superseding chunk leaves every old hash valid. Gating on *identical retrieved context* (`cache.gate_ok`) fixes it in the simulation,
+   with a unit test showing the failure mode. `gate_ok` is not used by the pipeline; the pipeline's exact key already
+   embeds the retrieved hashes.
 4. **The safe gate costs most of the paraphrase hits**: 19% vs 54%. Safety and hit rate trade off; there is no free lunch
    with a retrieval-set gate, because a paraphrase often retrieves a slightly different top-5.
 5. **Money saved is small with a cheap model**: a flash answer costs ~$0.0002, so the 46% hit rate saves ~$0.0001 per

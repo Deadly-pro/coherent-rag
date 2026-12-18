@@ -1,5 +1,10 @@
 # V1.2 decisive test: results (2026-12-18)
 
+> **Partly superseded.** Accuracies here use scorer v1. Scorer v2 gives 87.4 / 87.4 / 84.8 / 86.8% (flash / tiered / mid / Opus), see
+> [error-audit.md](error-audit.md). The "Next" list at the bottom is stale: the over-invalidation fix and the routing idea were
+> examined in [strategy-review.md](strategy-review.md), [cache-experiment.md](cache-experiment.md) and
+> [failure-analysis.md](failure-analysis.md).
+
 Setup: 21 real docs (`data/corpus_real/`, copied from local `/usr/share/doc`: gc, limine, sudo, systemd,
 cryptsetup, openvpn, pcre2, ...; ~640 KB, ~1000 chunks). 151 questions written by `gemini-3.8-flash`
 (a third family) from sampled passages without seeing any pipeline output; each answerable question needs a
