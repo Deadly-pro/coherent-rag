@@ -1,0 +1,6805 @@
+{
+ "label": "V1.2: independently-written questions over real docs (data/corpus_real)",
+ "n": 151,
+ "kinds": {
+  "single": 116,
+  "unanswerable_unvalidated": 21,
+  "multi": 14
+ },
+ "arms": {
+  "workhorse": {
+   "n": 151,
+   "accuracy": 0.8411,
+   "answer_accuracy_answerable": 0.8615,
+   "abstention_accuracy_unanswerable": 0.7143,
+   "false_abstain_rate_answerable": 0.0692,
+   "citation_precision": 0.7576,
+   "faithfulness_citation_level": 0.8099,
+   "cost_total_usd": 0.02761,
+   "cost_per_query_usd": 0.000183,
+   "p95_latency_s": 6.1,
+   "median_latency_s": 3.08,
+   "accuracy_ci95": [
+    0.7744,
+    0.8908
+   ],
+   "cost_per_correct_usd": 0.00022,
+   "per_item": [
+    {
+     "id": "r001",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The millisecond is used to separate events within the same second.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00014772
+    },
+    {
+     "id": "r002",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The serial number.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00013668
+    },
+    {
+     "id": "r003",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "They are in key=value format.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00011761
+    },
+    {
+     "id": "r004",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not specify a maximum number of digits for the serial number.",
+     "cited": [
+      "audit_README.md::c0018",
+      "audit_README.md::c0017"
+     ],
+     "cost": 0.00010969
+    },
+    {
+     "id": "r005",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "MK iterations",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.00017988
+    },
+    {
+     "id": "r006",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Under \"Digests\" (the \"Iterations\" field).",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.00018084
+    },
+    {
+     "id": "r007",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "blkid",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.0001536
+    },
+    {
+     "id": "r009",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "GC_gc_no is incremented just before the call to GC_finish_collection.",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.00017184
+    },
+    {
+     "id": "r010",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `hb_last_reclaimed` field identifies the collection number during which the object's block was last swept.",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.000183
+    },
+    {
+     "id": "r011",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "GC_is_marked",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.0001836
+    },
+    {
+     "id": "r012",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00016812
+    },
+    {
+     "id": "r013",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Dybvig, Bruggeman, and Eby",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.00012756
+    },
+    {
+     "id": "r014",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "A garbage collector fundamentally assumes that objects reachable via pointer chains may be accessed and should therefore be preserved.",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.00017724
+    },
+    {
+     "id": "r015",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It is presumed to be accessible by that finalizer and thus should not be finalized.",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.00014808
+    },
+    {
+     "id": "r017",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "LARGE_CONFIG (built with -DLARGE_CONFIG)",
+     "cited": [
+      "gc_gcdescr.md::c0025",
+      "gc_gcdescr.md::c0026"
+     ],
+     "cost": 0.00017316
+    },
+    {
+     "id": "r018",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The least significant bits specify an offset within the HBLKSIZE-sized page (while the most significant bits identify the page in the address space).",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.0001926
+    },
+    {
+     "id": "r019",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "To facilitate black-listing.",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.00015144
+    },
+    {
+     "id": "r020",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The context gives no single fixed value; HBLKSIZE is normally 4 KB (4096 bytes) on 32-bit machines and 8 KB (8192 bytes) on 64-bit machines.",
+     "cited": [
+      "gc_debugging.md::c0012"
+     ],
+     "cost": 0.000441
+    },
+    {
+     "id": "r021",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`GC_set_find_leak(1)`",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.00011808
+    },
+    {
+     "id": "r022",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "FIND_LEAK",
+     "cited": [
+      "gc_leak.md::c0002",
+      "gc_leak.md::c0005"
+     ],
+     "cost": 0.00018552
+    },
+    {
+     "id": "r023",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CHECK_LEAKS()",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.000183
+    },
+    {
+     "id": "r025",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The prefetch strategy.",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00016056
+    },
+    {
+     "id": "r026",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The sweep phase.",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00015204
+    },
+    {
+     "id": "r027",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "pp. 245-256",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00016344
+    },
+    {
+     "id": "r028",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00011588
+    },
+    {
+     "id": "r029",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It stops all other threads when it needs to see a consistent memory state.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00013596
+    },
+    {
+     "id": "r030",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Thread creation and termination events.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00015936
+    },
+    {
+     "id": "r031",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Only one thread can be allocating or collecting at one point.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00016476
+    },
+    {
+     "id": "r033",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The SRC_SINC_* converters.",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.00016548
+    },
+    {
+     "id": "r034",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "All frequencies above 0.5 times the minimum of the source and destination sample rate (fshmin).",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.0001896
+    },
+    {
+     "id": "r035",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The filter itself can introduce transient artifacts, which cause the output to differ from the input.",
+     "cited": [
+      "c0007"
+     ],
+     "cost": 0.00018252
+    },
+    {
+     "id": "r036",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not state how many filter taps are used by the SRC_SINC_FASTEST converter.",
+     "cited": [],
+     "cost": 0.00017724
+    },
+    {
+     "id": "r037",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "limine-snapper-info",
+     "cited": [
+      "c0031"
+     ],
+     "cost": 0.0001686
+    },
+    {
+     "id": "r038",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "bootctl execution was skipped on non-EFI systems.",
+     "cited": [
+      "c0031"
+     ],
+     "cost": 0.00019872
+    },
+    {
+     "id": "r039",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The deprecated `limine-snapper-watcher.service` was removed.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.00020196
+    },
+    {
+     "id": "r041",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Code page 437 character set.",
+     "cited": [
+      "limine_CONFIG.md::c0021"
+     ],
+     "cost": 0.00018372
+    },
+    {
+     "id": "r042",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "16 bytes per whole glyph by default.",
+     "cited": [
+      "limine_CONFIG.md::c0021"
+     ],
+     "cost": 0.00018996
+    },
+    {
+     "id": "r043",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Any other width is refused, and the default font is used in place of `term_font`.",
+     "cited": [
+      "limine_CONFIG.md::c0021",
+      "limine_CONFIG.md::c0022"
+     ],
+     "cost": 0.00024168
+    },
+    {
+     "id": "r044",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [
+      "limine_CONFIG.md::c0021"
+     ],
+     "cost": 0.00023424
+    },
+    {
+     "id": "r045",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The two files that can reside anywhere are `limine-uefi-cd.bin` and `limine-bios-cd.bin`.",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.00019584
+    },
+    {
+     "id": "r046",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `<ISO root directory>/EFI/BOOT` directory (i.e., `EFI/BOOT`).",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.00020544
+    },
+    {
+     "id": "r047",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "BOOTX64.EFI",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.00019284
+    },
+    {
+     "id": "r049",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "OpenSSL or mbed TLS",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.00016308
+    },
+    {
+     "id": "r050",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "OpenVPN will log the crypto library's error description.",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.0001716
+    },
+    {
+     "id": "r051",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "OpenVPN will now try all addresses (IPv6 and IPv4) of a `--remote` entry, instead of only using the first address.",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.00015817
+    },
+    {
+     "id": "r052",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The `DNS6` DHCP sub-option (i.e., `--dhcp-option DNS6`), which can be pushed to clients and exposed via `foreign_option_<n>`.",
+     "cited": [
+      "c0123"
+     ],
+     "cost": 0.00024288
+    },
+    {
+     "id": "r053",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "FORMAT = 1",
+     "cited": [
+      "openvpn_management-notes.md::c0083",
+      "openvpn_management-notes.md::c0081"
+     ],
+     "cost": 0.0001752
+    },
+    {
+     "id": "r054",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The <password_base64> and/or <response_base64> fields can be empty strings.",
+     "cited": [
+      "openvpn_management-notes.md::c0083"
+     ],
+     "cost": 0.00020256
+    },
+    {
+     "id": "r055",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Double quotes and backslashes must be escaped.",
+     "cited": [
+      "openvpn_management-notes.md::c0014",
+      "openvpn_management-notes.md::c0078",
+      "openvpn_management-notes.md::c0083"
+     ],
+     "cost": 0.00018636
+    },
+    {
+     "id": "r057",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "April 2028",
+     "cited": [
+      "c0007"
+     ],
+     "cost": 0.00019848
+    },
+    {
+     "id": "r058",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "RHEL 8",
+     "cited": [
+      "c0007"
+     ],
+     "cost": 0.0001932
+    },
+    {
+     "id": "r059",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not state when standard security maintenance ends for Debian 10 Buster; it only gives a general Debian five-year lifecycle and notes Debian 11 Bullseye EOL of 31 Aug 2026.",
+     "cited": [
+      "c0004",
+      "c0009"
+     ],
+     "cost": 0.00020568
+    },
+    {
+     "id": "r061",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/var/run/sudo/ts/0",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.00018756
+    },
+    {
+     "id": "r062",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The user-ID instead of the user name.",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.00018324
+    },
+    {
+     "id": "r063",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "In a new pseudo-terminal by default.",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.00021457
+    },
+    {
+     "id": "r064",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The 'use_pty' sudoers option (described in the sudoers manual) controls the use of a new pseudo-terminal.",
+     "cited": [
+      "c0001"
+     ],
+     "cost": 0.00031884
+    },
+    {
+     "id": "r065",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "On-demand \u2014 `systemd-logind` loads these files on-demand, so they can be updated (ideally atomically) whenever the boot loader configuration changes.",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0019"
+     ],
+     "cost": 0.00018732
+    },
+    {
+     "id": "r066",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Drop-in snippets and symlinks for all boot entries (at boot or whenever they change), placed under /run/boot-loader-entries/loader/entries/*.conf.",
+     "cited": [
+      "c0019"
+     ],
+     "cost": 0.00013544
+    },
+    {
+     "id": "r068",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not include a directive for configuring temporary file systems.",
+     "cited": [],
+     "cost": 0.00019548
+    },
+    {
+     "id": "r069",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00016584
+    },
+    {
+     "id": "r070",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00016452
+    },
+    {
+     "id": "r071",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not state the default octal permission mode for RuntimeDirectoryMode=.",
+     "cited": [],
+     "cost": 0.0001728
+    },
+    {
+     "id": "r072",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The kernel's `devpts` file system erroneously considers UIDs as signed integers.",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0012"
+     ],
+     "cost": 0.00016608
+    },
+    {
+     "id": "r073",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not identify a service that synthesizes user database records for container-assigned UIDs; it only describes nspawn's UID allocation range and recommends that container managers provide an NSS module.",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0011",
+      "systemd_UIDS-GIDS.md::c0024"
+     ],
+     "cost": 0.00032364
+    },
+    {
+     "id": "r075",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The caller must be a registered RCU read-side thread, and for the QSBR flavor the caller must be online.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.00018996
+    },
+    {
+     "id": "r076",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It must only be called from registered RCU read-side threads.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.00017532
+    },
+    {
+     "id": "r077",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "struct urcu_gp_poll_state",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.00018072
+    },
+    {
+     "id": "r078",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "One \u2014 a single global default call_rcu() helper thread.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0009"
+     ],
+     "cost": 0.00019368
+    },
+    {
+     "id": "r079",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "-1 (unknown)",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00014772
+    },
+    {
+     "id": "r080",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "RefuseManualStop=yes",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00010465
+    },
+    {
+     "id": "r081",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/usr/libexec/initscripts/legacy-actions/",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00014568
+    },
+    {
+     "id": "r083",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Switching from ext3 back to ext2 made the small freezes go away (the issue also improved with kernel 2.6.36's reworking of the filesystem flush locking mechanism).",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.00023952
+    },
+    {
+     "id": "r084",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Kernel 2.6.36, with the reworking of the filesystem flush locking mechanism.",
+     "cited": [
+      "c0058"
+     ],
+     "cost": 0.00017952
+    },
+    {
+     "id": "r085",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "1-2 seconds",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.00014976
+    },
+    {
+     "id": "r086",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not specify any smartcard models supported by cryptsetup for storing LUKS encryption keys.",
+     "cited": [],
+     "cost": 0.00021888
+    },
+    {
+     "id": "r087",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "GC_find_limit",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.0001392
+    },
+    {
+     "id": "r088",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "\"handle SIGSEGV SIGBUS nostop noprint\"",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.00010813
+    },
+    {
+     "id": "r089",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "ignore SIGSEGV SIGBUS",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.0001314
+    },
+    {
+     "id": "r091",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It is stored in a global data structure (a globally visible place), where it is cleared only by A's finalizer.",
+     "cited": [
+      "gc_finalization.md::c0011",
+      "gc_finalization.md::c0009"
+     ],
+     "cost": 0.00019512
+    },
+    {
+     "id": "r092",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A's finalizer clears the pointer to B.",
+     "cited": [
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00017808
+    },
+    {
+     "id": "r093",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It does not really solve the problem of cycles; if there is an accidental pointer forming a cycle between finalizable objects, neither becomes unreachable and the leak remains, though it is hidden from easy diagnosis.",
+     "cited": [
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00014124
+    },
+    {
+     "id": "r094",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00012528
+    },
+    {
+     "id": "r095",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "To amortize the cost of scanning the roots.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.00014364
+    },
+    {
+     "id": "r096",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Non-incremental mode.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.00015528
+    },
+    {
+     "id": "r097",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It usually refuses to split large heap blocks once the garbage collection threshold is reached.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.0001656
+    },
+    {
+     "id": "r099",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Counting leak detectors simply verify that all allocated objects are eventually deallocated.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00016548
+    },
+    {
+     "id": "r100",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "When an object was leaked.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00015972
+    },
+    {
+     "id": "r101",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Because those objects are part of \"permanent\" data structures; the collector does not require all objects to be deallocated at process exit, which can be a potentially useless activity that often triggers large amounts of paging.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00021012
+    },
+    {
+     "id": "r102",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "GC_FIND_LEAK",
+     "cited": [
+      "gc_leak.md::c0010"
+     ],
+     "cost": 0.00012097
+    },
+    {
+     "id": "r103",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "gcdescr.md",
+     "cited": [
+      "gc_overview.md::c0019",
+      "gc_overview.md::c0008"
+     ],
+     "cost": 0.00016212
+    },
+    {
+     "id": "r104",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "tree.md",
+     "cited": [
+      "gc_overview.md::c0019"
+     ],
+     "cost": 0.0001686
+    },
+    {
+     "id": "r105",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The Download page on GitHub.",
+     "cited": [
+      "gc_overview.md::c0019"
+     ],
+     "cost": 0.00016368
+    },
+    {
+     "id": "r107",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`-DGC_THREADS -DPARALLEL_MARK -DTHREAD_LOCAL_ALLOC`",
+     "cited": [
+      "gc_scale.md::c0013"
+     ],
+     "cost": 0.000162
+    },
+    {
+     "id": "r108",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "It switches to a spin-then-queue based locking implementation (replacing the default spin-then-sleep lock).",
+     "cited": [
+      "gc_scale.md::c0006"
+     ],
+     "cost": 0.00019068
+    },
+    {
+     "id": "r109",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Time-critical code.",
+     "cited": [
+      "gc_scale.md::c0013"
+     ],
+     "cost": 0.00016224
+    },
+    {
+     "id": "r110",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "12.3 seconds",
+     "cited": [
+      "gc_scale.md::c0014"
+     ],
+     "cost": 0.00015528
+    },
+    {
+     "id": "r111",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `src_simple()` function is designed to be used on an entire sound file all at once, not on contiguous segments.",
+     "cited": [
+      "libsamplerate_faq.md::c0009",
+      "libsamplerate_faq.md::c0008"
+     ],
+     "cost": 0.00020124
+    },
+    {
+     "id": "r112",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Use the src_process() API or the callback-based API.",
+     "cited": [
+      "libsamplerate_faq.md::c0009"
+     ],
+     "cost": 0.00018552
+    },
+    {
+     "id": "r113",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "You will get bad results.",
+     "cited": [
+      "libsamplerate_faq.md::c0009"
+     ],
+     "cost": 0.00017244
+    },
+    {
+     "id": "r115",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "limine-snapper-cleanup.lock",
+     "cited": [
+      "c0026"
+     ],
+     "cost": 0.000183
+    },
+    {
+     "id": "r116",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `SNAPSHOT_WRITABLE` option was introduced in version 1.11.0 to make created snapshots writable when write access is needed at boot.",
+     "cited": [
+      "c0026"
+     ],
+     "cost": 0.00016633
+    },
+    {
+     "id": "r117",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It was simplified by merging two redundant terminal-launching functions into one.",
+     "cited": [
+      "c0026"
+     ],
+     "cost": 0.00018084
+    },
+    {
+     "id": "r118",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00016273
+    },
+    {
+     "id": "r119",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Global options must come before the first menu entry.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00013428
+    },
+    {
+     "id": "r120",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "They become part of an entry and are ignored there.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00016248
+    },
+    {
+     "id": "r121",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A given protocol",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00016764
+    },
+    {
+     "id": "r123",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/EFI/BOOT",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.00020664
+    },
+    {
+     "id": "r124",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CONFIG.md (limine_CONFIG.md) \u2014 the Usage document states that a valid config file should be provided as described in CONFIG.md.",
+     "cited": [
+      "c0000"
+     ],
+     "cost": 0.00016729
+    },
+    {
+     "id": "r125",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `U` key (\"UEFI Shell\").",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.00015289
+    },
+    {
+     "id": "r126",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not state the default value of the `timeout` option; it only describes how the option is parsed and capped at 9999 seconds.",
+     "cited": [
+      "limine_CONFIG.md::c0006"
+     ],
+     "cost": 0.00019068
+    },
+    {
+     "id": "r127",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "openvpn_decrypt_aead()",
+     "cited": [
+      "openvpn_Changes.md::c0015"
+     ],
+     "cost": 0.00015972
+    },
+    {
+     "id": "r128",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00018708
+    },
+    {
+     "id": "r129",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Through symlinks or hardlinks.",
+     "cited": [
+      "c0015"
+     ],
+     "cost": 0.0001824
+    },
+    {
+     "id": "r131",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CR_RESPONSE",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00017064
+    },
+    {
+     "id": "r132",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "0",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00018336
+    },
+    {
+     "id": "r133",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "client-specific \"iroute\" directives",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00018444
+    },
+    {
+     "id": "r134",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not define a variable for IPv6 addresses/subnets; ADDR is specified only as an IPv4 address/subnet.",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00018156
+    },
+    {
+     "id": "r135",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "May 2029",
+     "cited": [
+      "c0008"
+     ],
+     "cost": 0.00015984
+    },
+    {
+     "id": "r136",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CVE-2019-20454",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008"
+     ],
+     "cost": 0.00019968
+    },
+    {
+     "id": "r137",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "10.34",
+     "cited": [
+      "c0008"
+     ],
+     "cost": 0.00018456
+    },
+    {
+     "id": "r139",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/usr/local/bin/sudo must be owned by uid 0 and have the setuid bit set",
+     "cited": [
+      "c0003"
+     ],
+     "cost": 0.00016836
+    },
+    {
+     "id": "r140",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not specify a Docker CLI flag; it only notes that if sudo runs in a container, you may need to adjust the container configuration to disable the 'no new privileges' flag.",
+     "cited": [
+      "sudo_TROUBLESHOOTING.md::c0001",
+      "sudo_TROUBLESHOOTING.md::c0002"
+     ],
+     "cost": 0.00017688
+    },
+    {
+     "id": "r141",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "sudo.conf",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.000165
+    },
+    {
+     "id": "r142",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Path askpass /usr/X11R6/bin/ssh-askpass",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.00017988
+    },
+    {
+     "id": "r143",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The updated LDAP schema in Sudo 1.7.5 supports the sudoNotBefore, sudoNotAfter, and sudoOrder attributes.",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.00018948
+    },
+    {
+     "id": "r145",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "SYSTEMD_REPART_OVERRIDE_FSTYPE_ROOT=ext4",
+     "cited": [
+      "c0062"
+     ],
+     "cost": 0.00017136
+    },
+    {
+     "id": "r146",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "iptables",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0062"
+     ],
+     "cost": 0.0001956
+    },
+    {
+     "id": "r147",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not specify an environment variable for configuring the network interface MTU in systemd-networkd.",
+     "cited": [],
+     "cost": 0.00018708
+    },
+    {
+     "id": "r148",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.0001386
+    },
+    {
+     "id": "r149",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not contain any systemd unit option directives, so the directive specifying the job running timeout cannot be identified.",
+     "cited": [],
+     "cost": 0.00019284
+    },
+    {
+     "id": "r150",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "$SYSTEMD_DEFAULT_MOUNT_RATE_LIMIT_BURST",
+     "cited": [
+      "c0029"
+     ],
+     "cost": 0.00018228
+    },
+    {
+     "id": "r152",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "devpts",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00016224
+    },
+    {
+     "id": "r153",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "setfsuid()",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00016056
+    },
+    {
+     "id": "r154",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It doesn't mean the ranges are truly unused; it means they have no well-established pre-defined purposes between Linux, generic low-level distributions and systemd \u2014 other packages may still allocate from them.",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00019056
+    },
+    {
+     "id": "r155",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not state what error code `setfsuid()` returns; it only notes that `setfsuid()` has trouble with UIDs outside the signed 32-bit range.",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00018708
+    },
+    {
+     "id": "r156",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It should be called from registered RCU read-side threads (and for the QSBR flavor, the caller should be online).",
+     "cited": [
+      "c0007"
+     ],
+     "cost": 0.00018912
+    },
+    {
+     "id": "r157",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "pthread_t",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0007"
+     ],
+     "cost": 0.00017724
+    },
+    {
+     "id": "r159",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Submit suggestions by filing an issue stating how to improve the instructions; as of audit-4.0, use audit-rules.service with systemctl to load rules.",
+     "cited": [
+      "audit_README.md::c0005",
+      "audit_README.md::c0006"
+     ],
+     "cost": 0.0002004
+    },
+    {
+     "id": "r160",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Use: head -c 1052672 <device> > header_backup.dmp",
+     "cited": [
+      "c0161",
+      "c0162"
+     ],
+     "cost": 0.00022308
+    },
+    {
+     "id": "r161",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The build flag is `-DPRINT_BLACK_LIST`, which reports values that almost look like heap pointers. The provided context does not identify a recommended function for allocating pointer-free objects.",
+     "cited": [
+      "gc_debugging.md::c0014"
+     ],
+     "cost": 0.00030924
+    },
+    {
+     "id": "r162",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "GC_register_disappearing_link explicitly nils a pointer before determining finalization ordering. The context does not describe how weak pointers are implemented for resources requiring exit deallocation (it only notes that objects holding pointers to explicitly deallocated resources are a common use of finalization).",
+     "cited": [
+      "gc_finalization.md::c0013"
+     ],
+     "cost": 0.00026328
+    },
+    {
+     "id": "r163",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`GC_allochblk` respects black-listing when assigning a block; `GC_add_to_black_list_normal` is used when the near-miss source did not require interior pointer recognition.",
+     "cited": [
+      "gc_gcdescr.md::c0044",
+      "gc_gcdescr.md::c0043"
+     ],
+     "cost": 0.00019608
+    },
+    {
+     "id": "r164",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The collector saves additional information about the allocation's call stack in the object, reproduced in error reports in non-symbolic form (useful with a debugger). On Solaris this includes the arguments to GC_debug_malloc (the allocation routine), the program counter inside main, the arguments to main, and the program counter inside main's caller; on Linux/x86 with -DSAVE_CALL_CHAIN the output is closer to the Solaris example.",
+     "cited": [
+      "c0005",
+      "c0006",
+      "c0007"
+     ],
+     "cost": 0.00030108
+    },
+    {
+     "id": "r165",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It can be used as a leak detector for C or C++ programs, though that is not its primary goal.",
+     "cited": [
+      "gc_overview.md::c0002"
+     ],
+     "cost": 0.0001458
+    },
+    {
+     "id": "r166",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A dual-processor Pentium III/500 machine running Linux 2.2.12.",
+     "cited": [
+      "gc_scale.md::c0011",
+      "gc_scale.md::c0012"
+     ],
+     "cost": 0.00020124
+    },
+    {
+     "id": "r167",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "libsamplerate uses the pkg-config method to register itself with the host system. Before saving audio to a 16-bit WAV file, its output should be normalized.",
+     "cited": [
+      "libsamplerate_faq.md::c0004",
+      "libsamplerate_faq.md::c0003"
+     ],
+     "cost": 0.00023628
+    },
+    {
+     "id": "r168",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Version 1.8.0 was released on 2025-02-23, and version 1.6.0 on 2025-01-17.",
+     "cited": [
+      "c0036",
+      "c0037"
+     ],
+     "cost": 0.00020544
+    },
+    {
+     "id": "r169",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Since timeout set to lowercase \"no\" disables automatic boot, the menu is shown regardless, even though quiet mode would otherwise suppress screen output (apart from panics and important warnings).",
+     "cited": [
+      "c0007",
+      "c0006"
+     ],
+     "cost": 0.0002316
+    },
+    {
+     "id": "r170",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "PCR 8 receives each module/initrd's path string in order, while PCR 9 receives each module/initrd's full file bytes as loaded; the TCG event description is `module_path: <module_path>` for modules/initrds.",
+     "cited": [
+      "limine_USAGE.md::c0006",
+      "limine_USAGE.md::c0011",
+      "limine_USAGE.md::c0008"
+     ],
+     "cost": 0.00045708
+    },
+    {
+     "id": "r171",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The minimum supported OpenSSL version is 1.0.2, and compression behavior is controlled by `--allow-compression`.",
+     "cited": [
+      "openvpn_Changes.md::c0111",
+      "openvpn_Changes.md::c0088"
+     ],
+     "cost": 0.00024036
+    },
+    {
+     "id": "r172",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The \"log\" command controls LOG message output, and the \"--management-client-auth\" directive enables the \">CLIENT:\" notification.",
+     "cited": [
+      "c0065",
+      "c0066"
+     ],
+     "cost": 0.0002088
+    }
+   ]
+  },
+  "tiered": {
+   "n": 151,
+   "accuracy": 0.8344,
+   "answer_accuracy_answerable": 0.8538,
+   "abstention_accuracy_unanswerable": 0.7143,
+   "false_abstain_rate_answerable": 0.0692,
+   "citation_precision": 0.9256,
+   "faithfulness_citation_level": 0.9835,
+   "cost_total_usd": 0.51235,
+   "cost_per_query_usd": 0.003393,
+   "p95_latency_s": 7.34,
+   "median_latency_s": 3.45,
+   "escalation_rate": 0.3311,
+   "escalation_precision": 0.28,
+   "workhorse_only_accuracy": 0.8411,
+   "workhorse_only_cost_usd": 0.02761,
+   "accuracy_ci95": [
+    0.767,
+    0.8853
+   ],
+   "cost_per_correct_usd": 0.00407,
+   "per_item": [
+    {
+     "id": "r001",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The millisecond is used to separate events within the same second.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00014772
+    },
+    {
+     "id": "r002",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The serial number.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00013668
+    },
+    {
+     "id": "r003",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "They are in key=value format.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00011761
+    },
+    {
+     "id": "r004",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not say. It describes the serial number in the msg=audit field as a way to separate events within the same millisecond, but gives no maximum number of digits.",
+     "cited": [
+      "audit_README.md::c0018",
+      "audit_README.md::c0017"
+     ],
+     "cost": 0.00732169
+    },
+    {
+     "id": "r005",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "MK iterations",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.00017988
+    },
+    {
+     "id": "r006",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Under \"Digests\" (the \"Iterations\" field).",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.00018084
+    },
+    {
+     "id": "r007",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "blkid",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.0001536
+    },
+    {
+     "id": "r009",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "GC_gc_no is incremented just before the call to GC_finish_collection.",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.00017184
+    },
+    {
+     "id": "r010",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The `hb_last_reclaimed` field identifies the collection number during which the object's block was last swept.",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.000183
+    },
+    {
+     "id": "r011",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "GC_is_marked",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.0001836
+    },
+    {
+     "id": "r012",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not say which header declares the GC_gc_no counter. It is mentioned in the debugging notes, but that passage is cut off before naming a header. gc.h is mentioned only for GC_MALLOC, not for GC_gc_no.",
+     "cited": [
+      "gc_debugging.md::c0024"
+     ],
+     "cost": 0.01024412
+    },
+    {
+     "id": "r013",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Dybvig, Bruggeman, and Eby",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.00012756
+    },
+    {
+     "id": "r014",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "A garbage collector fundamentally assumes that objects reachable via pointer chains may be accessed and should therefore be preserved.",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.00017724
+    },
+    {
+     "id": "r015",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "It is presumed to be accessible by that finalizer and thus should not be finalized.",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.00014808
+    },
+    {
+     "id": "r017",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "LARGE_CONFIG (built with -DLARGE_CONFIG)",
+     "cited": [
+      "gc_gcdescr.md::c0025",
+      "gc_gcdescr.md::c0026"
+     ],
+     "cost": 0.00017316
+    },
+    {
+     "id": "r018",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The least significant bits specify an offset within the HBLKSIZE-sized page (while the most significant bits identify the page in the address space).",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.0001926
+    },
+    {
+     "id": "r019",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "To facilitate black-listing.",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.00015144
+    },
+    {
+     "id": "r020",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The context does not give a single default number of bytes. It says HBLKSIZE is normally 4 KB on 32-bit machines and 8 KB on 64-bit ones, and is typically the page size divided by a small power of two. It does not tie a specific default to builds without -DLARGE_CONFIG.",
+     "cited": [
+      "gc_debugging.md::c0012",
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.011645
+    },
+    {
+     "id": "r021",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "`GC_set_find_leak(1)`",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.00011808
+    },
+    {
+     "id": "r022",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "FIND_LEAK",
+     "cited": [
+      "gc_leak.md::c0002",
+      "gc_leak.md::c0005"
+     ],
+     "cost": 0.00018552
+    },
+    {
+     "id": "r023",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "CHECK_LEAKS()",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.000183
+    },
+    {
+     "id": "r025",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The prefetch strategy.",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00016056
+    },
+    {
+     "id": "r026",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The sweep phase.",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00015204
+    },
+    {
+     "id": "r027",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "pp. 245-256",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00016344
+    },
+    {
+     "id": "r028",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not say which Scheme implementation was benchmarked. It only gives the paper's publication details (ICFP 2000, Montreal, pp. 245-256) and notes that it discusses the collector's debugging facilities for finding causes of memory retention.",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.01061188
+    },
+    {
+     "id": "r029",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "It stops all other threads when it needs to see a consistent memory state.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00013596
+    },
+    {
+     "id": "r030",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Thread creation and termination events.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00015936
+    },
+    {
+     "id": "r031",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Only one thread can be allocating or collecting at one point.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00016476
+    },
+    {
+     "id": "r033",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The SRC_SINC_* converters.",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.00016548
+    },
+    {
+     "id": "r034",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "All frequencies above 0.5 times the minimum of the source and destination sample rate (fshmin).",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.0001896
+    },
+    {
+     "id": "r035",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Transient artifacts: the filter itself can introduce transient artifacts that make the output different from the input.",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.00776252
+    },
+    {
+     "id": "r036",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say how many filter taps the SRC_SINC_FASTEST converter uses. It only notes that the SRC_SINC_* converters apply a filter that rolls off below 0.5 times the lower of the two sample rates.",
+     "cited": [],
+     "cost": 0.008613240000000001
+    },
+    {
+     "id": "r037",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`limine-snapper-info`",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.0079046
+    },
+    {
+     "id": "r038",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`bootctl` execution was skipped on non-EFI systems.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.008142719999999999
+    },
+    {
+     "id": "r039",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The deprecated `limine-snapper-watcher.service` was removed.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.00020196
+    },
+    {
+     "id": "r041",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Code page 437 character set.",
+     "cited": [
+      "limine_CONFIG.md::c0021"
+     ],
+     "cost": 0.00018372
+    },
+    {
+     "id": "r042",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "16 bytes per whole glyph by default.",
+     "cited": [
+      "limine_CONFIG.md::c0021"
+     ],
+     "cost": 0.00018996
+    },
+    {
+     "id": "r043",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Any other width is refused, and the default font is used in place of `term_font`.",
+     "cited": [
+      "limine_CONFIG.md::c0021",
+      "limine_CONFIG.md::c0022"
+     ],
+     "cost": 0.00024168
+    },
+    {
+     "id": "r044",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not give a default file path for term_font. It only says that term_font replaces the default (built-in Limine) font when set, and that the default font is used if the font is refused or fails to load.",
+     "cited": [
+      "limine_CONFIG.md::c0021",
+      "limine_CONFIG.md::c0022"
+     ],
+     "cost": 0.01033424
+    },
+    {
+     "id": "r045",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The two files that can reside anywhere are `limine-uefi-cd.bin` and `limine-bios-cd.bin`.",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.00019584
+    },
+    {
+     "id": "r046",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The `<ISO root directory>/EFI/BOOT` directory (i.e., `EFI/BOOT`).",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.00020544
+    },
+    {
+     "id": "r047",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "BOOTX64.EFI",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.00019284
+    },
+    {
+     "id": "r049",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "OpenSSL or mbed TLS",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.00016308
+    },
+    {
+     "id": "r050",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "OpenVPN will log the crypto library's error description.",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.0001716
+    },
+    {
+     "id": "r051",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "OpenVPN will now try all addresses (IPv6 and IPv4) of a `--remote` entry, instead of only using the first address.",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.00015817
+    },
+    {
+     "id": "r052",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The DHCP sub-option `DNS6` (alongside the existing `DNS` sub-option), pushed to clients to provide DNS resolvers available over IPv6, i.e. `dhcp-option DNS6 <address>`.",
+     "cited": [
+      "openvpn_Changes.md::c0123"
+     ],
+     "cost": 0.01197888
+    },
+    {
+     "id": "r053",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "FORMAT = 1",
+     "cited": [
+      "openvpn_management-notes.md::c0083",
+      "openvpn_management-notes.md::c0081"
+     ],
+     "cost": 0.0001752
+    },
+    {
+     "id": "r054",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The <password_base64> and/or <response_base64> fields can be empty strings.",
+     "cited": [
+      "openvpn_management-notes.md::c0083"
+     ],
+     "cost": 0.00020256
+    },
+    {
+     "id": "r055",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Double quotes and backslashes must be escaped.",
+     "cited": [
+      "openvpn_management-notes.md::c0014",
+      "openvpn_management-notes.md::c0078",
+      "openvpn_management-notes.md::c0083"
+     ],
+     "cost": 0.00018636
+    },
+    {
+     "id": "r057",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "April 2028",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.00941448
+    },
+    {
+     "id": "r058",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "PCRE2 10.32 shipped in RHEL 8 (Red Hat Enterprise Linux 8). Maintenance Support ends 31 May 2029, and paid Extended Life Cycle support ends 31 May 2033.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.0105892
+    },
+    {
+     "id": "r059",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say. It lists PCRE2 10.32 only as shipping in RHEL 8, and it does not mention Debian 10 \"Buster\" or when its security maintenance ends.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.01049368
+    },
+    {
+     "id": "r061",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "/var/run/sudo/ts/0",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.00018756
+    },
+    {
+     "id": "r062",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The user-ID instead of the user name.",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.00018324
+    },
+    {
+     "id": "r063",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "In a new pseudo-terminal by default.",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.00021457
+    },
+    {
+     "id": "r064",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The context points to the \"use_pty\" sudoers option as the setting that governs this behavior, but it does not state the exact directive for turning it off. Negating it (e.g. Defaults !use_pty) is an inference. The related \"exec_background\" option only stops sudo from passing terminal input; it does not disable the pseudo-terminal.",
+     "cited": [
+      "sudo_UPGRADE.md::c0000",
+      "sudo_UPGRADE.md::c0001"
+     ],
+     "cost": 0.01578284
+    },
+    {
+     "id": "r065",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "On-demand \u2014 `systemd-logind` loads these files on-demand, so they can be updated (ideally atomically) whenever the boot loader configuration changes.",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0019"
+     ],
+     "cost": 0.00018732
+    },
+    {
+     "id": "r066",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It should synthesize drop-in snippets and symlinks for all boot entries, at boot or whenever they change. The drop-ins go in /run/boot-loader-entries/loader/entries/*.conf, and the referenced files, including kernels and initrds, go somewhere else below /run/boot-loader-entries/.",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0019",
+      "systemd_ENVIRONMENT.md::c0018"
+     ],
+     "cost": 0.01041944
+    },
+    {
+     "id": "r068",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which directive for configuring temporary file systems appears in a systemd settings checklist. The chunks cover environment variables (e.g., the TMP designator in $SYSTEMD_DISSECT_FSTYPE_<DESIGNATOR>), but they include no such checklist.",
+     "cited": [],
+     "cost": 0.01100748
+    },
+    {
+     "id": "r069",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say. None of the chunks mention a directive for protecting kernel tunables; they only cover environment variables such as $SYSTEMD_LOOP_DIRECT_IO, $SYSTEMD_ALLOW_USERSPACE_VERITY, $KERNEL_INSTALL_BYPASS, $SYSTEMD_JOURNAL_COMPACT, $SYSTEMD_ACTIVATION_SCOPE and $SYSTEMD_SUPPORT_*.",
+     "cited": [],
+     "cost": 0.01058184
+    },
+    {
+     "id": "r070",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which directive preserves runtime directories; none of the chunks contain a systemd settings checklist.",
+     "cited": [],
+     "cost": 0.00957652
+    },
+    {
+     "id": "r071",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say. The chunks list which systemd settings work for transient units (e.g., DirectoryMode= for path units), but none mention RuntimeDirectoryMode= or its default mode.",
+     "cited": [],
+     "cost": 0.0099568
+    },
+    {
+     "id": "r072",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The kernel's `devpts` file system erroneously considers UIDs as signed integers.",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0012"
+     ],
+     "cost": 0.00016608
+    },
+    {
+     "id": "r073",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which service synthesizes user database records for UIDs assigned to running containers from this range. It only gives general advice that container managers should provide an NSS module so their allocated UIDs appear in the user database.",
+     "cited": [],
+     "cost": 0.01067964
+    },
+    {
+     "id": "r075",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The caller must be a registered RCU read-side thread, and for the QSBR flavor the caller must be online.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.00018996
+    },
+    {
+     "id": "r076",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "It must only be called from registered RCU read-side threads.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.00017532
+    },
+    {
+     "id": "r077",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "struct urcu_gp_poll_state",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.00018072
+    },
+    {
+     "id": "r078",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "One \u2014 a single global default call_rcu() helper thread.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0009"
+     ],
+     "cost": 0.00019368
+    },
+    {
+     "id": "r079",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "-1 (unknown)",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00014772
+    },
+    {
+     "id": "r080",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "RefuseManualStop=yes",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00010465
+    },
+    {
+     "id": "r081",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "/usr/libexec/initscripts/legacy-actions/",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00014568
+    },
+    {
+     "id": "r083",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Switching from ext3 back to ext2 made the small freezes go away (the issue also improved with kernel 2.6.36's reworking of the filesystem flush locking mechanism).",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.00023952
+    },
+    {
+     "id": "r084",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Kernel 2.6.36",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.0077635199999999994
+    },
+    {
+     "id": "r085",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "1-2 seconds",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.00014976
+    },
+    {
+     "id": "r086",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not list any specific smartcard models supported by cryptsetup. It only contains the heading of FAQ question 2.14 about using external key storage such as a TPM or smartcard, without its answer.",
+     "cited": [],
+     "cost": 0.009806879999999999
+    },
+    {
+     "id": "r087",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "GC_find_limit",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.0001392
+    },
+    {
+     "id": "r088",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "\"handle SIGSEGV SIGBUS nostop noprint\"",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.00010813
+    },
+    {
+     "id": "r089",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "ignore SIGSEGV SIGBUS",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.0001314
+    },
+    {
+     "id": "r091",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "It is stored in a global data structure (a globally visible place), where it is cleared only by A's finalizer.",
+     "cited": [
+      "gc_finalization.md::c0011",
+      "gc_finalization.md::c0009"
+     ],
+     "cost": 0.00019512
+    },
+    {
+     "id": "r092",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "A's finalizer clears the pointer to B.",
+     "cited": [
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00017808
+    },
+    {
+     "id": "r093",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "It does not really solve the problem of cycles; if there is an accidental pointer forming a cycle between finalizable objects, neither becomes unreachable and the leak remains, though it is hidden from easy diagnosis.",
+     "cited": [
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00014124
+    },
+    {
+     "id": "r094",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not name a diagnostic tool for this. It only says that with unordered finalization, a cycle between A and B still causes a leak, and that the leak is hidden from easy diagnosis.",
+     "cited": [
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00810528
+    },
+    {
+     "id": "r095",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "To amortize the cost of scanning the roots.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.00014364
+    },
+    {
+     "id": "r096",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Non-incremental mode.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.00015528
+    },
+    {
+     "id": "r097",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "It usually refuses to split large heap blocks once the garbage collection threshold is reached.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.0001656
+    },
+    {
+     "id": "r099",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Counting leak detectors simply verify that all allocated objects are eventually deallocated.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00016548
+    },
+    {
+     "id": "r100",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "When an object was leaked.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00015972
+    },
+    {
+     "id": "r101",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "Because those objects are part of \"permanent\" data structures; the collector does not require all objects to be deallocated at process exit, which can be a potentially useless activity that often triggers large amounts of paging.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00021012
+    },
+    {
+     "id": "r102",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "GC_FIND_LEAK",
+     "cited": [
+      "gc_leak.md::c0010"
+     ],
+     "cost": 0.00012097
+    },
+    {
+     "id": "r103",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "gcdescr.md",
+     "cited": [
+      "gc_overview.md::c0019",
+      "gc_overview.md::c0008"
+     ],
+     "cost": 0.00016212
+    },
+    {
+     "id": "r104",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "tree.md",
+     "cited": [
+      "gc_overview.md::c0019"
+     ],
+     "cost": 0.0001686
+    },
+    {
+     "id": "r105",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The Download page on GitHub.",
+     "cited": [
+      "gc_overview.md::c0019"
+     ],
+     "cost": 0.00016368
+    },
+    {
+     "id": "r107",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "`-DGC_THREADS -DPARALLEL_MARK -DTHREAD_LOCAL_ALLOC`",
+     "cited": [
+      "gc_scale.md::c0013"
+     ],
+     "cost": 0.000162
+    },
+    {
+     "id": "r108",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "It switches to a spin-then-queue based locking implementation (replacing the default spin-then-sleep lock).",
+     "cited": [
+      "gc_scale.md::c0006"
+     ],
+     "cost": 0.00019068
+    },
+    {
+     "id": "r109",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Time-critical code.",
+     "cited": [
+      "gc_scale.md::c0013"
+     ],
+     "cost": 0.00016224
+    },
+    {
+     "id": "r110",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "12.3 seconds",
+     "cited": [
+      "gc_scale.md::c0014"
+     ],
+     "cost": 0.00015528
+    },
+    {
+     "id": "r111",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The `src_simple()` function is designed to be used on an entire sound file all at once, not on contiguous segments.",
+     "cited": [
+      "libsamplerate_faq.md::c0009",
+      "libsamplerate_faq.md::c0008"
+     ],
+     "cost": 0.00020124
+    },
+    {
+     "id": "r112",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Use the src_process() API or the callback-based API.",
+     "cited": [
+      "libsamplerate_faq.md::c0009"
+     ],
+     "cost": 0.00018552
+    },
+    {
+     "id": "r113",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "You will get bad results.",
+     "cited": [
+      "libsamplerate_faq.md::c0009"
+     ],
+     "cost": 0.00017244
+    },
+    {
+     "id": "r115",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`limine-snapper-cleanup.lock`",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.008622999999999999
+    },
+    {
+     "id": "r116",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`SNAPSHOT_WRITABLE`",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.00857433
+    },
+    {
+     "id": "r117",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "By merging two redundant terminal-launching functions into one.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.00803684
+    },
+    {
+     "id": "r118",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not say which configuration file sets SNAPSHOT_WRITABLE. It only records that the option was added in version 1.11.0 to make created snapshots writable. The only config path mentioned, /tmp/limine-snapper-sync.conf, is described as a temporary file with restricted access, not as the place to set options.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026",
+      "limine-snapper-sync_CHANGELOG.md::c0029"
+     ],
+     "cost": 0.01299473
+    },
+    {
+     "id": "r119",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Global options must come before the first menu entry.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00013428
+    },
+    {
+     "id": "r120",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "They become part of an entry and are ignored there.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00016248
+    },
+    {
+     "id": "r121",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "A given protocol",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00016764
+    },
+    {
+     "id": "r123",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "/EFI/BOOT",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.00020664
+    },
+    {
+     "id": "r124",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CONFIG.md, the Limine configuration file document.",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.00893529
+    },
+    {
+     "id": "r125",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The `U` key (\"UEFI Shell\").",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.00015289
+    },
+    {
+     "id": "r126",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not give the default value. It describes the `timeout` option: accepted values, the 9999-second cap, `no` to disable automatic boot, and `0` for instant boot. It does not say what the timeout is when the option is left unset.",
+     "cited": [
+      "limine_CONFIG.md::c0006",
+      "limine_CONFIG.md::c0007"
+     ],
+     "cost": 0.010506680000000001
+    },
+    {
+     "id": "r127",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "openvpn_decrypt_aead()",
+     "cited": [
+      "openvpn_Changes.md::c0015"
+     ],
+     "cost": 0.00015972
+    },
+    {
+     "id": "r128",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say what OpenVPN's auth_token code does with the server secret key after loading it. It only notes that using the same --auth-gen-token-secret file lets clients reconnect to another server or after a restart.",
+     "cited": [],
+     "cost": 0.00985908
+    },
+    {
+     "id": "r129",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Symlinks and hardlinks: port-share no longer writes its journal file through either kind of link.",
+     "cited": [
+      "openvpn_Changes.md::c0015"
+     ],
+     "cost": 0.0099864
+    },
+    {
+     "id": "r131",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "CR_RESPONSE",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00017064
+    },
+    {
+     "id": "r132",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "0",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00018336
+    },
+    {
+     "id": "r133",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "client-specific \"iroute\" directives",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00018444
+    },
+    {
+     "id": "r134",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not name a variable for IPv6 addresses or subnets. It only defines ADDR, which is an IPv4 address/subnet (e.g. 1.2.3.4 or 1.2.3.0/255.255.255.0).",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.009897560000000001
+    },
+    {
+     "id": "r135",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Potentially until May 2029 (RHEL 8 Maintenance Support ends 31 May 2029). The version in question is PCRE2 10.32.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008",
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.01057984
+    },
+    {
+     "id": "r136",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "CVE-2019-20454",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008"
+     ],
+     "cost": 0.00019968
+    },
+    {
+     "id": "r137",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The mitigation for CVE-2019-20454 used in RHEL 8 was backported from the fix in PCRE2 10.34.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008"
+     ],
+     "cost": 0.00932056
+    },
+    {
+     "id": "r139",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "\"/usr/local/bin/sudo must be owned by uid 0 and have the setuid bit set\". The fix is to run, as root: chown root /usr/local/bin/sudo; chmod 4755 /usr/local/bin/sudo",
+     "cited": [
+      "sudo_TROUBLESHOOTING.md::c0002",
+      "sudo_TROUBLESHOOTING.md::c0003"
+     ],
+     "cost": 0.009076359999999999
+    },
+    {
+     "id": "r140",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not name a Docker CLI flag. It only says that if sudo runs in a container with the \"no new privileges\" flag set, you may need to change the container configuration to disable the flag, and should check the container documentation to see whether that is possible.",
+     "cited": [
+      "sudo_TROUBLESHOOTING.md::c0001",
+      "sudo_TROUBLESHOOTING.md::c0002"
+     ],
+     "cost": 0.009668880000000001
+    },
+    {
+     "id": "r141",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "sudo.conf",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.000165
+    },
+    {
+     "id": "r142",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "Path askpass /usr/X11R6/bin/ssh-askpass",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.00017988
+    },
+    {
+     "id": "r143",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The updated LDAP schema in Sudo 1.7.5 supports the sudoNotBefore, sudoNotAfter, and sudoOrder attributes.",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.00018948
+    },
+    {
+     "id": "r145",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "SYSTEMD_REPART_OVERRIDE_FSTYPE_ROOT=ext4",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0062"
+     ],
+     "cost": 0.00846736
+    },
+    {
+     "id": "r146",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "iptables",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0062"
+     ],
+     "cost": 0.0001956
+    },
+    {
+     "id": "r147",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not name any environment variable for configuring interface MTU in systemd-networkd. The only networkd-related variable shown is $SYSTEMD_FIREWALL_BACKEND, which selects the firewall backend, not the MTU. The 'systemd-networkd:' section header is cut off before any entries.",
+     "cited": [],
+     "cost": 0.011499079999999998
+    },
+    {
+     "id": "r148",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which directive sets the exit status for SuccessAction. The chunks cover OpenVPN management commands and systemd environment variables, not unit options like SuccessAction.",
+     "cited": [],
+     "cost": 0.008078599999999998
+    },
+    {
+     "id": "r149",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which systemd unit directive sets the job running timeout. It only covers environment variables such as $SYSTEMD_BUS_TIMEOUT, $SYSTEMD_NETLINK_DEFAULT_TIMEOUT and $SYSTEMD_UDEV_EXTRA_TIMEOUT_SEC.",
+     "cited": [],
+     "cost": 0.010668839999999999
+    },
+    {
+     "id": "r150",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not answer this. It only lists environment variables, such as `$SYSTEMD_DEFAULT_MOUNT_RATE_LIMIT_BURST`, which controls the rate limit for parsing `/proc/self/mountinfo`. It does not include the systemd unit options list or any start-limit burst directive.",
+     "cited": [],
+     "cost": 0.01102228
+    },
+    {
+     "id": "r152",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "devpts",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00016224
+    },
+    {
+     "id": "r153",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "setfsuid()",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00016056
+    },
+    {
+     "id": "r154",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "It doesn't mean the ranges are truly unused; it means they have no well-established pre-defined purposes between Linux, generic low-level distributions and systemd \u2014 other packages may still allocate from them.",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00019056
+    },
+    {
+     "id": "r155",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not specify an error code. It only says that `setfsuid()` has trouble with UIDs outside the signed 32-bit range (2147483648 and above).",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00913108
+    },
+    {
+     "id": "r156",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "From registered RCU read-side threads; for the QSBR flavor, the caller should also be online.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0007"
+     ],
+     "cost": 0.00817712
+    },
+    {
+     "id": "r157",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "pthread_t",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0007"
+     ],
+     "cost": 0.00017724
+    },
+    {
+     "id": "r159",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "Submit suggestions by filing an issue stating how to improve the instructions; as of audit-4.0, use audit-rules.service with systemctl to load rules.",
+     "cited": [
+      "audit_README.md::c0005",
+      "audit_README.md::c0006"
+     ],
+     "cost": 0.0002004
+    },
+    {
+     "id": "r160",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "head -c 1052672 <device> > header_backup.dmp (256 MK bits corresponds to a 1,052,672-byte header)",
+     "cited": [
+      "cryptsetup_FAQ.md::c0161",
+      "cryptsetup_FAQ.md::c0162"
+     ],
+     "cost": 0.009259080000000001
+    },
+    {
+     "id": "r161",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The build flag is -DPRINT_BLACK_LIST, which reports values that almost look like heap pointers. The context does not say which function is recommended for allocating pointer-free objects to fix false pointers: the list of remedies is cut off. GC_malloc_atomic is mentioned only as something that can be misused, not as a recommended fix.",
+     "cited": [
+      "gc_debugging.md::c0014",
+      "gc_debugging.md::c0018"
+     ],
+     "cost": 0.01344524
+    },
+    {
+     "id": "r162",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The function is `GC_register_disappearing_link`, which explicitly nils a pointer before finalization ordering is determined. The context does not say how weak pointers are implemented for resources that must be deallocated at exit, so that part cannot be answered.",
+     "cited": [
+      "gc_finalization.md::c0013"
+     ],
+     "cost": 0.00930728
+    },
+    {
+     "id": "r163",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "`GC_allochblk` respects black-listing when assigning a block; `GC_add_to_black_list_normal` is used when the near-miss source did not require interior pointer recognition.",
+     "cited": [
+      "gc_gcdescr.md::c0044",
+      "gc_gcdescr.md::c0043"
+     ],
+     "cost": 0.00019608
+    },
+    {
+     "id": "r164",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Additional information about its call stack (the call chain at allocation) is saved in the object. Error reports show it in very non-symbolic form. For example, on Solaris the report gives the arguments to GC_debug_malloc, the program counter inside main, the arguments to main, and the program counter inside main's caller (the C startup code).",
+     "cited": [
+      "gc_leak.md::c0005",
+      "gc_leak.md::c0007",
+      "gc_leak.md::c0006"
+     ],
+     "cost": 0.01043308
+    },
+    {
+     "id": "r165",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "It can be used as a leak detector for C or C++ programs, though that is not its primary goal.",
+     "cited": [
+      "gc_overview.md::c0002"
+     ],
+     "cost": 0.0001458
+    },
+    {
+     "id": "r166",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "A dual-processor Pentium III/500 machine running Linux 2.2.12.",
+     "cited": [
+      "gc_scale.md::c0011",
+      "gc_scale.md::c0012"
+     ],
+     "cost": 0.00020124
+    },
+    {
+     "id": "r167",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "libsamplerate uses the pkg-config method to register itself with the host system. Before saving audio to a 16-bit WAV file, its output should be normalized.",
+     "cited": [
+      "libsamplerate_faq.md::c0004",
+      "libsamplerate_faq.md::c0003"
+     ],
+     "cost": 0.00023628
+    },
+    {
+     "id": "r168",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Version 1.8.0 was released on 2025-02-23, and version 1.6.0 was released on 2025-01-17.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0036",
+      "limine-snapper-sync_CHANGELOG.md::c0037"
+     ],
+     "cost": 0.009533439999999999
+    },
+    {
+     "id": "r169",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Setting timeout to lowercase \"no\" disables automatic boot. With automatic boot disabled, the menu is shown regardless of quiet mode being set to yes.",
+     "cited": [
+      "limine_CONFIG.md::c0006",
+      "limine_CONFIG.md::c0007"
+     ],
+     "cost": 0.0118756
+    },
+    {
+     "id": "r170",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L2_workhorse",
+     "answer": "PCR 8 receives each module/initrd's path string in order, while PCR 9 receives each module/initrd's full file bytes as loaded; the TCG event description is `module_path: <module_path>` for modules/initrds.",
+     "cited": [
+      "limine_USAGE.md::c0006",
+      "limine_USAGE.md::c0011",
+      "limine_USAGE.md::c0008"
+     ],
+     "cost": 0.00045708
+    },
+    {
+     "id": "r171",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L2_workhorse",
+     "answer": "The minimum supported OpenSSL version is 1.0.2, and compression behavior is controlled by `--allow-compression`.",
+     "cited": [
+      "openvpn_Changes.md::c0111",
+      "openvpn_Changes.md::c0088"
+     ],
+     "cost": 0.00024036
+    },
+    {
+     "id": "r172",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "LOG output is controlled by the \"log\" command. The \">CLIENT:\" notifications are enabled by starting OpenVPN with the --management-client-auth option.",
+     "cited": [
+      "openvpn_management-notes.md::c0066",
+      "openvpn_management-notes.md::c0065"
+     ],
+     "cost": 0.008956800000000001
+    }
+   ]
+  },
+  "mid": {
+   "n": 151,
+   "accuracy": 0.8278,
+   "answer_accuracy_answerable": 0.8462,
+   "abstention_accuracy_unanswerable": 0.7143,
+   "false_abstain_rate_answerable": 0.0615,
+   "citation_precision": 0.8585,
+   "faithfulness_citation_level": 0.9244,
+   "cost_total_usd": 0.39527,
+   "cost_per_query_usd": 0.002618,
+   "p95_latency_s": 7.71,
+   "median_latency_s": 2.42,
+   "accuracy_ci95": [
+    0.7597,
+    0.8797
+   ],
+   "cost_per_correct_usd": 0.00316,
+   "per_item": [
+    {
+     "id": "r001",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The millisecond is used to separate events within the same second.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00219936
+    },
+    {
+     "id": "r002",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "serial number",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00211584
+    },
+    {
+     "id": "r003",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "key=value format",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00154048
+    },
+    {
+     "id": "r004",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00178408
+    },
+    {
+     "id": "r005",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "MK iterations",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.00254388
+    },
+    {
+     "id": "r006",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Under \"Digests\"",
+     "cited": [
+      "c0075"
+     ],
+     "cost": 0.00234204
+    },
+    {
+     "id": "r007",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "blkid",
+     "cited": [
+      "c0075"
+     ],
+     "cost": 0.00176146
+    },
+    {
+     "id": "r009",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "GC_gc_no is incremented just before the call to GC_finish_collection.",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.00246906
+    },
+    {
+     "id": "r010",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "hb_last_reclaimed",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.00253692
+    },
+    {
+     "id": "r011",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "GC_is_marked",
+     "cited": [
+      "gc_debugging.md::c0025",
+      "gc_debugging.md::c0026"
+     ],
+     "cost": 0.00239482
+    },
+    {
+     "id": "r012",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00304848
+    },
+    {
+     "id": "r013",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Dybvig, Bruggeman, and Eby proposed the Guardians mechanism.",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.001827
+    },
+    {
+     "id": "r014",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "They may be accessed, and thus should be preserved.",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.0021228
+    },
+    {
+     "id": "r015",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It is presumed to be accessible by the finalizer, and thus should not be finalized.",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.0017197
+    },
+    {
+     "id": "r017",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "-DLARGE_CONFIG",
+     "cited": [
+      "gc_gcdescr.md::c0025",
+      "gc_gcdescr.md::c0026"
+     ],
+     "cost": 0.00232812
+    },
+    {
+     "id": "r018",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The least significant bits specify an offset within the HBLKSIZE-sized page.",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.00223068
+    },
+    {
+     "id": "r019",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "To facilitate black-listing.",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.0018589
+    },
+    {
+     "id": "r020",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "4 KB (4096 bytes) on 32-bit machines, 8 KB (8192 bytes) on 64-bit machines",
+     "cited": [
+      "gc_debugging.md::c0012"
+     ],
+     "cost": 0.00279328
+    },
+    {
+     "id": "r021",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "GC_set_find_leak(1)",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.0020097
+    },
+    {
+     "id": "r022",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "FIND_LEAK",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.00240642
+    },
+    {
+     "id": "r023",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CHECK_LEAKS()",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.00217732
+    },
+    {
+     "id": "r025",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "prefetch strategy",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00213498
+    },
+    {
+     "id": "r026",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The sweep phase",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00233508
+    },
+    {
+     "id": "r027",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "pp. 245-256",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.00254214
+    },
+    {
+     "id": "r028",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00316854
+    },
+    {
+     "id": "r029",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The garbage collector stops all other threads when it needs to see a consistent memory state.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00192096
+    },
+    {
+     "id": "r030",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "thread creation and termination events",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00215586
+    },
+    {
+     "id": "r031",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Only one thread can allocate or collect at one point.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00166228
+    },
+    {
+     "id": "r033",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "SRC_SINC_* converters",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.00235596
+    },
+    {
+     "id": "r034",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "All frequencies above 0.5 times the minimum of the source and destination sample rate.",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.0024273
+    },
+    {
+     "id": "r035",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Transient artifacts",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.0019894
+    },
+    {
+     "id": "r036",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00207292
+    },
+    {
+     "id": "r037",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "limine-snapper-info",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.00235248
+    },
+    {
+     "id": "r038",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "bootctl execution",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.0026709
+    },
+    {
+     "id": "r039",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "limine-snapper-watcher.service",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.00215644
+    },
+    {
+     "id": "r041",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "code page 437",
+     "cited": [
+      "limine_CONFIG.md::c0021"
+     ],
+     "cost": 0.0027144
+    },
+    {
+     "id": "r042",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "16 bytes",
+     "cited": [
+      "limine_CONFIG.md::c0021"
+     ],
+     "cost": 0.00255432
+    },
+    {
+     "id": "r043",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The default font is used in place of term_font.",
+     "cited": [
+      "limine_CONFIG.md::c0021",
+      "limine_CONFIG.md::c0022"
+     ],
+     "cost": 0.00301194
+    },
+    {
+     "id": "r044",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "No default file path specified; Limine uses a built-in font if term_font is not set.",
+     "cited": [],
+     "cost": 0.00337386
+    },
+    {
+     "id": "r045",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "limine-uefi-cd.bin and limine-bios-cd.bin",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.0030189
+    },
+    {
+     "id": "r046",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "EFI/BOOT",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.0010585
+    },
+    {
+     "id": "r047",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "BOOTX64.EFI",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.0026796
+    },
+    {
+     "id": "r049",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "OpenSSL or mbed TLS",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.00253344
+    },
+    {
+     "id": "r050",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "the crypto library's error description",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.00260826
+    },
+    {
+     "id": "r051",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "all addresses (IPv6 and IPv4) of a `--remote` entry",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.00238264
+    },
+    {
+     "id": "r052",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "dhcp-option DNS6",
+     "cited": [
+      "openvpn_Changes.md::c0123"
+     ],
+     "cost": 0.00398634
+    },
+    {
+     "id": "r053",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "FORMAT = 1",
+     "cited": [
+      "c0081",
+      "c0083",
+      "c0084"
+     ],
+     "cost": 0.00268482
+    },
+    {
+     "id": "r054",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The <password_base64> and/or the <response_base64> fields can be empty strings.",
+     "cited": [
+      "openvpn_management-notes.md::c0083"
+     ],
+     "cost": 0.00262566
+    },
+    {
+     "id": "r055",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Double quotes and backslashes must be escaped.",
+     "cited": [
+      "openvpn_management-notes.md::c0014",
+      "openvpn_management-notes.md::c0078",
+      "openvpn_management-notes.md::c0083"
+     ],
+     "cost": 0.00266568
+    },
+    {
+     "id": "r057",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "April 2028",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.00288666
+    },
+    {
+     "id": "r058",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "RHEL 8",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.00281706
+    },
+    {
+     "id": "r059",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00243774
+    },
+    {
+     "id": "r061",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/var/run/sudo/ts/0",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.002697
+    },
+    {
+     "id": "r062",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "user-ID",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.0025404
+    },
+    {
+     "id": "r063",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "a new pseudo-terminal",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.00284548
+    },
+    {
+     "id": "r064",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "use_pty",
+     "cited": [
+      "sudo_UPGRADE.md::c0000",
+      "sudo_UPGRADE.md::c0001"
+     ],
+     "cost": 0.00280024
+    },
+    {
+     "id": "r065",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`systemd-logind` loads these files on-demand (when the directory `/run/boot-loader-entries/` exists).",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0018",
+      "systemd_ENVIRONMENT.md::c0019"
+     ],
+     "cost": 0.00291276
+    },
+    {
+     "id": "r066",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A foreign boot loader installer script should synthesize drop-in snippets and symlinks for all boot entries at boot or whenever they change.",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0019"
+     ],
+     "cost": 0.00268308
+    },
+    {
+     "id": "r068",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00222024
+    },
+    {
+     "id": "r069",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00314418
+    },
+    {
+     "id": "r070",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00274224
+    },
+    {
+     "id": "r071",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00284142
+    },
+    {
+     "id": "r072",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "devpts",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0012",
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00232986
+    },
+    {
+     "id": "r073",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00699828
+    },
+    {
+     "id": "r075",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "For the QSBR flavor, the caller must be online.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.00256128
+    },
+    {
+     "id": "r076",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "start_poll_synchronize_rcu must only be called from registered RCU read-side threads. For the QSBR flavor, the caller must be online.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.00275268
+    },
+    {
+     "id": "r077",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "struct urcu_gp_poll_state",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002",
+      "userspace-rcu_rcu-api.md::c0001"
+     ],
+     "cost": 0.00184034
+    },
+    {
+     "id": "r078",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "One single global default call_rcu() helper thread.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0009"
+     ],
+     "cost": 0.00270222
+    },
+    {
+     "id": "r079",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "-1",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00238728
+    },
+    {
+     "id": "r080",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "RefuseManualStop=yes",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.0022794
+    },
+    {
+     "id": "r081",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/usr/libexec/initscripts/legacy-actions/",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00198186
+    },
+    {
+     "id": "r083",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Switching from ext3 to ext2 eliminated the small freezes.",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.00288318
+    },
+    {
+     "id": "r084",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Kernel 2.6.36",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.00248298
+    },
+    {
+     "id": "r085",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "1-2 seconds",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.00188326
+    },
+    {
+     "id": "r086",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.0036453
+    },
+    {
+     "id": "r087",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "GC_find_limit",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.0018183
+    },
+    {
+     "id": "r088",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "handle SIGSEGV SIGBUS nostop noprint",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.00206538
+    },
+    {
+     "id": "r089",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "ignore SIGSEGV SIGBUS",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.00176668
+    },
+    {
+     "id": "r091",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A pointer to B is stored in a global data structure (or globally visible place), to be cleared by A's finalizer.",
+     "cited": [
+      "gc_finalization.md::c0009",
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00255954
+    },
+    {
+     "id": "r092",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A's finalizer",
+     "cited": [
+      "gc_finalization.md::c0009",
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00259086
+    },
+    {
+     "id": "r093",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The problem of cycles",
+     "cited": [
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.0017226
+    },
+    {
+     "id": "r094",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00238206
+    },
+    {
+     "id": "r095",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "To amortize the cost of scanning the roots.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.00199752
+    },
+    {
+     "id": "r096",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "non-incremental mode",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.00211062
+    },
+    {
+     "id": "r097",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The large block allocator usually refuses to split large heap blocks once the garbage collection threshold is reached.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.00239598
+    },
+    {
+     "id": "r099",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Counting leak detectors verify that all allocated objects are eventually deallocated.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00224112
+    },
+    {
+     "id": "r100",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "When an object was leaked.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00199404
+    },
+    {
+     "id": "r101",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Because those objects are part of \"permanent\" data structures, so their lack of deallocation does not indicate a leak.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.00144884
+    },
+    {
+     "id": "r102",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "GC_FIND_LEAK",
+     "cited": [
+      "gc_leak.md::c0010"
+     ],
+     "cost": 0.00192328
+    },
+    {
+     "id": "r103",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "gcdescr.md",
+     "cited": [
+      "gc_overview.md::c0019",
+      "gc_overview.md::c0008"
+     ],
+     "cost": 0.00262044
+    },
+    {
+     "id": "r104",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "tree.md",
+     "cited": [
+      "gc_overview.md::c0019"
+     ],
+     "cost": 0.00261348
+    },
+    {
+     "id": "r105",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "https://github.com/bdwgc/bdwgc/wiki/Download",
+     "cited": [
+      "gc_overview.md::c0019"
+     ],
+     "cost": 0.00201898
+    },
+    {
+     "id": "r107",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "-DGC_THREADS -DPARALLEL_MARK -DTHREAD_LOCAL_ALLOC",
+     "cited": [
+      "gc_scale.md::c0013"
+     ],
+     "cost": 0.00215934
+    },
+    {
+     "id": "r108",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "spin-then-queue based locking",
+     "cited": [
+      "gc_scale.md::c0006",
+      "gc_scale.md::c0013"
+     ],
+     "cost": 0.00238032
+    },
+    {
+     "id": "r109",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "time-critical code",
+     "cited": [
+      "gc_scale.md::c0013"
+     ],
+     "cost": 0.0019633
+    },
+    {
+     "id": "r110",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "12.3 seconds",
+     "cited": [
+      "gc_scale.md::c0014"
+     ],
+     "cost": 0.00190762
+    },
+    {
+     "id": "r111",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "src_simple()",
+     "cited": [
+      "libsamplerate_faq.md::c0009",
+      "libsamplerate_faq.md::c0008"
+     ],
+     "cost": 0.00264132
+    },
+    {
+     "id": "r112",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The src_process() API or the callback based API.",
+     "cited": [
+      "libsamplerate_faq.md::c0009"
+     ],
+     "cost": 0.00282054
+    },
+    {
+     "id": "r113",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Bad results, as src_simple() is designed for a whole sound file at once, not successive blocks of a stream.",
+     "cited": [
+      "libsamplerate_faq.md::c0009",
+      "libsamplerate_faq.md::c0008"
+     ],
+     "cost": 0.00265176
+    },
+    {
+     "id": "r115",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "limine-snapper-cleanup.lock",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.00259608
+    },
+    {
+     "id": "r116",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "SNAPSHOT_WRITABLE",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.00261
+    },
+    {
+     "id": "r117",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It was simplified by merging two redundant terminal-launching functions into one.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.00241512
+    },
+    {
+     "id": "r118",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00399388
+    },
+    {
+     "id": "r119",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Global options must come before the first menu entry; any that come after are part of an entry and ignored.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00194184
+    },
+    {
+     "id": "r120",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Global options that appear after the first menu entry become part of an entry and are ignored.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00241686
+    },
+    {
+     "id": "r121",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "They are specific to a given protocol.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.00226548
+    },
+    {
+     "id": "r123",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/EFI/BOOT",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.00271614
+    },
+    {
+     "id": "r124",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CONFIG.md",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.00250908
+    },
+    {
+     "id": "r125",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "U key",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.00184672
+    },
+    {
+     "id": "r126",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00259956
+    },
+    {
+     "id": "r127",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "openvpn_decrypt_aead()",
+     "cited": [
+      "openvpn_Changes.md::c0015"
+     ],
+     "cost": 0.00174928
+    },
+    {
+     "id": "r128",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00272832
+    },
+    {
+     "id": "r129",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "symlinks or hardlinks",
+     "cited": [
+      "openvpn_Changes.md::c0015"
+     ],
+     "cost": 0.00261522
+    },
+    {
+     "id": "r131",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CR_RESPONSE",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00228462
+    },
+    {
+     "id": "r132",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "0",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.00254214
+    },
+    {
+     "id": "r133",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "client-specific \"iroute\" directives",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.0023374
+    },
+    {
+     "id": "r134",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00269236
+    },
+    {
+     "id": "r135",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "May 2029",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008"
+     ],
+     "cost": 0.00256302
+    },
+    {
+     "id": "r136",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CVE-2019-20454",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008"
+     ],
+     "cost": 0.00281358
+    },
+    {
+     "id": "r137",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "10.34",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008"
+     ],
+     "cost": 0.00259782
+    },
+    {
+     "id": "r139",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/usr/local/bin/sudo must be owned by uid 0 and have the setuid bit set",
+     "cited": [
+      "sudo_TROUBLESHOOTING.md::c0003"
+     ],
+     "cost": 0.0024534
+    },
+    {
+     "id": "r140",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00223242
+    },
+    {
+     "id": "r141",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "sudo.conf file",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.0023838
+    },
+    {
+     "id": "r142",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Path askpass /usr/X11R6/bin/ssh-askpass",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.00254736
+    },
+    {
+     "id": "r143",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "sudoNotBefore, sudoNotAfter, and sudoOrder",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.00258564
+    },
+    {
+     "id": "r145",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "SYSTEMD_REPART_OVERRIDE_FSTYPE_ROOT=ext4",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0062"
+     ],
+     "cost": 0.00266046
+    },
+    {
+     "id": "r146",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "iptables",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0062"
+     ],
+     "cost": 0.0030537
+    },
+    {
+     "id": "r147",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00284316
+    },
+    {
+     "id": "r148",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00323292
+    },
+    {
+     "id": "r149",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00394632
+    },
+    {
+     "id": "r150",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00345216
+    },
+    {
+     "id": "r152",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "devpts",
+     "cited": [
+      "c0012",
+      "c0033"
+     ],
+     "cost": 0.00240294
+    },
+    {
+     "id": "r153",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "setfsuid()",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.00244122
+    },
+    {
+     "id": "r154",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It means the ranges have no well-established pre-defined purposes between Linux, generic low-level distributions and systemd, though other packages might still allocate from them.",
+     "cited": [
+      "c0033"
+     ],
+     "cost": 0.00276486
+    },
+    {
+     "id": "r155",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00261348
+    },
+    {
+     "id": "r156",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "get_call_rcu_data should be called from registered RCU read-side threads. For the QSBR flavor, the caller should be online.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0007"
+     ],
+     "cost": 0.00251082
+    },
+    {
+     "id": "r157",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "pthread_t",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0007"
+     ],
+     "cost": 0.00244644
+    },
+    {
+     "id": "r159",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "File an issue stating how to improve instructions; audit-rules.service",
+     "cited": [
+      "audit_README.md::c0005",
+      "audit_README.md::c0006"
+     ],
+     "cost": 0.00281706
+    },
+    {
+     "id": "r160",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "head -c 1052672 <device> > header_backup.dmp",
+     "cited": [
+      "c0161",
+      "c0162"
+     ],
+     "cost": 0.00279444
+    },
+    {
+     "id": "r161",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00685212
+    },
+    {
+     "id": "r162",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00680514
+    },
+    {
+     "id": "r163",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `GC_allochblk` routine respects black-listing when assigning a block; `GC_add_to_black_list_normal` is used when a near miss source does not require interior pointer recognition.",
+     "cited": [
+      "gc_gcdescr.md::c0043",
+      "gc_gcdescr.md::c0044"
+     ],
+     "cost": 0.00251778
+    },
+    {
+     "id": "r164",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Information about the allocation call stack is saved, including call chain/program counter and argument details for how GC_MALLOC was called.",
+     "cited": [
+      "gc_leak.md::c0005",
+      "gc_leak.md::c0006",
+      "gc_leak.md::c0007"
+     ],
+     "cost": 0.00337212
+    },
+    {
+     "id": "r165",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It may be used as a leak detector for C or C++ programs, though that is not its primary goal.",
+     "cited": [
+      "gc_overview.md::c0002"
+     ],
+     "cost": 0.00242556
+    },
+    {
+     "id": "r166",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "dual processor Pentium III/500 machine",
+     "cited": [
+      "gc_scale.md::c0011",
+      "gc_scale.md::c0012"
+     ],
+     "cost": 0.00288492
+    },
+    {
+     "id": "r167",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "libsamplerate uses the pkg-config method to register with the host system. Its output should be normalized before saving to a 16 bit WAV file.",
+     "cited": [
+      "libsamplerate_faq.md::c0004",
+      "libsamplerate_faq.md::c0003"
+     ],
+     "cost": 0.00313548
+    },
+    {
+     "id": "r168",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "1.8.0 was released on 2025-02-23 and 1.6.0 was released on 2025-01-17.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0036",
+      "limine-snapper-sync_CHANGELOG.md::c0037"
+     ],
+     "cost": 0.00248182
+    },
+    {
+     "id": "r169",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The menu is shown regardless. Since `timeout` set to lowercase `no` disables automatic boot, quiet mode's rule that the menu is shown where automatic boot is disabled applies.",
+     "cited": [
+      "c0007",
+      "c0006"
+     ],
+     "cost": 0.0038715
+    },
+    {
+     "id": "r170",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "",
+     "cited": [],
+     "cost": 0.00752028
+    },
+    {
+     "id": "r171",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Minimum supported OpenSSL version is 1.0.2; the option that controls compression behavior is --allow-compression.",
+     "cited": [
+      "openvpn_Changes.md::c0111",
+      "openvpn_Changes.md::c0088"
+     ],
+     "cost": 0.00462144
+    },
+    {
+     "id": "r172",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The \"log\" command controls LOG message output. The --management-client-auth directive enables the \">CLIENT:\" notification.",
+     "cited": [
+      "c0065",
+      "c0066"
+     ],
+     "cost": 0.0026187
+    }
+   ]
+  },
+  "oracle": {
+   "n": 151,
+   "accuracy": 0.8146,
+   "answer_accuracy_answerable": 0.8308,
+   "abstention_accuracy_unanswerable": 0.7143,
+   "false_abstain_rate_answerable": 0.0692,
+   "citation_precision": 0.8788,
+   "faithfulness_citation_level": 0.9587,
+   "cost_total_usd": 1.30251,
+   "cost_per_query_usd": 0.008626,
+   "p95_latency_s": 3.19,
+   "median_latency_s": 1.88,
+   "accuracy_ci95": [
+    0.7451,
+    0.8685
+   ],
+   "cost_per_correct_usd": 0.01059,
+   "per_item": [
+    {
+     "id": "r001",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The millisecond time separates events that occur within the same second. (The serial number then separates events within the same millisecond.)",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.00646
+    },
+    {
+     "id": "r002",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The serial number in the msg=audit(...) timestamp field distinguishes events within the same millisecond.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.0063
+    },
+    {
+     "id": "r003",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "After the timestamp, the fields are in key=value format. Which fields appear depends on the record type.",
+     "cited": [
+      "audit_README.md::c0018"
+     ],
+     "cost": 0.006204
+    },
+    {
+     "id": "r004",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not say. It describes the serial number in the msg=audit field as a way to separate events within the same millisecond, but gives no maximum number of digits.",
+     "cited": [
+      "audit_README.md::c0018",
+      "audit_README.md::c0017"
+     ],
+     "cost": 0.007212
+    },
+    {
+     "id": "r005",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "In LUKS1 it is called \"MK iterations\". In LUKS2 the equivalent is \"Iterations\" under \"Digests\".",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.007896
+    },
+    {
+     "id": "r006",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "In LUKS2, the volume key iteration count appears as \"Iterations\" under the \"Digests\" section.",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.007492
+    },
+    {
+     "id": "r007",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "blkid",
+     "cited": [
+      "cryptsetup_FAQ.md::c0075"
+     ],
+     "cost": 0.006516
+    },
+    {
+     "id": "r009",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`GC_gc_no` is incremented just before the call to `GC_finish_collection`.",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.007748
+    },
+    {
+     "id": "r010",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `hb_last_reclaimed` field.",
+     "cited": [
+      "gc_debugging.md::c0025"
+     ],
+     "cost": 0.007704
+    },
+    {
+     "id": "r011",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "GC_is_marked(p). It expects the object's real address (the debug header if one exists), so GC_is_marked(GC_base(p)) may be more appropriate.",
+     "cited": [
+      "gc_debugging.md::c0025",
+      "gc_debugging.md::c0026"
+     ],
+     "cost": 0.00998
+    },
+    {
+     "id": "r012",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not say which header declares the GC_gc_no counter. It is mentioned in the debugging notes, but that passage is cut off before naming a header. gc.h is mentioned only for GC_MALLOC, not for GC_gc_no.",
+     "cited": [
+      "gc_debugging.md::c0024"
+     ],
+     "cost": 0.010076
+    },
+    {
+     "id": "r013",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Dybvig, Bruggeman, and Eby",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.0059
+    },
+    {
+     "id": "r014",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "It assumes that objects reachable via pointer chains may be accessed, and therefore they should be preserved (not collected).",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.007016
+    },
+    {
+     "id": "r015",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It is presumed to be accessible by that finalizer, so it should not be finalized (yet).",
+     "cited": [
+      "gc_finalization.md::c0012"
+     ],
+     "cost": 0.006556
+    },
+    {
+     "id": "r017",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "-DLARGE_CONFIG",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.006884
+    },
+    {
+     "id": "r018",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "They give an offset within the HBLKSIZE-sized page. The most significant bits identify which page in the address space it is.",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.007448
+    },
+    {
+     "id": "r019",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "To facilitate black-listing: including regions the heap is likely to expand into lets the collector notice false pointers into those areas, so they can be black-listed before the heap grows there.",
+     "cited": [
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.007828
+    },
+    {
+     "id": "r020",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The context does not give a single default number of bytes. It says HBLKSIZE is normally 4 KB on 32-bit machines and 8 KB on 64-bit ones, and is typically the page size divided by a small power of two. It does not tie a specific default to builds without -DLARGE_CONFIG.",
+     "cited": [
+      "gc_debugging.md::c0012",
+      "gc_gcdescr.md::c0025"
+     ],
+     "cost": 0.011204
+    },
+    {
+     "id": "r021",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`GC_set_find_leak(1)`, called at program startup. This is an alternative to building the collector with the `FIND_LEAK` macro defined.",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.006468
+    },
+    {
+     "id": "r022",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `FIND_LEAK` macro (e.g. building with `-DFIND_LEAK`).",
+     "cited": [
+      "gc_leak.md::c0002",
+      "gc_leak.md::c0005"
+     ],
+     "cost": 0.007992
+    },
+    {
+     "id": "r023",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`CHECK_LEAKS()` can be called at appropriate points instead of `GC_gcollect` to check for leaks.",
+     "cited": [
+      "gc_leak.md::c0002"
+     ],
+     "cost": 0.008428
+    },
+    {
+     "id": "r025",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A prefetch strategy, which the collector uses on some platforms. The paper also explains why the sweep phase of a mark-sweep collector should not really be a separate phase.",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.008052
+    },
+    {
+     "id": "r026",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The sweep phase",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.007472
+    },
+    {
+     "id": "r027",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Pages 245-256 (Proceedings of the Fifth ACM SIGPLAN International Conference on Functional Programming, 2000, Montreal, Canada)",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.009196
+    },
+    {
+     "id": "r028",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not say which Scheme implementation was benchmarked. It only gives the paper's publication details (ICFP 2000, Montreal, pp. 245-256) and notes that it discusses the collector's debugging facilities for finding causes of memory retention.",
+     "cited": [
+      "gc_overview.md::c0014"
+     ],
+     "cost": 0.010496
+    },
+    {
+     "id": "r029",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "When the collector is built thread-safe (e.g., with -DGC_THREADS), it stops all other threads whenever it needs to see a consistent memory state (for example, to examine their register contents). On Linux, Solaris, Irix and similar systems it does this by sending signals to individual threads and having them wait in the signal handler.",
+     "cited": [
+      "gc_scale.md::c0001",
+      "gc_scale.md::c0000",
+      "gc_gcdescr.md::c0045"
+     ],
+     "cost": 0.0079
+    },
+    {
+     "id": "r030",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Thread creation and thread termination events.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00664
+    },
+    {
+     "id": "r031",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Only one thread can be allocating or collecting at any one time.",
+     "cited": [
+      "gc_scale.md::c0001"
+     ],
+     "cost": 0.00698
+    },
+    {
+     "id": "r033",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The SRC_SINC_* converters",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.006916
+    },
+    {
+     "id": "r034",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "All frequencies above 0.5 times the minimum of the source and destination sample rates (called fshmin). This applies whether upsampling or downsampling. Because full attenuation is needed at that point, the filter starts rolling off somewhat below it.",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.008432
+    },
+    {
+     "id": "r035",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Transient artifacts: the filter itself can introduce transient artifacts that make the output different from the input.",
+     "cited": [
+      "libsamplerate_faq.md::c0007"
+     ],
+     "cost": 0.00758
+    },
+    {
+     "id": "r036",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say how many filter taps the SRC_SINC_FASTEST converter uses. It only notes that the SRC_SINC_* converters apply a filter that rolls off below 0.5 times the lower of the two sample rates.",
+     "cited": [],
+     "cost": 0.008436
+    },
+    {
+     "id": "r037",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`limine-snapper-info`",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.007736
+    },
+    {
+     "id": "r038",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`bootctl` execution was skipped on non-EFI systems.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.007944
+    },
+    {
+     "id": "r039",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "limine-snapper-watcher.service",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0031"
+     ],
+     "cost": 0.007884
+    },
+    {
+     "id": "r041",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Code page 437, comprising 256 consecutive glyph bitmaps.",
+     "cited": [
+      "limine_CONFIG.md::c0021"
+     ],
+     "cost": 0.008268
+    },
+    {
+     "id": "r042",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "16 bytes per whole glyph (1 byte per row, 8x16 default glyph size)",
+     "cited": [
+      "limine_CONFIG.md::c0021",
+      "limine_CONFIG.md::c0022"
+     ],
+     "cost": 0.007936
+    },
+    {
+     "id": "r043",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A width other than 8 is refused, and the default font is used in place of `term_font`.",
+     "cited": [
+      "limine_CONFIG.md::c0021",
+      "limine_CONFIG.md::c0022"
+     ],
+     "cost": 0.008432
+    },
+    {
+     "id": "r044",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not give a default file path for term_font. It only says that term_font replaces the default (built-in Limine) font when set, and that the default font is used if the font is refused or fails to load.",
+     "cited": [
+      "limine_CONFIG.md::c0021",
+      "limine_CONFIG.md::c0022"
+     ],
+     "cost": 0.0101
+    },
+    {
+     "id": "r045",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`limine-uefi-cd.bin` and `limine-bios-cd.bin` can reside anywhere in the ISO root. `limine-bios.sys` and `limine.conf` must be in the root, `limine`, `boot`, or `boot/limine` directory.",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.009592
+    },
+    {
+     "id": "r046",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "An `EFI/BOOT` directory inside the ISO root (`<ISO root directory>/EFI/BOOT`), into which the relevant Limine EFI executables (e.g. `BOOTX64.EFI`) are copied.",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.009448
+    },
+    {
+     "id": "r047",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`BOOTX64.EFI`. It is copied into `<ISO root directory>/EFI/BOOT` when creating a hybrid ISO.",
+     "cited": [
+      "limine_USAGE.md::c0013"
+     ],
+     "cost": 0.008908
+    },
+    {
+     "id": "r049",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "OpenSSL or mbed TLS. CRL handling moved from OpenVPN into whichever of these crypto libraries is in use.",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.008576
+    },
+    {
+     "id": "r050",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "OpenVPN logs the crypto library's (OpenSSL or mbed TLS) error description.",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.008232
+    },
+    {
+     "id": "r051",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "OpenVPN tries all addresses (both IPv6 and IPv4) of a `--remote` entry, not just the first address.",
+     "cited": [
+      "openvpn_Changes.md::c0122"
+     ],
+     "cost": 0.008616
+    },
+    {
+     "id": "r052",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The DHCP sub-option `DNS6` (alongside the existing `DNS` sub-option), pushed to clients to provide DNS resolvers available over IPv6, i.e. `dhcp-option DNS6 <address>`.",
+     "cited": [
+      "openvpn_Changes.md::c0123"
+     ],
+     "cost": 0.011736
+    },
+    {
+     "id": "r053",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "FORMAT = 1: when flag is 2 or 3, the password and response are concatenated as plain text with no separator.",
+     "cited": [
+      "openvpn_management-notes.md::c0083",
+      "openvpn_management-notes.md::c0084",
+      "openvpn_management-notes.md::c0081"
+     ],
+     "cost": 0.008044
+    },
+    {
+     "id": "r054",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The <password_base64> and/or the <response_base64> fields can be empty strings.",
+     "cited": [
+      "openvpn_management-notes.md::c0083"
+     ],
+     "cost": 0.009184
+    },
+    {
+     "id": "r055",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Special characters such as double quotes and backslashes must be escaped (the escaping rules are the same as for the config file).",
+     "cited": [
+      "openvpn_management-notes.md::c0078",
+      "openvpn_management-notes.md::c0083",
+      "openvpn_management-notes.md::c0014"
+     ],
+     "cost": 0.00842
+    },
+    {
+     "id": "r057",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "April 2028",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.009216
+    },
+    {
+     "id": "r058",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "PCRE2 10.32 shipped in RHEL 8 (Red Hat Enterprise Linux 8). Maintenance Support ends 31 May 2029, and paid Extended Life Cycle support ends 31 May 2033.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.010396
+    },
+    {
+     "id": "r059",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say. It lists PCRE2 10.32 only as shipping in RHEL 8, and it does not mention Debian 10 \"Buster\" or when its security maintenance ends.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.010288
+    },
+    {
+     "id": "r061",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/var/run/sudo/ts/0 (the time stamp path is now based on the user-ID rather than the user name)",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.008252
+    },
+    {
+     "id": "r062",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The user-ID (e.g., /var/run/sudo/ts/root becomes /var/run/sudo/ts/0)",
+     "cited": [
+      "sudo_UPGRADE.md::c0000"
+     ],
+     "cost": 0.008052
+    },
+    {
+     "id": "r063",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Starting with 1.9.14, sudo runs commands in a new pseudo-terminal by default. This stops a malicious program run via sudo from reaching the user's terminal device after the command finishes. Separately, and not tied to 1.9.14, sudo also runs commands with a new, minimal set of environment variables by default.",
+     "cited": [
+      "sudo_UPGRADE.md::c0000",
+      "sudo_TROUBLESHOOTING.md::c0011"
+     ],
+     "cost": 0.012556
+    },
+    {
+     "id": "r064",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The context points to the \"use_pty\" sudoers option as the setting that governs this behavior, but it does not state the exact directive for turning it off. Negating it (e.g. Defaults !use_pty) is an inference. The related \"exec_background\" option only stops sudo from passing terminal input; it does not disable the pseudo-terminal.",
+     "cited": [
+      "sudo_UPGRADE.md::c0000",
+      "sudo_UPGRADE.md::c0001"
+     ],
+     "cost": 0.015464
+    },
+    {
+     "id": "r065",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "On demand: systemd-logind loads these files only when it needs them, so they can be updated (ideally atomically) whenever the boot loader configuration changes. The directory is used only if it exists, in which case entries are loaded from it instead of the ESP or the Extended Boot Loader partition.",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0018",
+      "systemd_ENVIRONMENT.md::c0019"
+     ],
+     "cost": 0.010036
+    },
+    {
+     "id": "r066",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It should synthesize drop-in snippets and symlinks for all boot entries, at boot or whenever they change. The drop-ins go in /run/boot-loader-entries/loader/entries/*.conf, and the referenced files, including kernels and initrds, go somewhere else below /run/boot-loader-entries/.",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0019",
+      "systemd_ENVIRONMENT.md::c0018"
+     ],
+     "cost": 0.010284
+    },
+    {
+     "id": "r068",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which directive for configuring temporary file systems appears in a systemd settings checklist. The chunks cover environment variables (e.g., the TMP designator in $SYSTEMD_DISSECT_FSTYPE_<DESIGNATOR>), but they include no such checklist.",
+     "cited": [],
+     "cost": 0.010812
+    },
+    {
+     "id": "r069",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say. None of the chunks mention a directive for protecting kernel tunables; they only cover environment variables such as $SYSTEMD_LOOP_DIRECT_IO, $SYSTEMD_ALLOW_USERSPACE_VERITY, $KERNEL_INSTALL_BYPASS, $SYSTEMD_JOURNAL_COMPACT, $SYSTEMD_ACTIVATION_SCOPE and $SYSTEMD_SUPPORT_*.",
+     "cited": [],
+     "cost": 0.010416
+    },
+    {
+     "id": "r070",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which directive preserves runtime directories; none of the chunks contain a systemd settings checklist.",
+     "cited": [],
+     "cost": 0.009412
+    },
+    {
+     "id": "r071",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say. The chunks list which systemd settings work for transient units (e.g., DirectoryMode= for path units), but none mention RuntimeDirectoryMode= or its default mode.",
+     "cited": [],
+     "cost": 0.009784
+    },
+    {
+     "id": "r072",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The kernel's `devpts` file system, which wrongly treats UIDs as signed integers and so cannot handle values above 2^31.",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0012",
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.008304
+    },
+    {
+     "id": "r073",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which service synthesizes user database records for UIDs assigned to running containers from this range. It only gives general advice that container managers should provide an NSS module so their allocated UIDs appear in the user database.",
+     "cited": [],
+     "cost": 0.010356
+    },
+    {
+     "id": "r075",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The caller must be online. More generally, start_poll_synchronize_rcu must only be called from registered RCU read-side threads.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.008456
+    },
+    {
+     "id": "r076",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It must only be called from registered RCU read-side threads; for the QSBR flavor, the calling thread must also be online.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002"
+     ],
+     "cost": 0.008728
+    },
+    {
+     "id": "r077",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A `struct urcu_gp_poll_state` handle, which is obtained from `start_poll_synchronize_rcu()`.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0002",
+      "userspace-rcu_rcu-api.md::c0001"
+     ],
+     "cost": 0.009112
+    },
+    {
+     "id": "r078",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "One: a program that only calls call_rcu() gets a single global default call_rcu() helper thread.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0009"
+     ],
+     "cost": 0.009456
+    },
+    {
+     "id": "r079",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "-1, meaning the login uid is unknown, because dbus loses the information about who sent the signal.",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00734
+    },
+    {
+     "id": "r080",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "RefuseManualStop=yes",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.006132
+    },
+    {
+     "id": "r081",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "/usr/libexec/initscripts/legacy-actions/",
+     "cited": [
+      "audit_README.md::c0013"
+     ],
+     "cost": 0.00612
+    },
+    {
+     "id": "r083",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Switching back from ext3 to ext2 made the small (1-2 sec) freezes go away.",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.00828
+    },
+    {
+     "id": "r084",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Kernel 2.6.36",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.007584
+    },
+    {
+     "id": "r085",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "About 1-2 seconds each.",
+     "cited": [
+      "cryptsetup_FAQ.md::c0058"
+     ],
+     "cost": 0.006984
+    },
+    {
+     "id": "r086",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not list any specific smartcard models supported by cryptsetup. It only contains the heading of FAQ question 2.14 about using external key storage such as a TPM or smartcard, without its answer.",
+     "cited": [],
+     "cost": 0.009588
+    },
+    {
+     "id": "r087",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "In `GC_find_limit`. Faults are also probably normal when incremental collection is enabled, because the collector installs its own handlers for them.",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.00616
+    },
+    {
+     "id": "r088",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "handle SIGSEGV SIGBUS nostop noprint",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.006372
+    },
+    {
+     "id": "r089",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "\"ignore SIGSEGV SIGBUS\"",
+     "cited": [
+      "gc_debugging.md::c0001"
+     ],
+     "cost": 0.006216
+    },
+    {
+     "id": "r091",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "In some globally visible place (a global data structure), where it is cleared only by A's finalizer.",
+     "cited": [
+      "gc_finalization.md::c0009",
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.007896
+    },
+    {
+     "id": "r092",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A's finalizer (A's finalization procedure) is responsible for clearing the globally stored pointer to B.",
+     "cited": [
+      "gc_finalization.md::c0009",
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.007952
+    },
+    {
+     "id": "r093",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The problem of cycles: with an accidental cycle (e.g. a pointer from B back to A), neither object becomes unreachable, so the leak still occurs, just as with topologically ordered finalization, but it is hidden from easy diagnosis.",
+     "cited": [
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00684
+    },
+    {
+     "id": "r094",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not name a diagnostic tool for this. It only says that with unordered finalization, a cycle between A and B still causes a leak, and that the leak is hidden from easy diagnosis.",
+     "cited": [
+      "gc_finalization.md::c0011"
+     ],
+     "cost": 0.00798
+    },
+    {
+     "id": "r095",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "To amortize the cost of scanning the roots. With a large root set but little live heap, each collection is expensive relative to the heap. Expanding the heap means collections happen less often, spreading that root-scanning cost over more allocation.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.007408
+    },
+    {
+     "id": "r096",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Non-incremental mode. The large block allocator usually refuses to split large heap blocks once the collection threshold is reached, so collection often happens well before the heap fills up.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.008244
+    },
+    {
+     "id": "r097",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Split large heap blocks. Once the GC threshold is reached, it usually refuses to split them, which often triggers collection well before the heap fills up. This reduces fragmentation and working set size at the expense of GC time.",
+     "cited": [
+      "gc_gcdescr.md::c0012"
+     ],
+     "cost": 0.008144
+    },
+    {
+     "id": "r099",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Counting leak detectors simply verify that all allocated objects are eventually deallocated.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.007044
+    },
+    {
+     "id": "r100",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It can give somewhat more precise information about when an object was leaked.",
+     "cited": [
+      "gc_leak.md::c0001"
+     ],
+     "cost": 0.007252
+    },
+    {
+     "id": "r101",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Because those objects are still part of \"permanent\" data structures and so remain reachable. The detector only reports objects that have become inaccessible without being freed. As a result, it does not need every object to be deallocated at process exit, which is a potentially useless step that often causes heavy paging.",
+     "cited": [
+      "gc_leak.md::c0001",
+      "gc_leak.md::c0000"
+     ],
+     "cost": 0.007368
+    },
+    {
+     "id": "r102",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "GC_FIND_LEAK. In the simplified Linux setup it is set together with LD_PRELOAD=_foo_/lib/libgc.so, which loads the collector library. GC_PRINT_STATS and GC_LOOP_ON_ABORT are optional.",
+     "cited": [
+      "gc_leak.md::c0010"
+     ],
+     "cost": 0.010524
+    },
+    {
+     "id": "r103",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "gcdescr.md",
+     "cited": [
+      "gc_overview.md::c0019",
+      "gc_overview.md::c0008"
+     ],
+     "cost": 0.006544
+    },
+    {
+     "id": "r104",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "tree.md",
+     "cited": [
+      "gc_overview.md::c0019"
+     ],
+     "cost": 0.007484
+    },
+    {
+     "id": "r105",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The Download page on GitHub (https://github.com/bdwgc/bdwgc/wiki/Download)",
+     "cited": [
+      "gc_overview.md::c0019"
+     ],
+     "cost": 0.0078
+    },
+    {
+     "id": "r107",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "-DGC_THREADS -DPARALLEL_MARK -DTHREAD_LOCAL_ALLOC",
+     "cited": [
+      "gc_scale.md::c0013"
+     ],
+     "cost": 0.007368
+    },
+    {
+     "id": "r108",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "It replaces the default spin-then-sleep lock with a spin-then-queue lock, which is tuned for less frequent lock acquisition. It first repeatedly tries to acquire the lock with `pthread_mutex_try_lock`, busy-waiting between attempts, and after a fixed number of attempts falls back to `pthread_mutex_lock`. This makes the standard allocation primitives slightly slower, but usually improves performance when thread-local allocation is used heavily.",
+     "cited": [
+      "gc_scale.md::c0006",
+      "gc_scale.md::c0013",
+      "gc_scale.md::c0014"
+     ],
+     "cost": 0.010312
+    },
+    {
+     "id": "r109",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Time-critical code. With `-DTHREAD_LOCAL_ALLOC`, the standard allocation primitives perform slightly worse because the collector switches to a locking strategy tuned for less frequent lock acquisition.",
+     "cited": [
+      "gc_scale.md::c0013",
+      "gc_scale.md::c0006"
+     ],
+     "cost": 0.008644
+    },
+    {
+     "id": "r110",
+     "kind": "unanswerable_unvalidated",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "12.3 seconds (elapsed)",
+     "cited": [
+      "gc_scale.md::c0014"
+     ],
+     "cost": 0.006896
+    },
+    {
+     "id": "r111",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "src_simple()",
+     "cited": [
+      "libsamplerate_faq.md::c0009",
+      "libsamplerate_faq.md::c0008"
+     ],
+     "cost": 0.007912
+    },
+    {
+     "id": "r112",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Use the src_process() API or the callback-based API. src_simple() is meant for converting a whole sound file in one go, not successive blocks of the same stream.",
+     "cited": [
+      "libsamplerate_faq.md::c0009"
+     ],
+     "cost": 0.008436
+    },
+    {
+     "id": "r113",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "You will get bad results, because src_simple() keeps no state between calls and is meant to convert a whole sound file in one go, not contiguous segments of a stream. With high-quality settings it can even sound worse than SRC_LINEAR. The fix is to use the src_process() API or the callback-based API instead.",
+     "cited": [
+      "libsamplerate_faq.md::c0009",
+      "libsamplerate_faq.md::c0008"
+     ],
+     "cost": 0.009124
+    },
+    {
+     "id": "r115",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`limine-snapper-cleanup.lock`",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.00844
+    },
+    {
+     "id": "r116",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`SNAPSHOT_WRITABLE`",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.008408
+    },
+    {
+     "id": "r117",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "By merging two redundant terminal-launching functions into one.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026"
+     ],
+     "cost": 0.007856
+    },
+    {
+     "id": "r118",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not say which configuration file sets SNAPSHOT_WRITABLE. It only records that the option was added in version 1.11.0 to make created snapshots writable. The only config path mentioned, /tmp/limine-snapper-sync.conf, is described as a temporary file with restricted access, not as the place to set options.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0026",
+      "limine-snapper-sync_CHANGELOG.md::c0029"
+     ],
+     "cost": 0.012832
+    },
+    {
+     "id": "r119",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Global options must come before the first menu entry. Any that come after it become part of an entry, where they are ignored.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.006212
+    },
+    {
+     "id": "r120",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Global options that come after the first menu entry are treated as part of that entry, and are ignored there. To take effect, global options must come before the first menu entry.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.007444
+    },
+    {
+     "id": "r121",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "They are specific to a given protocol.",
+     "cited": [
+      "limine_CONFIG.md::c0005"
+     ],
+     "cost": 0.006516
+    },
+    {
+     "id": "r123",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `/EFI/BOOT` directory of the FAT formatted EFI system partition.",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.0085
+    },
+    {
+     "id": "r124",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CONFIG.md, the Limine configuration file document.",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.008768
+    },
+    {
+     "id": "r125",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The `U` key (\"UEFI Shell\"). It appears only when a UEFI Shell executable is in the root directory of the volume Limine was loaded from.",
+     "cited": [
+      "limine_USAGE.md::c0000"
+     ],
+     "cost": 0.007844
+    },
+    {
+     "id": "r126",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not give the default value. It describes the `timeout` option: accepted values, the 9999-second cap, `no` to disable automatic boot, and `0` for instant boot. It does not say what the timeout is when the option is left unset.",
+     "cited": [
+      "limine_CONFIG.md::c0006",
+      "limine_CONFIG.md::c0007"
+     ],
+     "cost": 0.010316
+    },
+    {
+     "id": "r127",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "openvpn_decrypt_aead()",
+     "cited": [
+      "openvpn_Changes.md::c0015"
+     ],
+     "cost": 0.006548
+    },
+    {
+     "id": "r128",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say what OpenVPN's auth_token code does with the server secret key after loading it. It only notes that using the same --auth-gen-token-secret file lets clients reconnect to another server or after a restart.",
+     "cited": [],
+     "cost": 0.009672
+    },
+    {
+     "id": "r129",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Symlinks and hardlinks: port-share no longer writes its journal file through either kind of link.",
+     "cited": [
+      "openvpn_Changes.md::c0015"
+     ],
+     "cost": 0.009804
+    },
+    {
+     "id": "r131",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "CR_RESPONSE. Mechanisms that need multiple rounds or more complex answers should implement a different response type than CR_RESPONSE.",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.007704
+    },
+    {
+     "id": "r132",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "0 (Secondary is denoted by 0; Primary is 1)",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.008596
+    },
+    {
+     "id": "r133",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Secondary addresses/subnets are associated with client-specific \"iroute\" directives.",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.008248
+    },
+    {
+     "id": "r134",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not name a variable for IPv6 addresses or subnets. It only defines ADDR, which is an IPv4 address/subnet (e.g. 1.2.3.4 or 1.2.3.0/255.255.255.0).",
+     "cited": [
+      "openvpn_management-notes.md::c0071"
+     ],
+     "cost": 0.009716
+    },
+    {
+     "id": "r135",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Potentially until May 2029 (RHEL 8 Maintenance Support ends 31 May 2029). The version in question is PCRE2 10.32.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008",
+      "pcre2_SUPPORT-LIFECYCLE.md::c0007"
+     ],
+     "cost": 0.01042
+    },
+    {
+     "id": "r136",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The backported mitigation for CVE-2019-20454, taken from the fix in PCRE2 10.34.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008"
+     ],
+     "cost": 0.009176
+    },
+    {
+     "id": "r137",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The mitigation for CVE-2019-20454 used in RHEL 8 was backported from the fix in PCRE2 10.34.",
+     "cited": [
+      "pcre2_SUPPORT-LIFECYCLE.md::c0008"
+     ],
+     "cost": 0.009136
+    },
+    {
+     "id": "r139",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "\"/usr/local/bin/sudo must be owned by uid 0 and have the setuid bit set\". The fix is to run, as root: chown root /usr/local/bin/sudo; chmod 4755 /usr/local/bin/sudo",
+     "cited": [
+      "sudo_TROUBLESHOOTING.md::c0002",
+      "sudo_TROUBLESHOOTING.md::c0003"
+     ],
+     "cost": 0.008908
+    },
+    {
+     "id": "r140",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not name a Docker CLI flag. It only says that if sudo runs in a container with the \"no new privileges\" flag set, you may need to change the container configuration to disable the flag, and should check the container documentation to see whether that is possible.",
+     "cited": [
+      "sudo_TROUBLESHOOTING.md::c0001",
+      "sudo_TROUBLESHOOTING.md::c0002"
+     ],
+     "cost": 0.009492
+    },
+    {
+     "id": "r141",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "It was moved to the sudo.conf file (/etc/sudo.conf), e.g. \"Path askpass /usr/X11R6/bin/ssh-askpass\".",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.008592
+    },
+    {
+     "id": "r142",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Path askpass /usr/X11R6/bin/ssh-askpass",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.008052
+    },
+    {
+     "id": "r143",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The updated LDAP schema in Sudo 1.7.5 supports the sudoNotBefore, sudoNotAfter, and sudoOrder attributes.",
+     "cited": [
+      "sudo_UPGRADE.md::c0031"
+     ],
+     "cost": 0.008756
+    },
+    {
+     "id": "r145",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "SYSTEMD_REPART_OVERRIDE_FSTYPE_ROOT=ext4",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0062"
+     ],
+     "cost": 0.008296
+    },
+    {
+     "id": "r146",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "iptables. If $SYSTEMD_FIREWALL_BACKEND is not set, nftables is tried first, and iptables is used if nftables is not available.",
+     "cited": [
+      "systemd_ENVIRONMENT.md::c0062"
+     ],
+     "cost": 0.00996
+    },
+    {
+     "id": "r147",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not name any environment variable for configuring interface MTU in systemd-networkd. The only networkd-related variable shown is $SYSTEMD_FIREWALL_BACKEND, which selects the firewall backend, not the MTU. The 'systemd-networkd:' section header is cut off before any entries.",
+     "cited": [],
+     "cost": 0.011312
+    },
+    {
+     "id": "r148",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which directive sets the exit status for SuccessAction. The chunks cover OpenVPN management commands and systemd environment variables, not unit options like SuccessAction.",
+     "cited": [],
+     "cost": 0.00794
+    },
+    {
+     "id": "r149",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not say which systemd unit directive sets the job running timeout. It only covers environment variables such as $SYSTEMD_BUS_TIMEOUT, $SYSTEMD_NETLINK_DEFAULT_TIMEOUT and $SYSTEMD_UDEV_EXTRA_TIMEOUT_SEC.",
+     "cited": [],
+     "cost": 0.010476
+    },
+    {
+     "id": "r150",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The provided context does not answer this. It only lists environment variables, such as `$SYSTEMD_DEFAULT_MOUNT_RATE_LIMIT_BURST`, which controls the rate limit for parsing `/proc/self/mountinfo`. It does not include the systemd unit options list or any start-limit burst directive.",
+     "cited": [],
+     "cost": 0.01084
+    },
+    {
+     "id": "r152",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "devpts",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033",
+      "systemd_UIDS-GIDS.md::c0012"
+     ],
+     "cost": 0.007556
+    },
+    {
+     "id": "r153",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`setfsuid()`",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.007236
+    },
+    {
+     "id": "r154",
+     "kind": "single",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "It does not mean the range is really unused; it only means the range has no well-established, pre-defined purpose between Linux, generic low-level distributions and systemd. Other packages may still allocate from it.",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.008888
+    },
+    {
+     "id": "r155",
+     "kind": "unanswerable_unvalidated",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "The context does not specify an error code. It only says that `setfsuid()` has trouble with UIDs outside the signed 32-bit range (2147483648 and above).",
+     "cited": [
+      "systemd_UIDS-GIDS.md::c0033"
+     ],
+     "cost": 0.008944
+    },
+    {
+     "id": "r156",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "From registered RCU read-side threads; for the QSBR flavor, the caller should also be online.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0007"
+     ],
+     "cost": 0.007988
+    },
+    {
+     "id": "r157",
+     "kind": "single",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "pthread_t: it returns the pthread identifier of the helper thread linked to a call_rcu_data.",
+     "cited": [
+      "userspace-rcu_rcu-api.md::c0007"
+     ],
+     "cost": 0.008068
+    },
+    {
+     "id": "r159",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Suggestions to improve the cross compiling documentation should be submitted by filing an issue that states how to improve the instructions. As of audit-4.0, rules are loaded using audit-rules.service with systemctl.",
+     "cited": [
+      "audit_README.md::c0005",
+      "audit_README.md::c0006"
+     ],
+     "cost": 0.008488
+    },
+    {
+     "id": "r160",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "head -c 1052672 <device> > header_backup.dmp (256 MK bits corresponds to a 1,052,672-byte header)",
+     "cited": [
+      "cryptsetup_FAQ.md::c0161",
+      "cryptsetup_FAQ.md::c0162"
+     ],
+     "cost": 0.009036
+    },
+    {
+     "id": "r161",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The build flag is -DPRINT_BLACK_LIST, which reports values that almost look like heap pointers. The context does not say which function is recommended for allocating pointer-free objects to fix false pointers: the list of remedies is cut off. GC_malloc_atomic is mentioned only as something that can be misused, not as a recommended fix.",
+     "cited": [
+      "gc_debugging.md::c0014",
+      "gc_debugging.md::c0018"
+     ],
+     "cost": 0.013136
+    },
+    {
+     "id": "r162",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The function is `GC_register_disappearing_link`, which explicitly nils a pointer before finalization ordering is determined. The context does not say how weak pointers are implemented for resources that must be deallocated at exit, so that part cannot be answered.",
+     "cited": [
+      "gc_finalization.md::c0013"
+     ],
+     "cost": 0.009044
+    },
+    {
+     "id": "r163",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "`GC_allochblk` respects black-listing when assigning a block to a particular object kind and size. When a near miss comes from a source that does not require interior pointer recognition, the page is black-listed with `GC_add_to_black_list_normal`.",
+     "cited": [
+      "gc_gcdescr.md::c0044",
+      "gc_gcdescr.md::c0043"
+     ],
+     "cost": 0.009244
+    },
+    {
+     "id": "r164",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "Additional information about its call stack (the call chain at allocation) is saved in the object. Error reports show it in very non-symbolic form. For example, on Solaris the report gives the arguments to GC_debug_malloc, the program counter inside main, the arguments to main, and the program counter inside main's caller (the C startup code).",
+     "cited": [
+      "gc_leak.md::c0005",
+      "gc_leak.md::c0007",
+      "gc_leak.md::c0006"
+     ],
+     "cost": 0.010132
+    },
+    {
+     "id": "r165",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "BDWGC can also be used as a leak detector for C or C++ programs, although that is not its primary goal.",
+     "cited": [
+      "gc_overview.md::c0002"
+     ],
+     "cost": 0.00754
+    },
+    {
+     "id": "r166",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "A dual-processor Pentium III/500 machine running Linux 2.2.12, using an old GC released in 2000.",
+     "cited": [
+      "gc_scale.md::c0011",
+      "gc_scale.md::c0012"
+     ],
+     "cost": 0.007288
+    },
+    {
+     "id": "r167",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "libsamplerate registers itself with the host system using pkg-config. Its output should be normalized before saving to a 16 bit WAV file, because output peaks can exceed the input range (-1.0, 1.0).",
+     "cited": [
+      "libsamplerate_faq.md::c0004",
+      "libsamplerate_faq.md::c0003"
+     ],
+     "cost": 0.009804
+    },
+    {
+     "id": "r168",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Version 1.8.0 was released on 2025-02-23, and version 1.6.0 was released on 2025-01-17.",
+     "cited": [
+      "limine-snapper-sync_CHANGELOG.md::c0036",
+      "limine-snapper-sync_CHANGELOG.md::c0037"
+     ],
+     "cost": 0.009328
+    },
+    {
+     "id": "r169",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Setting timeout to lowercase \"no\" disables automatic boot. With automatic boot disabled, the menu is shown regardless of quiet mode being set to yes.",
+     "cited": [
+      "limine_CONFIG.md::c0006",
+      "limine_CONFIG.md::c0007"
+     ],
+     "cost": 0.011644
+    },
+    {
+     "id": "r170",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "The preceding register, PCR 8, records each module/initrd's path string, in config order. Any trailing `#<hash>` suffix is stripped and the `$` prefix is kept. PCR 9 records the full file bytes of each module/initrd as loaded, also in config order. In both cases the event description is `module_path: <module_path>`.",
+     "cited": [
+      "limine_USAGE.md::c0006",
+      "limine_USAGE.md::c0011",
+      "limine_USAGE.md::c0008"
+     ],
+     "cost": 0.015832
+    },
+    {
+     "id": "r171",
+     "kind": "multi",
+     "correct": 1,
+     "tier": "L3_oracle",
+     "answer": "Per the changelog, OpenSSL 1.0.1 support was dropped, making 1.0.2 the minimum. This may be outdated for newer releases. The compression behavior is controlled by `--allow-compression`. In 2.6 it defaults to `no` unless a compression option is set explicitly. In 2.7, `yes` is an alias for `asym`, meaning received data is decompressed but sent data is never compressed. The context does not explicitly call this option 'new'.",
+     "cited": [
+      "openvpn_Changes.md::c0111",
+      "openvpn_Changes.md::c0088",
+      "openvpn_Changes.md::c0066"
+     ],
+     "cost": 0.015988
+    },
+    {
+     "id": "r172",
+     "kind": "multi",
+     "correct": 0,
+     "tier": "L3_oracle",
+     "answer": "LOG output is controlled by the \"log\" command. The \">CLIENT:\" notifications are enabled by starting OpenVPN with the --management-client-auth option.",
+     "cited": [
+      "openvpn_management-notes.md::c0066",
+      "openvpn_management-notes.md::c0065"
+     ],
+     "cost": 0.008748
+    }
+   ]
+  }
+ },
+ "paired": {
+  "workhorse_vs_tiered": {
+   "only_first_right": 1,
+   "only_second_right": 0,
+   "mcnemar_p": 1.0,
+   "diff_ci95": [
+    0.0,
+    0.0199
+   ]
+  },
+  "workhorse_vs_mid": {
+   "only_first_right": 5,
+   "only_second_right": 3,
+   "mcnemar_p": 0.7266,
+   "diff_ci95": [
+    -0.0199,
+    0.053
+   ]
+  },
+  "workhorse_vs_oracle": {
+   "only_first_right": 5,
+   "only_second_right": 1,
+   "mcnemar_p": 0.2188,
+   "diff_ci95": [
+    0.0,
+    0.0596
+   ]
+  },
+  "tiered_vs_mid": {
+   "only_first_right": 5,
+   "only_second_right": 4,
+   "mcnemar_p": 1.0,
+   "diff_ci95": [
+    -0.0331,
+    0.0464
+   ]
+  },
+  "tiered_vs_oracle": {
+   "only_first_right": 4,
+   "only_second_right": 1,
+   "mcnemar_p": 0.375,
+   "diff_ci95": [
+    -0.0066,
+    0.053
+   ]
+  },
+  "mid_vs_oracle": {
+   "only_first_right": 5,
+   "only_second_right": 3,
+   "mcnemar_p": 0.7266,
+   "diff_ci95": [
+    -0.0199,
+    0.053
+   ]
+  }
+ },
+ "spent_usd_cumulative": 2.863065829999999
+}
