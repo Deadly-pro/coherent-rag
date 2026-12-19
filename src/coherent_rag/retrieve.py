@@ -76,22 +76,34 @@ class HybridRetriever:
 
     _QUERY_PREFIX = "Represent this sentence for searching relevant passages: "  # bge convention
 
-    def _dense_ids(self, query: str, n: int) -> list[str]:
+    # ponytail: with an ACL filter we rank the WHOLE corpus then filter (exact, fine at ~1k chunks); at 1M chunks use per-ACL indexes or a filtered ANN.
+    def _dense_ids(self, query: str, n: int, allowed: set[str] | None = None) -> list[str]:
         q = self._model.encode([self._QUERY_PREFIX + query], normalize_embeddings=True)
-        _, idx = self._index.search(np.asarray(q, dtype="float32"), min(n, len(self._chunks)))
-        return [self._chunks[i].chunk_id for i in idx[0]]
+        _, idx = self._index.search(np.asarray(q, dtype="float32"), len(self._chunks) if allowed is not None else min(n, len(self._chunks)))
+        ids = [self._chunks[i].chunk_id for i in idx[0]]
+        return [c for c in ids if c in allowed][:n] if allowed is not None else ids
 
-    def _sparse_ids(self, query: str, n: int) -> list[str]:
+    def _sparse_ids(self, query: str, n: int, allowed: set[str] | None = None) -> list[str]:
         scores = self._bm25.get_scores(_tokens(query))
-        order = np.argsort(-scores, kind="stable")[:n]
-        return [self._chunks[i].chunk_id for i in order]
+        order = np.argsort(-scores, kind="stable")
+        ids = [self._chunks[i].chunk_id for i in order]
+        return [c for c in ids if c in allowed][:n] if allowed is not None else ids[:n]
+
+    def allowed_chunk_ids(self, principal) -> set[str] | None:
+        """None = unfiltered (trusted batch path). Otherwise the chunks whose document the principal may see, read from the registry now."""
+        if principal is None:
+            return None
+        vis = self.registry.visible_doc_ids(principal.groups)
+        return {c.chunk_id for c in self._chunks if c.doc_id in vis}
 
     def search(
-        self, query: str, *, k: int = 5, mode: str = "hybrid", pool: int = 20
+        self, query: str, *, k: int = 5, mode: str = "hybrid", pool: int = 20, principal=None
     ) -> list[RetrievedChunk]:
-        """Return top-k results with hashes attached. ``mode``: hybrid | dense | sparse."""
-        dense = self._dense_ids(query, pool) if mode != "sparse" else []
-        sparse = self._sparse_ids(query, pool) if mode != "dense" else []
+        """Return top-k results with hashes attached. ``mode``: hybrid | dense | sparse.
+        ``principal``: if given, only chunks of documents that principal may see are ranked (filter BEFORE the cut, so k chunks still come back)."""
+        allowed = self.allowed_chunk_ids(principal)
+        dense = self._dense_ids(query, pool, allowed) if mode != "sparse" else []
+        sparse = self._sparse_ids(query, pool, allowed) if mode != "dense" else []
         scores = rrf_fuse(dense, sparse)
         by_id = {c.chunk_id: c for c in self._chunks}
         top = sorted(scores, key=lambda cid: (-scores[cid], cid))[:k]
