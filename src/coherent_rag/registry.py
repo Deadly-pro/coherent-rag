@@ -26,6 +26,12 @@ CREATE TABLE IF NOT EXISTS chunks (
     updated_at   REAL NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS doc_acl (
+    doc_id TEXT NOT NULL,
+    grp    TEXT NOT NULL,
+    PRIMARY KEY (doc_id, grp)
+);
+
 CREATE TABLE IF NOT EXISTS answer_cache (
     cache_key    TEXT PRIMARY KEY,
     query_text   TEXT NOT NULL,
@@ -157,6 +163,19 @@ class Registry:
             )
             for r in rows
         ]
+
+    def set_acl(self, doc_id: str, groups: list[str]) -> None:
+        """Replace a document's ACL. Empty list = hidden from every principal."""
+        self._conn.execute("DELETE FROM doc_acl WHERE doc_id = ?", (doc_id,))
+        self._conn.executemany("INSERT INTO doc_acl (doc_id, grp) VALUES (?, ?)", [(doc_id, g) for g in groups])
+        self._conn.commit()
+
+    def visible_doc_ids(self, groups) -> set[str]:
+        """Documents with an ACL row for 'public' or any of ``groups``. Read at query time, so revocation needs no rebuild."""
+        gs = ["public", *sorted(groups)]
+        marks = ",".join("?" * len(gs))  # placeholders only; values are bound
+        rows = self._conn.execute(f"SELECT DISTINCT doc_id FROM doc_acl WHERE grp IN ({marks})", gs).fetchall()
+        return {r["doc_id"] for r in rows}
 
     def are_valid(self, cited_hashes: dict[str, str]) -> bool:
         """True iff every cited chunk exists and still has the cited hash."""

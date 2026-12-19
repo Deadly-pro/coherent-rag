@@ -13,11 +13,15 @@ from pathlib import Path
 from .registry import Registry
 
 
+MAX_FILE_BYTES = 2_000_000
+
+
 @dataclass(frozen=True)
 class IngestStats:
     documents: int
     chunks: int
     changed_chunks: int
+    skipped_files: int = 0
 
 
 def chunk_text(text: str, chunk_size: int = 800, overlap: int = 120) -> list[str]:
@@ -89,11 +93,14 @@ def ingest_directory(
 ) -> IngestStats:
     """Ingest all matching files in ``directory``; ``doc_id`` is the relative path."""
     root = Path(directory)
-    docs = chunks = changed = 0
+    docs = chunks = changed = skipped = 0
     for path in sorted(root.glob(glob)):
+        if (path.is_symlink() and not path.resolve().is_relative_to(root.resolve())) or path.stat().st_size > MAX_FILE_BYTES:
+            skipped += 1  # symlink pointing outside the corpus root, or an oversized file
+            continue
         st = ingest_document(
             registry, path.relative_to(root).as_posix(), path.read_text(),
             chunk_size=chunk_size, overlap=overlap,
         )
         docs, chunks, changed = docs + 1, chunks + st.chunks, changed + st.changed_chunks
-    return IngestStats(docs, chunks, changed)
+    return IngestStats(docs, chunks, changed, skipped)

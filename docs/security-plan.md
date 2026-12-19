@@ -1,4 +1,7 @@
-# Security plan for Coherent-RAG (plan only; nothing here is implemented yet)
+# Security plan for Coherent-RAG
+
+> **Update:** rows 3 (per-principal escalation/spend budget), 4 (cache leak across visibility) and 6 (ingestion) are now implemented and tested; see
+> [access-control.md](access-control.md). Rows 1, 2, 5 and 7 are still open. Everything below the update line was written as a plan.
 
 Written 2026-12-18. This repo is a batch evaluation pipeline: no server, no users, no tools, no network input except the LLM gateway.
 So the threat model is narrower than for a deployed RAG service. **This document does not claim the system is secure**; it lists

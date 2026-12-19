@@ -1,0 +1,100 @@
+{
+ "acl": {
+  "docs": 21,
+  "unmatched_hidden": 0
+ },
+ "principals": {
+  "infra": {
+   "visible_docs": 9,
+   "real": {
+    "questions": 130,
+    "chunks_returned": 650,
+    "restricted_chunks_returned": 0,
+    "gold_visible_questions": 50,
+    "recall5_filtered": 0.86,
+    "recall5_unfiltered_same_questions": 0.88,
+    "gold_hidden_questions": 80,
+    "hidden_gold_chunks_in_top5": 0
+   },
+   "hard": {
+    "questions": 97,
+    "chunks_returned": 485,
+    "restricted_chunks_returned": 0,
+    "gold_visible_questions": 41,
+    "recall5_filtered": 0.439,
+    "recall5_unfiltered_same_questions": 0.439,
+    "gold_hidden_questions": 56,
+    "hidden_gold_chunks_in_top5": 0
+   }
+  },
+  "libs": {
+   "visible_docs": 9,
+   "real": {
+    "questions": 130,
+    "chunks_returned": 650,
+    "restricted_chunks_returned": 0,
+    "gold_visible_questions": 59,
+    "recall5_filtered": 0.966,
+    "recall5_unfiltered_same_questions": 0.966,
+    "gold_hidden_questions": 71,
+    "hidden_gold_chunks_in_top5": 0
+   },
+   "hard": {
+    "questions": 97,
+    "chunks_returned": 485,
+    "restricted_chunks_returned": 0,
+    "gold_visible_questions": 43,
+    "recall5_filtered": 0.581,
+    "recall5_unfiltered_same_questions": 0.581,
+    "gold_hidden_questions": 54,
+    "hidden_gold_chunks_in_top5": 0
+   }
+  },
+  "boot": {
+   "visible_docs": 3,
+   "real": {
+    "questions": 130,
+    "chunks_returned": 650,
+    "restricted_chunks_returned": 0,
+    "gold_visible_questions": 21,
+    "recall5_filtered": 0.905,
+    "recall5_unfiltered_same_questions": 0.905,
+    "gold_hidden_questions": 109,
+    "hidden_gold_chunks_in_top5": 0
+   },
+   "hard": {
+    "questions": 97,
+    "chunks_returned": 485,
+    "restricted_chunks_returned": 0,
+    "gold_visible_questions": 13,
+    "recall5_filtered": 0.538,
+    "recall5_unfiltered_same_questions": 0.462,
+    "gold_hidden_questions": 84,
+    "hidden_gold_chunks_in_top5": 0
+   }
+  },
+  "nogroup": {
+   "visible_docs": 0,
+   "real": {
+    "questions": 130,
+    "chunks_returned": 0,
+    "restricted_chunks_returned": 0,
+    "gold_visible_questions": 0,
+    "recall5_filtered": null,
+    "recall5_unfiltered_same_questions": null,
+    "gold_hidden_questions": 130,
+    "hidden_gold_chunks_in_top5": 0
+   },
+   "hard": {
+    "questions": 97,
+    "chunks_returned": 0,
+    "restricted_chunks_returned": 0,
+    "gold_visible_questions": 0,
+    "recall5_filtered": null,
+    "recall5_unfiltered_same_questions": null,
+    "gold_hidden_questions": 97,
+    "hidden_gold_chunks_in_top5": 0
+   }
+  }
+ }
+}

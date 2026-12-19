@@ -29,6 +29,8 @@ study explains why. Status: **evaluated prototype, not a product.** All numbers 
 **Bottom line:** on this task a cheap model plus better retrieval beats escalation. Whether a stronger model ever pays for itself on
 harder *reasoning* questions is untested; the plan and its pre-set kill rule are in [escalation-plan](docs/escalation-plan.md).
 
+**Access control** (library-level, no login or server): per-document ACLs filtered before ranking, per-principal spend limits and an audit log; see [access-control](docs/access-control.md). Security status and open items: [security-plan](docs/security-plan.md).
+
 ## Limits (read before quoting anything)
 - Questions are LLM-written from the chunks (they echo chunk wording); "right chunk" means the chunk of the evidence quote, not the only valid one.
 - n=97-151, one model per tier; differences under about 5 points are noise. The scorer is token overlap (about 3 points conservative vs an LLM judge).
@@ -41,7 +43,7 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cpu   # skip if you have a GPU build
 pip install -e ".[dev]"
 cp .env.example .env     # add OPENCODE_API_KEY; set COHERENT_RAG_MAX_SPEND_USD
-pytest                   # 25 tests, no network or key needed
+pytest                   # 35 tests, no network or key needed
 ```
 The saved LLM responses (`results/runs/`) are gitignored, so on a fresh clone any script that calls a model spends real money
 (about $4.4 for everything here). Committed `results/*.json` hold the outputs. Third-party docs in `data/corpus_real/` are covered by

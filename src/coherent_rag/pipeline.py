@@ -7,6 +7,7 @@ import re
 import time
 from dataclasses import dataclass, field
 
+from .access import AuditLog, Budget, Principal
 from .cache import AnswerCache
 from .llm import CostTracker, generate
 from .metrics import citation_supported
@@ -76,11 +77,17 @@ def answer_question(
     k: int = 5,
     retry_k: int | None = None,
     guard: bool = True,
+    principal: Principal | None = None,
+    budget: Budget | None = None,
+    audit: AuditLog | None = None,
 ) -> Answer:
     """mode: 'baseline' (oracle only) or 'tiered' (workhorse, escalate via router).
-    retry_k (tiered mode only): if the workhorse draft abstains, retrieve retry_k chunks and ask again (retrieval retry, see docs/failure-analysis.md H2)."""
+    retry_k (tiered mode only): if the workhorse draft abstains, retrieve retry_k chunks and ask again (retrieval retry, see docs/failure-analysis.md H2).
+    principal: only documents this principal may see are retrieved (None = trusted batch path, no filtering). Applies to the first search AND the retry.
+    budget: per-principal spend check before every model call (raises BudgetExceeded); an exhausted escalation allowance keeps the cheap draft.
+    audit: append one JSON line per call (query hash, chunk ids, tier, cache hit, cost)."""
     t0 = time.time()
-    ctx = retriever.search(question, k=k)
+    ctx = retriever.search(question, k=k, principal=principal)
     ret_t = time.time() - t0
     lat = 0.0  # LLM latency only (a disk-cached call still reports its original latency)
     hashes = {c.chunk_id: c.content_hash for c in ctx}
@@ -89,6 +96,8 @@ def answer_question(
         hit = cache.lookup(question, hashes)
         if hit.hit:
             d = json.loads(hit.answer)
+            if audit:
+                audit.log(principal=principal, question=question, chunk_ids=ids, tier=d["tier"], reason="cache_hit", cache_hit=True, cost_usd=0.0)
             return Answer(question, d["answer"], d["abstained"], d["cited"], d["tier"], "cache_hit",
                           0.0, ret_t, True, ids, None)
 
@@ -96,16 +105,24 @@ def answer_question(
     cost, draft, tier, reason = 0.0, None, Tier.ORACLE.value, "baseline"
     texts = {c.chunk_id: c.text for c in ctx}
     if mode == "tiered":
+        if budget:
+            budget.check()
         r = generate(workhorse, msgs, tracker=tracker, cache_dir=llm_cache_dir)
         cost += r.cost_usd
         lat += r.latency_s
+        if budget:
+            budget.spent_usd += r.cost_usd
         p = parse(r.text)
         if retry_k and retry_k > k and not p["answerable"]:  # retry the cheap model with more context before routing
-            ctx = retriever.search(question, k=retry_k)
+            if budget:
+                budget.check()
+            ctx = retriever.search(question, k=retry_k, principal=principal)
             msgs, texts = _messages(question, ctx), {c.chunk_id: c.text for c in ctx}
             r = generate(workhorse, msgs, tracker=tracker, cache_dir=llm_cache_dir)
             cost += r.cost_usd
             lat += r.latency_s
+            if budget:
+                budget.spent_usd += r.cost_usd
             p = parse(r.text)
         supported = citation_supported(p["answer"], [texts[c] for c in p["cited"] if c in texts])
         draft = {**p, "supported": supported, "cost": r.cost_usd, "latency_s": r.latency_s}
@@ -114,11 +131,18 @@ def answer_question(
             confidence=p["confidence"], citation_ok=supported or not p["answerable"],
             flagged_unanswerable=not p["answerable"])
         tier, reason = decision.tier.value, decision.reason
+        if tier == Tier.ORACLE.value and budget and not budget.can_escalate():
+            tier, reason = Tier.WORKHORSE.value, "escalation_budget_exhausted"
         final, model = p, workhorse
     if mode == "baseline" or tier == Tier.ORACLE.value:
+        if budget:
+            budget.check()
+            budget.escalations += 1
         r = generate(oracle, msgs, tracker=tracker, cache_dir=llm_cache_dir)
         cost += r.cost_usd
         lat += r.latency_s
+        if budget:
+            budget.spent_usd += r.cost_usd
         final, model = parse(r.text), oracle
         if guard and draft and draft["answerable"] and draft["supported"]:
             # Accept guard: never let escalation replace a supported draft with an abstention or an unsupported answer.
@@ -127,7 +151,12 @@ def answer_question(
                 final, model, tier, reason = draft, workhorse, Tier.WORKHORSE.value, reason + "+kept_draft"
     out = Answer(question, final["answer"], not final["answerable"], final["cited"], tier, reason,
                  cost, ret_t + lat, False, ids, draft)
+    if audit:
+        audit.log(principal=principal, question=question, chunk_ids=[c.chunk_id for c in ctx], tier=tier, reason=reason, cache_hit=False, cost_usd=cost)
     if cache is not None:
+        # The key must describe the context the answer was ACTUALLY built from. After a retry that is the retry context, not the first top-k:
+        # otherwise an edit to a retried-in chunk would not invalidate the answer, and a user who cannot see that chunk could be served it.
+        hashes = {c.chunk_id: c.content_hash for c in ctx}
         cache.store(question, hashes, json.dumps({"answer": out.answer, "abstained": out.abstained,
                     "cited": out.cited_ids, "tier": tier}), model, cost)
     return out

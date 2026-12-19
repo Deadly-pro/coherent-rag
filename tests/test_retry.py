@@ -7,7 +7,7 @@ from coherent_rag.llm import CostTracker
 
 class FakeRetriever:
     def __init__(self): self.ks = []
-    def search(self, q, k=5):
+    def search(self, q, k=5, principal=None):
         self.ks.append(k)
         return [NS(chunk_id=f"c{i}", text=f"t{i}", content_hash=f"h{i}") for i in range(k)]
 
